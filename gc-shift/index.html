@@ -81,6 +81,14 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #joy{position:absolute;width:120px;height:120px;border-radius:50%;border:3px solid rgba(14,122,72,.6);background:rgba(255,255,255,.35);pointer-events:none;transform:translate(-50%,-50%)}
 #joy i{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:var(--g)}
 .help{position:absolute;left:12px;bottom:12px;font-size:13px;font-weight:800;color:var(--g3);background:rgba(255,255,255,.85);padding:4px 10px}
+/* fin de shift */
+#end{position:fixed;inset:0;z-index:28;background:linear-gradient(110deg,rgba(255,255,255,.96) 0 55%,rgba(223,243,232,.96) 55%);display:grid;place-items:center;overflow:auto;padding:20px}
+#end .ec{max-width:900px;width:100%;text-align:center}#end .em{width:min(80vw,700px);animation:sz .6s cubic-bezier(.2,1.6,.4,1) both}
+#end h2{margin:6px 0 4px;font-size:clamp(48px,10vw,110px);color:var(--g3);letter-spacing:-.02em;text-shadow:5px 5px 0 var(--acc)}
+#end p{font-weight:700;color:var(--g);margin:0 0 18px}#end h3{margin:10px 0;font-weight:900;color:var(--g3)}
+.echars{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+.echars button{background:#fff;border:3px solid var(--g3);width:130px;padding:6px 6px 8px;font-weight:900;color:var(--g3);transform:skewX(-6deg);box-shadow:5px 5px 0 var(--g2)}
+.echars button:hover{box-shadow:5px 5px 0 var(--acc)}.echars img{display:block;height:150px;margin:0 auto 4px}.echars small{display:block;font-weight:700;color:var(--g);font-size:12px}.echars .ok{opacity:.55}
 /* bulles PNJ */
 #bubs{position:fixed;inset:0;z-index:6;pointer-events:none;overflow:hidden}
 .bub{position:absolute;transform:translate(-50%,-100%);background:#fff;border:3px solid var(--g3);border-radius:16px;padding:6px 12px 7px;font-weight:700;font-size:14px;max-width:220px;text-align:center;box-shadow:4px 4px 0 var(--g2);animation:pop .25s cubic-bezier(.3,1.6,.5,1) both}
@@ -179,6 +187,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 
 <div id="bubs"></div>
 <canvas id="mm" class="hidden" width="300" height="260"></canvas>
+<div id="end" class="hidden"><div class="ec"><img src="t_mission.png" alt="" class="em"><h2 class="big">Shift OK</h2><p id="eS"></p><h3>Reprendre la nuit avec un autre équipier</h3><div id="eC" class="echars"></div><button class="btn lt" id="eX">Continuer à explorer</button></div></div>
 <div id="toast"><div id="tI"></div></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -210,12 +219,19 @@ const KEY={
  '6,4':['lampe','Lampe torche','Révèle les fragments cachés du local technique.'],
  '3,2':['rondes','Rondes','Active les trois points de ronde.']
 };
+const POOL={
+ rec:[['Sourire pro','+1 charisme. Le client repart conquis.',{stat:'cha'}],['Pourboire','+2 points de compétence immédiatement.',{pts:2}],['Check-in éclair','+1 vitesse.',{stat:'vit'}]],
+ eta:[['Pas de velours','+1 vitesse.',{stat:'vit'}],['Pli parfait','+1 endurance.',{stat:'end'}],['Aimant à fragments','Ramasse les fragments de beaucoup plus loin.',{fx:'aimant'}],['Chariot turbo','+1 vitesse.',{stat:'vit'}]],
+ res:[['Café serré','+1 endurance.',{stat:'end'}],['Plateau d’équilibriste','+1 endurance.',{stat:'end'}],['Accord mets-vins','+1 charisme.',{stat:'cha'}],['Happy hour','+2 points de compétence immédiatement.',{pts:2}]],
+ tec:[['Multimètre','+1 endurance.',{stat:'end'}],['Boussole interne','Une flèche indique la mission disponible la plus proche.',{fx:'compass'}],['Huile de coude','+1 vitesse.',{stat:'vit'}],['Système D','+2 points de compétence immédiatement.',{pts:2}]],
+ nuit:[['Sprint du veilleur','Maj (ou joystick à fond) pour sprinter.',{fx:'sprint'}],['Vision nocturne','+1 endurance.',{stat:'end'}],['Ronde express','+1 vitesse.',{stat:'vit'}],['Insomnie','+1 endurance.',{stat:'end'}],['Pas feutrés','Les oiseaux ne s’envolent plus à votre passage.',{fx:'feutre'}],['Ami des bêtes','+1 charisme. Le chien et le chat vous adorent.',{stat:'cha'}],['Thermos','+1 endurance.',{stat:'end'}],['Calme olympien','+1 charisme.',{stat:'cha'}],['Second souffle','+1 vitesse.',{stat:'vit'}],['Étoile du berger','+2 points de compétence immédiatement.',{pts:2}]]
+},PI={rec:0,eta:0,res:0,tec:0,nuit:0};
 const GW=7,GH=5,NODES={};
 const zoneOf=(x,y)=>(x==3||y==2)?'nuit':y<2?(x<3?'rec':'eta'):(x<3?'res':'tec');
 for(let y=0;y<GH;y++)for(let x=0;x<GW;x++){
  const k=x+','+y,z=zoneOf(x,y),kk=KEY[k];
  if(kk)NODES[k]={k,x,y,z,id:kk[0],n:kk[1],d:kk[2],cost:2,key:true};
- else{const t=['vit','cha','end'][(x+2*y)%3];NODES[k]={k,x,y,z,id:t,n:{vit:'Vitesse +',cha:'Charisme +',end:'Endurance +'}[t],d:'+1 '+{vit:'vitesse',cha:'charisme',end:'endurance'}[t]+'.',cost:1,stat:t}}
+ else{const p=POOL[z][PI[z]++];NODES[k]={k,x,y,z,id:'u'+k,n:p[0],d:p[1],cost:1,...p[2]}}
 }
 const QUESTS=[
  {id:'rec',n:'Accueillir le client',req:'accueil'},
@@ -231,7 +247,7 @@ const QUESTS=[
 
 /* ---------- STATE ---------- */
 const S={ch:null,sp:3,un:new Set(),done:new Set(),ronde:new Set(),orbs:0,paused:true};
-const has=id=>[...S.un].some(k=>NODES[k].id==id);
+const has=id=>[...S.un].some(k=>NODES[k].id==id);const hasFx=f=>[...S.un].some(k=>NODES[k].fx==f);
 function stats(){const b={...S.ch.base};S.un.forEach(k=>{const n=NODES[k];if(n.stat)b[n.stat]++;if(n.id=='langues')b.cha+=2;if(n.id=='room')b.vit++});return b}
 
 /* ---------- PORTRAITS ---------- */
@@ -256,6 +272,8 @@ $('cards').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)
 $('title').addEventListener('click',()=>{$('title').classList.add('hidden');$('select').classList.remove('hidden')});
 $('go').addEventListener('click',()=>start(CH[pick]));
 let SV=null;try{SV=JSON.parse(localStorage.getItem('gcshift')||'null')}catch(e){}
+let NX=null;try{NX=localStorage.getItem('gcnext');localStorage.removeItem('gcnext')}catch(e){}
+if(NX&&CH.find(c=>c.id==NX)){SV=null;$('title').classList.add('hidden');setTimeout(()=>start(CH.find(c=>c.id==NX)),50)}
 if(SV&&CH.find(c=>c.id==SV.ch)){$('cont').textContent='Continuer avec '+CH.find(c=>c.id==SV.ch).n;$('cont').classList.remove('hidden');$('cont').addEventListener('click',()=>start(CH.find(c=>c.id==SV.ch),SV))}
 
 /* ---------- THREE ---------- */
@@ -582,7 +600,12 @@ function nextDlg(){if(!dQ.length){dOpen=false;S.paused=false;$('dlg').classList.
  const [s,t]=dQ.shift();$('dS').textContent=s=='{me}'?S.ch.n:s;$('dT').textContent=t;const a=$('dA');if(s=='{me}'&&S.ch.bust){a.src=S.ch.bust;a.style.display=''}else a.style.display='none'}
 $('dlg').addEventListener('click',nextDlg);
 function finish(id){S.done.add(id);chime();const g=3+(has('memoire')?1:0);S.sp+=g;splash('Mission accomplie');setTimeout(()=>toast('+'+g+' points de compétence'),900);hud();
- if(S.done.size==QUESTS.length)setTimeout(()=>dialog([['Direction','Service impeccable. Tout l’hôtel dort tranquille ce soir.'],['Direction','Fragments trouvés : '+S.orbs+'/'+ORBS.length+'. La grille vous attend pour la prochaine nuit.']]),1900)}
+ if(S.done.size==QUESTS.length)setTimeout(()=>dialog([['Direction','Service impeccable. Tout l’hôtel dort tranquille ce soir.']],endShift),1900)}
+function endShift(){let done=[];try{done=JSON.parse(localStorage.getItem('gcdone')||'[]')}catch(e){}if(!done.includes(S.ch.id))done.push(S.ch.id);try{localStorage.setItem('gcdone',JSON.stringify(done));localStorage.removeItem('gcshift')}catch(e){}
+ S.paused=true;chime();$('eS').textContent=S.ch.n+' · '+QUESTS.length+' missions · '+S.orbs+'/'+ORBS.length+' fragments · '+S.un.size+' compétences · '+done.length+'/'+CH.length+' équipiers terminés';
+ $('eC').innerHTML=CH.filter(c=>c.id!=S.ch.id).map(c=>`<button data-id="${c.id}" class="${done.includes(c.id)?'ok':''}"><img src="${c.art}" alt="">${esc(c.n)}<small>${esc(c.r)}${done.includes(c.id)?' · déjà fait':''}</small></button>`).join('');$('end').classList.remove('hidden')}
+$('eC').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;try{localStorage.setItem('gcnext',b.dataset.id)}catch(err){}location.reload()});
+$('eX').addEventListener('click',()=>{$('end').classList.add('hidden');S.paused=false});
 
 /* ---------- ACTION ---------- */
 let near=null;
@@ -619,7 +642,7 @@ function drawGrid(){
  Object.values(NODES).forEach(n=>{const [x,y]=P(n),c=ZN[n.z][1],on=S.un.has(n.k),av=canUn(n),r=n.key?30:20,sel=gSel==n.k;
   h+=`<g class="node" data-k="${n.k}" transform="translate(${x} ${y})">${sel?`<rect x="${-r-10}" y="${-r-10}" width="${2*r+20}" height="${2*r+20}" transform="rotate(45)" fill="none" stroke="#ff5b3a" stroke-width="4"/>`:''}
   <rect x="${-r}" y="${-r}" width="${2*r}" height="${2*r}" transform="rotate(45)" fill="${on?c:'#fff'}" stroke="${av?'#ff5b3a':c}" stroke-width="${av?5:4}" class="${av?'avail':''}"/>
-  ${n.key?`<circle r="19" fill="#fff"/><image href="${ICO[n.z]}" x="-16" y="-16" width="32" height="32"/><text y="50" text-anchor="middle" font-family="Avenir Next,Avenir,Nunito Sans,sans-serif" font-weight="900" font-size="13" fill="#0a3d2a" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${esc(n.n)}</text>`:`<text y="5" text-anchor="middle" font-family="Avenir Next,Avenir,Nunito Sans,sans-serif" font-weight="900" font-size="13" fill="${on?'#fff':c}">${{vit:'VIT',cha:'CHA',end:'END'}[n.stat]}</text>`}</g>`});
+  ${n.key?`<circle r="19" fill="#fff"/><image href="${ICO[n.z]}" x="-16" y="-16" width="32" height="32"/><text y="50" text-anchor="middle" font-family="Avenir Next,Avenir,Nunito Sans,sans-serif" font-weight="900" font-size="13" fill="#0a3d2a" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${esc(n.n)}</text>`:`<text y="4" text-anchor="middle" font-family="Avenir Next,Avenir,Nunito Sans,sans-serif" font-weight="900" font-size="9.5" fill="${on?'#fff':c}">${esc(n.n.split(/[ ’']/)[0].slice(0,8))}</text>`}</g>`});
  s.innerHTML=h;
 }
 $('gsvg').addEventListener('click',e=>{const g=e.target.closest('.node');if(!g)return;gSel=g.dataset.k;showNode()});
@@ -627,12 +650,17 @@ function showNode(){const n=NODES[gSel];$('gZ').innerHTML='<img src="'+ICO[n.z]+
  const on=S.un.has(n.k),av=canUn(n);$('gC').textContent=on?'Acquis':'Coût : '+n.cost+' point'+(n.cost>1?'s':'');
  const b=$('gU');b.disabled=on||!av||S.sp<n.cost;b.textContent=on?'Déjà acquis':!av?'Case non reliée':S.sp<n.cost?'Points insuffisants':'Débloquer';
  const st=stats();$('gStats').innerHTML=`Vitesse ${st.vit} · Charisme ${st.cha} · Endurance ${st.end}`;drawGrid()}
-$('gU').addEventListener('click',()=>{const n=NODES[gSel];if(!canUn(n)||S.sp<n.cost)return;S.sp-=n.cost;S.un.add(n.k);applySkills();chime();toast(n.n+' débloqué');hud();showNode()});
+$('gU').addEventListener('click',()=>{const n=NODES[gSel];if(!canUn(n)||S.sp<n.cost)return;S.sp-=n.cost;S.un.add(n.k);if(n.pts){S.sp+=n.pts;setTimeout(()=>toast('+'+n.pts+' points'),600)}applySkills();chime();toast(n.n+' débloqué');hud();showNode()});
 function openGrid(){if(dOpen)return;gOpen=true;S.paused=true;if(!gSel)gSel=S.ch.start;$('grid').classList.remove('hidden');hud();showNode()}
 function closeGrid(){gOpen=false;S.paused=false;$('grid').classList.add('hidden')}
 $('gX').addEventListener('click',closeGrid);
 function applySkills(){ORBS.forEach(o=>o.m.visible=!o.got&&(!o.t||has(o.t)))}
 
+/* ---------- BOUSSOLE ---------- */
+const arrow=new THREE.Mesh(new THREE.ConeGeometry(.22,.6,4),new THREE.MeshBasicMaterial({color:'#ff5b3a'}));arrow.rotation.x=Math.PI/2;const arrowG=new THREE.Group();arrowG.add(arrow);arrow.position.z=.9;arrowG.visible=false;scene.add(arrowG);
+function compass(t){if(!P||!hasFx('compass')){arrowG.visible=false;return}let best=null,bd=1e9;ITEMS.forEach(i=>{if(S.done.has(i.q))return;const q=QUESTS.find(q=>q.id==i.q);if(!has(q.req))return;const d=Math.hypot(pos.x-i.x,pos.z-i.z);if(d<bd){bd=d;best=i}});
+ if(has('rondes')&&!S.done.has('nuit'))RONDE.forEach(r=>{if(S.ronde.has(r.n))return;const d=Math.hypot(pos.x-r.x,pos.z-r.z);if(d<bd){bd=d;best=r}});
+ if(!best||bd<2){arrowG.visible=false;return}arrowG.visible=true;arrowG.position.set(pos.x,.25+Math.sin(t/200)*.05,pos.z);arrowG.rotation.y=Math.atan2(best.x-pos.x,best.z-pos.z)}
 /* ---------- MINIMAP ---------- */
 const mm=$('mm'),mx=mm.getContext('2d');const MX=x=>(x+21)/42*300,MZ=z=>(z+13)/36*260;
 function drawMap(){mx.fillStyle='#fff';mx.fillRect(0,0,300,260);mx.fillStyle='#dff3e8';mx.fillRect(MX(-14),MZ(10),MX(14)-MX(-14),MZ(22)-MZ(10));
@@ -664,12 +692,12 @@ function loop(t){
   let fx=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0)+joyV.x;
   let fy=(keys.KeyW||keys.ArrowUp?1:0)-(keys.KeyS||keys.ArrowDown?1:0)+joyV.y;
   const l=Math.hypot(fx,fy);if(l>1){fx/=l;fy/=l}
-  const sp=(3+.35*stats().vit)*dt;
+  const sprint=hasFx('sprint')&&(keys.ShiftLeft||keys.ShiftRight||Math.hypot(joyV.x,joyV.y)>.97);const sp=(3+.35*stats().vit)*(sprint?1.6:1)*dt;
   const mx=(Math.cos(yaw)*fx-Math.sin(yaw)*fy)*sp,mz=(-Math.sin(yaw)*fx-Math.cos(yaw)*fy)*sp;
   if(l>.05){if(!hit(pos.x+mx,pos.z))pos.x+=mx;if(!hit(pos.x,pos.z+mz))pos.z+=mz;P.rotation.y=Math.atan2(mx,mz);walkT+=dt*10;lastMove=t}else walkT*=.8;
   const u=P.userData,sw=Math.sin(walkT)*.6*Math.min(1,l);if(u.sprite){u.pv.position.y=Math.abs(Math.sin(walkT))*.1;u.pv.rotation.z=Math.sin(walkT)*.07*Math.min(1,l);if(Math.abs(fx)>.15)u.bb.scale.x=Math.abs(u.bb.scale.x)*(fx<0?-1:1)}else{u.lL.rotation.x=sw;u.lR.rotation.x=-sw;u.aL.rotation.x=-sw;u.aR.rotation.x=sw}
   P.position.set(pos.x,0,pos.z);if(u.H){u.H.rotation.z=Math.sin(t/700)*.04;u.H.position.y=2.14+Math.sin(t/500)*.015}else if(l<=.05){u.pv.scale.y=1+Math.sin(t/450)*.012}
-  ORBS.forEach(o=>{if(o.got||!o.m.visible)return;if(Math.hypot(pos.x-o.m.position.x,pos.z-o.m.position.z)<.9){o.got=true;o.m.visible=false;S.orbs++;S.sp++;beep(990,.1);toast('Fragment GC trouvé · +1 point');hud()}});
+  ORBS.forEach(o=>{if(o.got||!o.m.visible)return;if(Math.hypot(pos.x-o.m.position.x,pos.z-o.m.position.z)<(hasFx('aimant')?2.4:.9)){o.got=true;o.m.visible=false;S.orbs++;S.sp++;beep(990,.1);toast('Fragment GC trouvé · +1 point');hud()}});
   $('hud').classList.toggle('moving',t-lastMove<700);near=findNear();const pr=$('prompt');
   if(near){const [txt,ok]=label(near);pr.textContent=matchMedia('(hover:hover)').matches?txt:txt.replace('E — ','');pr.className=ok?'':'no'}else pr.className='hidden';
  }
@@ -685,7 +713,7 @@ function loop(t){
  {const a=snG.attributes.position.array;for(let i=0;i<SN;i++){a[i*3+1]-=dt*(1+(i%5)*.15);a[i*3]+=Math.sin(t/900+i)*dt*.3;if(a[i*3+1]<0)a[i*3+1]=22}snG.attributes.position.needsUpdate=true;const cp=P?P.position:pos;snow.position.set(cp.x,0,cp.z-5)}
  BIRDS.forEach((b,i)=>{const u=b.userData,a=t/9000+u.o;b.position.set(Math.cos(a)*u.r,u.h+Math.sin(t/700+i)*.5,-5+Math.sin(a)*u.r*.6);b.rotation.y=-a;const f=Math.sin(t/110+i)*.7;u.pl.rotation.z=f;u.pr.rotation.z=-f});
  SPAR.forEach(sp=>{const g=sp.g;if(sp.fly){const k=(t-sp.fly)/1000;g.position.y+=dt*6;g.position.x+=dt*4*Math.cos(sp.ph);g.position.z-=dt*4;if(k>12){sp.fly=0;g.position.set(sp.hx,.14,sp.hz)}}
-  else{g.position.y=.14+Math.max(0,Math.sin(t/180+sp.ph*2))*.12;g.rotation.y=Math.sin(t/1500+sp.ph)*1.5;if(P&&Math.hypot(pos.x-g.position.x,pos.z-g.position.z)<3){sp.fly=t;chirp()}}});
+  else{g.position.y=.14+Math.max(0,Math.sin(t/180+sp.ph*2))*.12;g.rotation.y=Math.sin(t/1500+sp.ph)*1.5;if(P&&!hasFx('feutre')&&Math.hypot(pos.x-g.position.x,pos.z-g.position.z)<3){sp.fly=t;chirp()}}});
  {const dt2=t/7000;dog.position.set(-8+Math.cos(dt2)*3.5,0,17+Math.sin(dt2*2)*2.5);const vx=-Math.sin(dt2)*3.5,vz=Math.cos(dt2*2)*5;dog.rotation.y=Math.atan2(vx,vz);
   dog.userData.legs.forEach((l,i)=>l.rotation.x=Math.sin(t/110+(i%2?Math.PI:0)+(i>1?Math.PI:0))*.5);dog.userData.tail.rotation.z=Math.sin(t/90)*.6}
  CARS.forEach(c=>{const u=c.userData,L=140,x=((t/1000*u.sp+u.off*3)%L)-L/2;c.position.x=u.dir*x;c.rotation.y=u.dir>0?0:Math.PI});
@@ -697,7 +725,7 @@ function loop(t){
    if(n.jump){const k=(t-n.jump)/350;const target=o.userData.pv||o;target.position.y=k<1?Math.sin(k*Math.PI)*.35:0;if(k>=1)n.jump=0}
    if(n.el){if(t>n.until){n.el.remove();n.el=null}else{const v=new THREE.Vector3(o.position.x,n.cat?1.2:3.15,o.position.z).project(cam);n.el.style.left=((v.x+1)/2*innerWidth)+'px';n.el.style.top=((1-v.y)/2*innerHeight)+'px';n.el.style.display=v.z<1?'':'none'}}});
   {const ct=t/4000;cat.position.set(9+Math.cos(ct)*2.2,0,15+Math.sin(ct*1.3)*1.6);cat.rotation.y=Math.atan2(-Math.sin(ct),Math.cos(ct*1.3)*1.3)+Math.PI/2;cat.userData.tail.rotation.z=Math.sin(t/300)*.4}}
- if(P)drawMap();
+ if(P){drawMap();compass(t)}
  if(P&&t-(window._sv||0)>5000){window._sv=t;save()}
  if(!P){const a=t/9000;cam.position.set(Math.sin(a)*24,10,14+Math.cos(a)*24);cam.lookAt(0,1.5,6);R.render(scene,cam);requestAnimationFrame(loop);return}
  const ph=.85,tgt=P?P.position:pos;
