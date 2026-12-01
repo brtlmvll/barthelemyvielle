@@ -287,7 +287,7 @@ if(SV&&CH.find(c=>c.id==SV.ch)){$('cont').textContent='Continuer avec '+CH.find(
 
 /* ---------- THREE ---------- */
 const cv=$('c'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
-R.setPixelRatio(Math.min(devicePixelRatio,2));
+const MOB=matchMedia('(pointer:coarse)').matches;R.setPixelRatio(Math.min(devicePixelRatio,MOB?1.5:2));
 const scene=new THREE.Scene();scene.background=new THREE.Color('#dde8e6');scene.fog=new THREE.Fog('#dde8e6',50,120);
 const cam=new THREE.PerspectiveCamera(50,1,.1,300);
 scene.add(new THREE.HemisphereLight('#ffffff','#9fd6b4',.75));
@@ -499,7 +499,7 @@ const dog=new THREE.Group();(()=>{const P=(geo,col,x,y,z,rx=0)=>{const m=new THR
  dog.userData.tail=P(new THREE.CylinderGeometry(.04,.05,.32,5),'#b07a4a',0,.7,-.46,-.9);})();
 dog.position.set(-9,0,18);scene.add(dog);
 /* neige */
-const SN=900,snG=new THREE.BufferGeometry(),snP=new Float32Array(SN*3);for(let i=0;i<SN;i++){snP[i*3]=Math.random()*80-40;snP[i*3+1]=Math.random()*22;snP[i*3+2]=Math.random()*70-30}
+const SN=MOB?450:900,snG=new THREE.BufferGeometry(),snP=new Float32Array(SN*3);for(let i=0;i<SN;i++){snP[i*3]=Math.random()*80-40;snP[i*3+1]=Math.random()*22;snP[i*3+2]=Math.random()*70-30}
 snG.setAttribute('position',new THREE.BufferAttribute(snP,3));const snow=new THREE.Points(snG,new THREE.PointsMaterial({color:'#ffffff',size:.13,transparent:true,opacity:.9}));scene.add(snow);
 /* oiseaux en vol */
 const BIRDS=[];for(let i=0;i<9;i++){const b=new THREE.Group();const wg=new THREE.BoxGeometry(.7,.03,.25),wm=mat('#2b3a33');const l=new THREE.Mesh(wg,wm),rr=new THREE.Mesh(wg,wm);l.position.x=-.35;rr.position.x=.35;
