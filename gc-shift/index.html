@@ -92,6 +92,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .who{background:linear-gradient(180deg,#fffaf0,#f3e7cc)}
 #quests{background:linear-gradient(180deg,rgba(255,250,240,.96),rgba(243,231,204,.96))}
 .bub{background:linear-gradient(180deg,#fffaf0,#f3e7cc);border-color:#143d24}
+.dch{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.dch:empty{display:none}.dch button{background:#fff;border:2px solid #143d24;font-weight:800;padding:0 14px;color:#143d24;transform:skewX(-8deg)}.dch button:hover{background:#dff3e8}
 /* fin de shift */
 #end{position:fixed;inset:0;z-index:28;background:linear-gradient(110deg,rgba(255,255,255,.96) 0 55%,rgba(223,243,232,.96) 55%);display:grid;place-items:center;overflow:auto;padding:20px}
 #end .ec{max-width:900px;width:100%;text-align:center}#end .em{width:min(80vw,700px);animation:sz .6s cubic-bezier(.2,1.6,.4,1) both}
@@ -189,7 +190,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   <div class="help">ZQSD / flèches : bouger · glisser : caméra · E : agir · Tab : grille</div>
 </div>
 
-<div id="dlg" class="hidden"><img id="dA" alt=""><div class="sp" id="dS"></div><div class="tx"><span id="dT"></span><span class="nx">Suite ▸</span></div></div>
+<div id="dlg" class="hidden"><img id="dA" alt=""><div class="sp" id="dS"></div><div class="tx"><span id="dT"></span><span class="nx">Suite ▸</span><div id="dC" class="dch"></div></div></div>
 
 <div id="grid" class="hidden">
   <div class="gl"><h2 class="big">Grille de service</h2><p id="gSP"></p><svg id="gsvg"></svg></div>
@@ -245,7 +246,7 @@ for(let y=0;y<GH;y++)for(let x=0;x<GW;x++){
  else{const p=POOL[z][PI[z]++];NODES[k]={k,x,y,z,id:'u'+k,n:p[0],d:p[1],cost:1,...p[2]}}
 }
 const QUESTS=[
- {id:'rec',n:'Accueillir le client',req:'accueil'},
+ {id:'rec',n:'Check-in du soir',req:'accueil'},
  {id:'bar',n:'Préparer le cocktail signature',req:'mixo'},
  {id:'eta',n:'Retrouver l’objet oublié, chambre 12',req:'passe'},
  {id:'tec',n:'Réparer le tableau électrique',req:'outil'},
@@ -553,7 +554,7 @@ const ORBS=[];
 function ring(x,z){const r=new THREE.Mesh(new THREE.TorusGeometry(.9,.08,6,24),new THREE.MeshBasicMaterial({color:'#9aa'}));r.rotation.x=-Math.PI/2;r.position.set(x,.08,z);scene.add(r);box(x,0,z,.25,1.4,.25,'#0a3d2a');return r}
 const RONDE=[[0,19,'Jardin'],[-16,-9,'Bar'],[16,6,'Couloir des chambres']].map(([x,z,n])=>({x,z,n,r:ring(x,z)}));
 const ITEMS=[
- {x:0,z:-1.6,q:'rec',l:'Accueillir le client',dl:[['Client','Bonsoir… J’arrive de Toulouse, la route était fermée au col. Il vous reste une chambre ?'],['{me}','Bienvenue au Garden & City. La 7 est prête, avec vue sur les montagnes.'],['Client','Parfait. Et le petit-déjeuner ?'],['{me}','De 7 h à 10 h au jardin d’hiver. Bonne nuit !']]},
+ {x:0,z:-1.6,q:'rec',l:'Accueillir les clients',fn:()=>checkin(),dl:[['Client','Bonsoir… J’arrive de Toulouse, la route était fermée au col. Il vous reste une chambre ?'],['{me}','Bienvenue au Garden & City. La 7 est prête, avec vue sur les montagnes.'],['Client','Parfait. Et le petit-déjeuner ?'],['{me}','De 7 h à 10 h au jardin d’hiver. Bonne nuit !']]},
  {x:-11.3,z:1,q:'bar',l:'Préparer le cocktail signature',dl:[['Collègue','Un couple en terrasse veut le « Cauterets Spritz ».'],['{me}','Génépi, tonic, sirop de myrtille, zeste de citron vert… et beaucoup de glace.'],['Collègue','Ça part ! Ils en recommandent déjà deux.']]},
  {x:12.6,z:-9.8,q:'eta',l:'Fouiller la table de nuit',dl:[['{me}','Un téléphone oublié… avec un fond d’écran du lac de Gaube.'],['{me}','Je le dépose à la réception avec une étiquette « Chambre 12 ».']]},
  {x:-7,z:16.6,q:'lang',l:'Parler aux touristes',dl:[['Touriste','¡Hola! ¿El Pont d’Espagne está lejos de aquí?'],['{me}','A diez minutos en coche, después el telesilla. Mañana abre a las nueve.'],['Touriste','¡Perfecto, muchas gracias!']]},
@@ -620,11 +621,13 @@ let tT;function toast(t,a){const i=$('tI');i.textContent=t;i.className=a?'a':'';
 const SPI={'Mission accomplie':'t_mission.png','Nuit 1':'t_nuit1.png'};
 function splash(t){const d=document.createElement('div');d.id='splash';if(SPI[t]){d.className='img';d.innerHTML='<img alt="">';d.firstChild.src=SPI[t];d.firstChild.alt=t}else{d.innerHTML='<b></b>';d.firstChild.textContent=t}document.body.appendChild(d);setTimeout(()=>d.remove(),1900)}
 function hud(){save();$('hSP').textContent=S.sp;{const av=Object.values(NODES).some(n=>canUn(n)&&S.sp>=n.cost);$('bGrid').classList.toggle('hot',av);$('bGrid').innerHTML='Grille'+(av?'<b>'+S.sp+'</b>':'')}$('gSP').textContent=S.sp+' points disponibles · fragments trouvés : '+S.orbs+'/'+ORBS.length;
- $('qList').innerHTML=QUESTS.map(q=>{const d=S.done.has(q.id),ok=has(q.req);const extra=q.id=='nuit'&&ok&&!d?' ('+S.ronde.size+'/3)':'';
+ $('qList').innerHTML=QUESTS.map(q=>{const d=S.done.has(q.id),ok=has(q.req);const extra=q.id=='nuit'&&ok&&!d?' ('+S.ronde.size+'/3)':q.id=='rec'&&ok&&!d?(CI.r7=='dirty'?' · chambre 07 : '+CI.deb.filter(x=>x.got).length+'/8':CI.r7=='ready'?' · rendre la clé':' · clients '+CI.n+'/3'):'';
  return `<li class="${d?'d':ok?'':'l'}"><img src="${d?'ic_mission.png':ok?ICO[{rec:'rec',bar:'res',eta:'eta',tec:'tec',nuit:'nuit',lang:'rec',room:'res',lynx:'eta',lampe:'tec'}[q.id]]:'ic_lock.png'}" alt="" style="width:18px;height:18px;flex:none;align-self:center"><span>${esc(q.n+extra)}${ok||d?'':` <span class="tag">${esc(Object.values(NODES).find(n=>n.id==q.req).n)}</span>`}</span></li>`}).join('')}
 let dOpen=false,dQ=[],dCb=null;
 function dialog(lines,cb){dOpen=true;S.paused=true;dQ=lines.slice();dCb=cb;$('dlg').classList.remove('hidden');nextDlg()}
-function nextDlg(){if(!dQ.length){dOpen=false;S.paused=false;$('dlg').classList.add('hidden');const c=dCb;dCb=null;c&&c();return}
+let CHO=null;function choose(sp,txt,opts,cb){dOpen=true;S.paused=true;CHO=cb;$('dlg').classList.remove('hidden');$('dS').textContent=sp;$('dT').textContent=txt;$('dA').style.display='none';document.querySelector('#dlg .nx').style.display='none';$('dC').innerHTML=opts.map((o,i)=>`<button data-i="${i}">${esc(o)}</button>`).join('')}
+$('dC').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();const cb=CHO;CHO=null;$('dC').innerHTML='';document.querySelector('#dlg .nx').style.display='';dOpen=false;S.paused=false;$('dlg').classList.add('hidden');cb(+b.dataset.i)});
+function nextDlg(){if(CHO)return;if(!dQ.length){dOpen=false;S.paused=false;$('dlg').classList.add('hidden');const c=dCb;dCb=null;c&&c();return}
  const [s,t]=dQ.shift();$('dS').textContent=s=='{me}'?S.ch.n:s;$('dT').textContent=t;const a=$('dA');if(s=='{me}'&&S.ch.bust){a.src=S.ch.bust;a.style.display=''}else a.style.display='none'}
 $('dlg').addEventListener('click',nextDlg);
 function finish(id){S.done.add(id);chime();burst(pos.x,pos.z);const g=3+(has('memoire')?1:0);S.sp+=g;splash('Mission accomplie');setTimeout(()=>toast('+'+g+' points de compétence'),900);hud();
@@ -635,6 +638,22 @@ function endShift(){let done=[];try{done=JSON.parse(localStorage.getItem('gcdone
 $('eC').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;try{localStorage.setItem('gcnext',b.dataset.id)}catch(err){}location.reload()});
 $('eX').addEventListener('click',()=>{$('end').classList.add('hidden');S.paused=false});
 
+/* ---------- CHECK-IN + CHAMBRE 07 ---------- */
+const CI={n:0,r7:'idle',deb:[]};
+const CLIENTS=[['Mme Dufau','Bonsoir ! Une chambre simple, calme, côté montagne, pour une nuit.',['Clé 12 · double, vue jardin','Clé 03 · simple, côté montagne','Clé 07 · double, côté rue'],1],
+ ['M. et Mme Prat','Nous sommes deux… avec Pyrène, notre chien. Il nous faut une chambre où il est accepté.',['Clé 03 · simple, non-fumeur','Clé 07 · double, côté rue','Clé 12 · double, animaux acceptés'],2]];
+function buzz(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime;o.type='square';o.frequency.value=140;g.gain.setValueAtTime(.06,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+.26)}catch(e){}}
+function whoosh(){try{if(!AC)return;const b=AC.createBuffer(1,AC.sampleRate*.3,AC.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/d.length);const s=AC.createBufferSource(),f=AC.createBiquadFilter(),g=AC.createGain();s.buffer=b;f.type='bandpass';f.frequency.value=1400;g.gain.value=.12;s.connect(f).connect(g).connect(AC.destination);s.start()}catch(e){}}
+function checkin(){
+ if(CI.n<CLIENTS.length){const [nm,req,keys,ok]=CLIENTS[CI.n];beep(1500,.12);
+  choose(nm,req,keys,i=>{if(i==ok){CI.n++;chime();toast('Bonne clé ! Client '+CI.n+'/3 installé');hud();if(CI.n<CLIENTS.length)setTimeout(checkin,700);else setTimeout(checkin,900)}else{buzz();toast('Mauvaise clé : relisez la demande','a')}});return}
+ if(CI.r7=='idle'){dialog([['M. Lasserre','Bonsoir, j’ai réservé la chambre 07.'],['{me}','La 07 n’est pas encore prête… Je m’en occupe tout de suite, deux minutes !']],()=>{CI.r7='dirty';spawnDebris();toast('Préparez la chambre 07 : aspirez les 8 débris (couloir des chambres)');hud()});return}
+ if(CI.r7=='dirty'){toast('La 07 n’est pas prête : '+CI.deb.filter(d=>d.got).length+'/8 débris aspirés','a');return}
+ if(CI.r7=='ready')dialog([['{me}','Voici la clé de la 07. Elle est impeccable, bonne nuit !'],['M. Lasserre','Merci, quel accueil !']],()=>{CI.r7='done';finish('rec')});
+}
+function spawnDebris(){const P0=[[10,0],[12.5,1.5],[15,-.5],[17.5,1],[11,4.5],[14,6],[16.5,3.5],[18.5,7.5]];CI.deb=P0.map(([x,z],i)=>{const m=new THREE.Mesh(new THREE.DodecahedronGeometry(.18+(i%3)*.05,0),mat(['#8a7a66','#b8a98f','#6b6257'][i%3]));m.scale.y=.45;m.position.set(x,.08,z);outline(m,1.15);scene.add(m);return{m,got:false}})}
+function debrisUpd(t){if(CI.r7!='dirty')return;let n=0;CI.deb.forEach(d=>{if(!d.got){d.m.rotation.y=t/700;if(Math.hypot(pos.x-d.m.position.x,pos.z-d.m.position.z)<.9){d.got=true;whoosh();scene.remove(d.m)}}if(d.got)n++});
+ if(n!=CI.last){CI.last=n;hud();if(n<8&&n>0)toast('Aspiré : '+n+'/8')}if(n==8){CI.r7='ready';chime();burst(pos.x,pos.z);toast('Chambre 07 prête ! Rapportez la clé à M. Lasserre');hud()}}
 /* ---------- ACTION ---------- */
 let near=null;
 function findNear(){
@@ -653,7 +672,7 @@ function label(n){
 function act(){
  if(!near)return;const [,ok]=label(near);
  if(!ok){const id=near.t=='i'?QUESTS.find(q=>q.id==near.i.q).req:near.t=='r'?'rondes':near.k;const nd=Object.values(NODES).find(n=>n.id==id);toast('Débloquez « '+nd.n+' » dans la grille','a');gSel=nd.k;openGrid();return}
- if(near.t=='i'){const i=near.i;dialog(i.dl,()=>finish(i.q))}
+ if(near.t=='i'){const i=near.i;if(i.fn)i.fn();else dialog(i.dl,()=>finish(i.q))}
  else if(near.t=='r'){S.ronde.add(near.r.n);near.r.r.material.color.set('#2fa36b');toast('Point de ronde validé : '+near.r.n+' ('+S.ronde.size+'/3)');hud();if(S.ronde.size==3)finish('nuit')}
  else openDoor(near.k);
 }
@@ -701,6 +720,7 @@ function drawMap(){mx.fillStyle='#fff';mx.fillRect(0,0,300,260);mx.fillStyle='#d
  ORBS.forEach(o=>{if(!o.got&&o.m.visible)dot(o.m.position.x,o.m.position.z,4,'#2fa36b')});
  ITEMS.forEach(i=>{if(S.done.has(i.q))return;const q=QUESTS.find(q=>q.id==i.q);dot(i.x,i.z,7,has(q.req)?'#ff5b3a':'#b8c7be')});
  if(has('rondes')&&!S.done.has('nuit'))RONDE.forEach(r=>{if(!S.ronde.has(r.n))dot(r.x,r.z,7,'#ff5b3a')});
+ if(CI.r7=='dirty')CI.deb.forEach(d=>{if(!d.got)dot(d.m.position.x,d.m.position.z,4,'#8a7a66')});
  dot(pos.x,pos.z,9,'#0e7a48');mx.strokeStyle='#0e7a48';mx.lineWidth=4;mx.beginPath();mx.moveTo(MX(pos.x),MZ(pos.z));mx.lineTo(MX(pos.x-Math.sin(yaw)*3),MZ(pos.z-Math.cos(yaw)*3));mx.stroke()}
 /* ---------- START / LOOP ---------- */
 const STAFFPOS={nox:[3.6,12],alba:[1.8,-5],rico:[-14.3,4],teo:[-3,-5]};
@@ -757,7 +777,7 @@ function loop(t){
    if(n.jump){const k=(t-n.jump)/350;const target=o.userData.pv||o;target.position.y=k<1?Math.sin(k*Math.PI)*.35:0;if(k>=1)n.jump=0}
    if(n.el){if(t>n.until){n.el.remove();n.el=null}else{const v=new THREE.Vector3(o.position.x,n.cat?1.2:3.15,o.position.z).project(cam);n.el.style.left=((v.x+1)/2*innerWidth)+'px';n.el.style.top=((1-v.y)/2*innerHeight)+'px';n.el.style.display=v.z<1?'':'none'}}});
   {const ct=t/4000;cat.position.set(9+Math.cos(ct)*2.2,0,15+Math.sin(ct*1.3)*1.6);cat.rotation.y=Math.atan2(-Math.sin(ct),Math.cos(ct*1.3)*1.3)+Math.PI/2;cat.userData.tail.rotation.z=Math.sin(t/300)*.4}}
- burUpd(dt);if(P){drawMap();compass(t);if(((t/500)|0)%2==0)ambUpdate(pos.z>9.8||Math.abs(pos.x)>20)}
+ burUpd(dt);if(P){debrisUpd(t);drawMap();compass(t);if(((t/500)|0)%2==0)ambUpdate(pos.z>9.8||Math.abs(pos.x)>20)}
  if(P&&t-(window._sv||0)>5000){window._sv=t;save()}
  if(!P){const a=t/9000;cam.position.set(Math.sin(a)*24,10,14+Math.cos(a)*24);cam.lookAt(0,1.5,6);R.render(scene,cam);requestAnimationFrame(loop);return}
  const ph=.85,tgt=P?P.position:pos;
