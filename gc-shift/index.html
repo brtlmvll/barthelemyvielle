@@ -81,6 +81,15 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #joy{position:absolute;width:120px;height:120px;border-radius:50%;border:3px solid rgba(14,122,72,.6);background:rgba(255,255,255,.35);pointer-events:none;transform:translate(-50%,-50%)}
 #joy i{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:var(--g)}
 .help{position:absolute;left:12px;bottom:12px;font-size:13px;font-weight:800;color:var(--g3);background:rgba(255,255,255,.85);padding:4px 10px}
+/* langage verre vert givré + crème (titres Codex) */
+.btn,.go,#dlg .sp,.gr .ub,#act{background:linear-gradient(180deg,#5fae6e 0%,#2f7a45 38%,#1d5531 62%,#2f7a45 100%)!important;color:#f3e7cc!important;border:2px solid #143d24;box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(0,0,0,.25),4px 4px 0 var(--acc)!important;text-shadow:0 2px 0 #143d24;position:relative}
+.btn::before,.go::before,#dlg .sp::before{content:"";position:absolute;left:4px;right:4px;top:-4px;height:7px;border-radius:6px;background:radial-gradient(circle at 10% 50%,#fff 0 2px,transparent 3px) 0 0/9px 7px repeat-x,linear-gradient(#fff,#e9f2f5);opacity:.95;pointer-events:none}
+.btn.lt{background:#f3e7cc!important;color:#143d24!important;text-shadow:none}
+#dlg .tx{background:linear-gradient(180deg,#fffaf0,#f3e7cc);border-color:#143d24}
+#prompt{background:linear-gradient(180deg,#fffaf0,#f3e7cc);border-color:#143d24}
+.who{background:linear-gradient(180deg,#fffaf0,#f3e7cc)}
+#quests{background:linear-gradient(180deg,rgba(255,250,240,.96),rgba(243,231,204,.96))}
+.bub{background:linear-gradient(180deg,#fffaf0,#f3e7cc);border-color:#143d24}
 /* fin de shift */
 #end{position:fixed;inset:0;z-index:28;background:linear-gradient(110deg,rgba(255,255,255,.96) 0 55%,rgba(223,243,232,.96) 55%);display:grid;place-items:center;overflow:auto;padding:20px}
 #end .ec{max-width:900px;width:100%;text-align:center}#end .em{width:min(80vw,700px);animation:sz .6s cubic-bezier(.2,1.6,.4,1) both}
