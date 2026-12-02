@@ -1,0 +1,299 @@
+{
+  "staff": {
+    "nox": [
+      "Ronde terminée. Rien à signaler. C’est la version qui tient dans la main courante.",
+      "Si quelqu’un te dit que la nuit est calme, demande-lui où il travaille.",
+      "Je vérifie les issues. On en a besoin pour les clients, et parfois pour les réunions."
+    ],
+    "alba": [
+      "L’arrivée était annoncée à 22 h. Le client et la réservation ont visiblement voyagé séparément.",
+      "J’ai dit « je m’en occupe ». Ce n’était pas un diagnostic, c’était un réflexe.",
+      "Le logiciel refuse. Je vais voir si on peut négocier avec quelqu’un qui a un visage."
+    ],
+    "mila": [
+      "La chambre est propre. Il reste à convaincre la fiche de contrôle.",
+      "Huit minutes pour refaire une chambre, vingt pour expliquer pourquoi ça en prend douze.",
+      "Si tu prends mon chariot, laisse un mot. « Synergie » ne compte pas comme un mot."
+    ],
+    "rico": [
+      "Ils veulent un cocktail local, original et comme chez eux. Je dose le compromis.",
+      "Le bar est fermé. La phrase est surtout décorative pour l’instant.",
+      "Un digestif pour digérer l’addition. On maîtrise toute la chaîne de valeur."
+    ],
+    "teo": [
+      "Le dépannage provisoire entre dans sa troisième année. Il demande maintenant de la stabilité.",
+      "J’ai réarmé le tableau. La bouilloire de la 9 négocie une seconde manche.",
+      "Le voyant est vert. Je préfère quand même demander à la machine."
+    ],
+    "perrine": [
+      "On m’a demandé de créer du calme. J’ai commencé par fermer le groupe de discussion.",
+      "Dans le Nord, on appelle ça donner un coup de main. Ici, on attend le nom du dispositif.",
+      "Les bains sont prêts. Pour le reste, on aura au moins de l’eau chaude."
+    ],
+    "noam": [
+      "Trois palettes sans bon. Je les ai classées dans « initiative transversale ».",
+      "Le stock informatique est impeccable. Le stock réel n’a pas été invité à la réunion.",
+      "Tu peux prendre une rallonge. Si tu la rapportes, je pourrai enfin tester cette partie du protocole."
+    ],
+    "saia": [
+      "On m’a demandé de simplifier la carte. Pour l’instant, on a seulement simplifié l’équipe.",
+      "La garbure est prête. Elle, au moins, a eu le temps de réduire.",
+      "Le passe doit rester libre. Ce n’est pas une suggestion d’aménagement."
+    ],
+    "elio": [
+      "La table 4 veut du pain. La table 4 vient de me regarder repartir avec du pain.",
+      "Je tiens trois assiettes et une conversation. Évite de m’ajouter un point d’étape.",
+      "Tout part dans le bon ordre. Les priorités, elles, circulent en sens inverse."
+    ],
+    "seve": [
+      "J’ai retiré « imprévu » du planning. Ça faisait une ligne par personne.",
+      "Une consigne claire ? On peut la faire remonter comme incident.",
+      "Le planning est fait. Il est faux, mais il est fait."
+    ],
+    "gonzalo": [
+      "On tient le service. Ne le déclarons pas trop vite, on nous retirerait quelqu’un.",
+      "Je demande un passage libre. Si on le formalise davantage, il faudra une réunion de lancement.",
+      "Le prochain qui dit « fluidifier » prend deux plateaux et montre."
+    ],
+    "marouwa": [
+      "J’ai répondu « bien sûr ». Je cherche maintenant à quelle question.",
+      "Les demandes spéciales sont bien notées. C’est leur réalisation qui n’a pas encore confirmé.",
+      "Le client souhaite parler au responsable. Je lui ai épargné le pluriel."
+    ],
+    "jade": [
+      "La table 6 est pressée. Elle avait pourtant le temps de changer de place trois fois.",
+      "Je débarrasse. Si quelqu’un veut « capitaliser sur le retour client », il peut commencer par les verres.",
+      "J’ai refait la mise en place. On peut à nouveau considérer que c’était prévu."
+    ],
+    "thomas": [
+      "Le ticket dit « sans sel, avec du goût ». La recherche avance.",
+      "On peut envoyer. Pour le débrief sur le retard, attends au moins que ce soit chaud chez le client.",
+      "La cuisson est maîtrisée. Le délai, c’est un projet collectif."
+    ],
+    "oceane": [
+      "Ils veulent un dernier verre. Je respecte beaucoup leur définition du dernier.",
+      "Le cocktail sans alcool a le même prix. Le concept est sobre, pas le modèle économique.",
+      "Si on te demande une ambiance plus chaleureuse, ferme d’abord la porte de la terrasse."
+    ]
+  },
+  "clients": {
+    "Toulouse": [
+      "Ma réservation est dans le téléphone. Le réseau est resté au col.",
+      "Je vais prendre la clé et éviter de transformer mon trajet en compte rendu."
+    ],
+    "Bilbao": [
+      "Queríamos salir temprano. Ya hemos empezado por acostarnos tarde.",
+      "¿El sendero está señalizado? Mi compañero llama « intuición » a no leer el mapa."
+    ],
+    "Pampelune": [
+      "Tengo el itinerario. Ahora falta que el tiempo esté de acuerdo.",
+      "Si pregunta mi compañera: sí, he consultado el mapa."
+    ],
+    "Biarritz": [
+      "J’ai posé mes lunettes pour mieux me détendre. La méthode a dépassé son objectif.",
+      "L’eau est à bonne température. Je préfère ne pas connaître le coût de cette information."
+    ],
+    "Lourdes": [
+      "On m’a dit « encore deux minutes ». Je n’avais pas demandé un abonnement.",
+      "Un plaid, s’il vous plaît. La patience ne tient pas très chaud."
+    ]
+  },
+  "walkers": {
+    "c-renard": [
+      "Le menu dit « selon arrivage ». C’est donc une conversation avec le destin.",
+      "Je dîne seul. Pour le calcul du couvert, je préfère préciser que le masque ne commande pas."
+    ],
+    "c-hermine": [
+      "Je suis venue pour le silence. J’ai reçu trois messages pour savoir si j’en profitais.",
+      "Les soins sont parfaits. Le plus difficile, c’est de ne pas vérifier l’heure après."
+    ],
+    "c-isard": [
+      "Départ à l’aube. C’était une bonne idée quand il était quinze heures.",
+      "Je connais le sentier. Les conditions de demain, en revanche, n’ont pas signé mon itinéraire."
+    ]
+  },
+  "actions": {
+    "rec": [
+      [
+        "Voyageur",
+        "Bonsoir. La route a fermé derrière moi. Je préférerais que la chambre évite de faire pareil."
+      ],
+      [
+        "{me}",
+        "Votre réservation est là. On règle la clé, puis vous pourrez laisser le trajet à la réception."
+      ]
+    ],
+    "bar": [
+      [
+        "Rico",
+        "Deux signatures pour la terrasse. « Pas trop sucrés, mais gourmands ». Tu connais le cahier des charges."
+      ],
+      [
+        "{me}",
+        "Génépi, tonic, myrtille, citron vert. Je garde le sucre sous contrôle et les commentaires au frais."
+      ],
+      [
+        "Rico",
+        "Envoie. S’ils en reprennent, on appellera ça une recette."
+      ]
+    ],
+    "eta": [
+      [
+        "{me}",
+        "Téléphone retrouvé sur la table de nuit. Je l’étiquette « chambre 12 » et le dépose aux objets trouvés."
+      ],
+      [
+        "{me}",
+        "Pour une fois, la traçabilité tient sur un bout de papier."
+      ]
+    ],
+    "lang": [
+      [
+        "Voyageuse",
+        "¿El Pont d’Espagne está lejos? El GPS nos ha dado una respuesta bastante personal."
+      ],
+      [
+        "{me}",
+        "Unos diez minutos en coche. Para mañana, confirmad las condiciones en recepción antes de salir."
+      ],
+      [
+        "Voyageuse",
+        "Gracias. Por fin unas indicaciones que no empiezan por « recalculando »."
+      ]
+    ],
+    "room": [
+      [
+        "{me}",
+        "Tisane au thym et garbure pour la table du fond. Tout est arrivé chaud."
+      ],
+      [
+        "Voyageur",
+        "Vous êtes rapide. Je vais éviter de le dire trop fort, on finirait par vous demander davantage."
+      ]
+    ],
+    "lynx": [
+      [
+        "{me}",
+        "Les lunettes de Mme Laborde, au bord du jacuzzi. Le dossier « perte de visibilité » est résolu."
+      ],
+      [
+        "Mme Laborde",
+        "Merci. Je vais pouvoir lire les petites lignes de mon forfait détente."
+      ]
+    ],
+    "lampe": [
+      [
+        "{me}",
+        "Gasoil présent, voyant rouge. Le groupe attendait manifestement une intervention humaine pour redevenir autonome."
+      ],
+      [
+        "{me}",
+        "Il est reparti. Je note l’heure, pas une promesse de fiabilité."
+      ]
+    ],
+    "tec": [
+      [
+        "{me}",
+        "Le disjoncteur des étages a sauté. La bouilloire de la 9 avait encore des ambitions industrielles."
+      ],
+      [
+        "{me}",
+        "Circuit vérifié, tableau réarmé. Je laisse une consigne à la relève ; elle aura au moins une trace écrite."
+      ]
+    ]
+  },
+  "quests": [
+    {
+      "id": "perrine-linge",
+      "giver": "perrine",
+      "name": "Le calme avant les bains",
+      "reward": 3,
+      "offer": "Les bains ouvrent, le linge manque. Prends un lot au chariot, puis dépose-le sur le banc du bassin. Le « parcours sérénité » commence chez nous par un aller-retour.",
+      "thanks": "Linge en place, ouverture tenue. Trois points pour toi. La direction appellera probablement ça de l’anticipation.",
+      "steps": [
+        {
+          "x": -6,
+          "z": 10,
+          "label": "Prendre le linge propre",
+          "text": "Lot de linge pris au chariot. Rien à compter deux fois, ce qui simplifie déjà le contrôle."
+        },
+        {
+          "x": -2.2,
+          "z": -8,
+          "label": "Déposer les serviettes au bassin",
+          "text": "Serviettes déposées au banc du bassin. Je peux confirmer l’ouverture à Perrine."
+        }
+      ]
+    },
+    {
+      "id": "gonzalo-service",
+      "giver": "gonzalo",
+      "name": "Le dernier tour de service",
+      "reward": 4,
+      "offer": "Contrôle le passe, à l’entrée de la cuisine, puis le palier devant le local technique. Reviens me faire le point. Un passage libre vaut mieux qu’un mail sur la fluidité du service.",
+      "thanks": "Passe libre, palier rangé. Quatre points. On vient de terminer un plan d’action sans créer de comité.",
+      "steps": [
+        {
+          "x": 17.6,
+          "z": -8.5,
+          "label": "Contrôler le passe du restaurant",
+          "text": "Passe contrôlé : plateaux rangés, entrée de cuisine dégagée. Le service peut circuler sans négocier avec le mobilier."
+        },
+        {
+          "x": 16,
+          "z": -11.6,
+          "label": "Contrôler le palier technique",
+          "text": "Palier technique contrôlé. Rien dans le passage. Je retourne voir Gonzalo avant qu’un carton y trouve une vocation."
+        }
+      ]
+    },
+    {
+      "id": "laborde-echarpe",
+      "giver": "laborde",
+      "name": "Une écharpe au salon",
+      "reward": 2,
+      "offer": "J’ai laissé mon écharpe près des fauteuils du salon. Vous me la rapportez ? Je préfère vous donner une localisation avant que cela devienne une enquête de satisfaction.",
+      "thanks": "C’est bien elle. Merci. Je vais essayer de conserver mes affaires jusqu’au prochain questionnaire.",
+      "steps": [
+        {
+          "x": 13,
+          "z": 9.8,
+          "label": "Récupérer l’écharpe au salon",
+          "text": "Écharpe retrouvée près du fauteuil. État intact ; la réclamation peut encore être évitée."
+        }
+      ]
+    },
+    {
+      "id": "valise-navette",
+      "giver": "client-valise",
+      "name": "Le départ de demain",
+      "reward": 2,
+      "offer": "Pouvez-vous vérifier mon bon de navette au poste d’accueil ? J’ai une confirmation, mais j’aimerais aussi avoir un départ.",
+      "thanks": "Départ confirmé. Parfait. Je vais pouvoir passer la nuit à craindre autre chose.",
+      "steps": [
+        {
+          "x": 20,
+          "z": 16.5,
+          "label": "Vérifier le bon de départ à l’accueil",
+          "text": "Bon de navette retrouvé : départ confirmé. Je peux le dire au voyageur sans employer le conditionnel."
+        }
+      ]
+    },
+    {
+      "id": "rando-sentier",
+      "giver": "rando-elle",
+      "name": "Le sentier du matin",
+      "reward": 2,
+      "offer": "Les indications du sentier sont au panneau de la galerie. Vous pouvez les vérifier ? On aimerait commencer la randonnée après avoir trouvé la sortie.",
+      "thanks": "Merci. On confirmera la météo à l’accueil. Pour l’orientation, j’ai désormais un témoin indépendant.",
+      "steps": [
+        {
+          "x": 13,
+          "z": 18.3,
+          "label": "Consulter le panneau de la galerie",
+          "text": "Itinéraire repéré sur le panneau. Le rappel météo est bien visible ; je vais le transmettre avant qu’il soit traité comme une option."
+        }
+      ]
+    }
+  ]
+}

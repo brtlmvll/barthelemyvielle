@@ -67,6 +67,6 @@
   return{pick,activate,update};
  }
  function track(p,e){p.travel=Math.max(p.travel||0,Math.hypot(e.clientX-p.sx,e.clientY-p.sy))}
- function isTap(p,e,t){return !!p&&!!p.npc&&!p.multi&&e.type!=='pointercancel'&&e.type!=='lostpointercapture'&&t-p.t0<550&&Math.max(p.travel||0,Math.hypot(e.clientX-p.sx,e.clientY-p.sy))<=12}
+ function isTap(p,e,t){return !!p&&!!(p.npc||p.target)&&!p.multi&&e.type!=='pointercancel'&&e.type!=='lostpointercapture'&&t-p.t0<550&&Math.max(p.travel||0,Math.hypot(e.clientX-p.sx,e.clientY-p.sy))<=12}
  global.GCNpcInteraction={create,track,isTap};
 })(window);

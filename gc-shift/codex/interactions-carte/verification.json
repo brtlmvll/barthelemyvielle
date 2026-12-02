@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checks": [
+    "inline and module syntax",
+    "reception partial cleanup survives save and restore",
+    "completed reception normalized",
+    "opened door saved immediately",
+    "quest reward once only",
+    "pass moved from solid table to kitchen entrance",
+    "active objective takes priority over nearby colleague",
+    "desktop object picking",
+    "wall occlusion",
+    "nearby interaction required",
+    "stale completed targets ignored",
+    "drag/cancel/pinch do not trigger object use",
+    "on-demand map, goal focus and safe text",
+    "no minimap rendering in game loop",
+    "actual mission animation bridge no longer calls a missing function"
+  ]
+}

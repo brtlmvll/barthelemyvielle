@@ -5,32 +5,104 @@ window.GCStories=function(api){
  const emotions={neutral:0,happy:1,smile:1,surprised:2,worried:3,angry:4,tired:5,relieved:5};
  const rows={nox:[80,220],alba:[310,210],mila:[535,215],rico:[765,205],teo:[985,205],perrine:[1195,205],noam:[1420,220]};
  const quests=[
-  {id:'perrine-linge',giver:'perrine',name:'Le calme avant les bains',reward:3,
-   offer:'Il ne manque que le linge propre pour ouvrir les bains. Tu peux prendre un lot au chariot, puis le déposer sur le banc près du bassin ?',
-   thanks:'Parfait. Tout est prêt avant l’arrivée des clients. Prends ces trois points : les serviettes, elles, restent ici.',
-   steps:[{x:-6,z:10,label:'Prendre le linge propre',text:'Un lot de serviettes propres, pliées et encore tièdes.'},{x:-3,z:-8,label:'Déposer les serviettes au bassin',text:'Les serviettes sont rangées sur le banc du bassin. Je peux prévenir Perrine.'}]},
-  {id:'gonzalo-service',giver:'gonzalo',name:'Le dernier tour de service',reward:4,
-   offer:'Avant le réveil de l’hôtel, j’ai besoin d’un dernier contrôle : le passe du restaurant, puis le palier technique. Tu reviens me faire le point ?',
-   thanks:'Passe dégagé, palier en ordre. Voilà un service qui commence bien. Quatre points pour toi — et cinq minutes de calme pour nous.',
-   steps:[{x:16,z:-1,label:'Contrôler le passe du restaurant',text:'Plateaux rangés, passage libre : le restaurant est prêt pour le premier service.'},{x:19,z:-16,label:'Contrôler le palier technique',text:'Le matériel est rangé sur le palier. Rien ne bloque la circulation.'}]},
-  {id:'laborde-echarpe',giver:'laborde',name:'Une écharpe au salon',reward:2,
-   offer:'Mes lunettes sont déjà toute une histoire… Et maintenant mon écharpe ! Je l’ai laissée près des fauteuils du salon. Vous me la rapportez ?',
-   thanks:'La voilà ! J’allais accuser le chauffage de ne pas faire son travail. Merci, vous me sauvez la soirée.',
-   steps:[{x:13,z:9.8,label:'Récupérer l’écharpe au salon',text:'Une écharpe claire est pliée près du fauteuil. C’est bien celle de Mme Laborde.'}]},
-  {id:'valise-navette',giver:'client-valise',name:'Le départ de demain',reward:2,
-   offer:'J’ai peur de rater ma navette demain. Pourriez-vous vérifier mon bon de départ au poste d’accueil ? Ma valise et moi avons assez marché.',
-   thanks:'Un bon de départ confirmé, une inquiétude de moins. Merci ! Ma valise vous remercie aussi, mais elle est très discrète.',
-   steps:[{x:20,z:16.5,label:'Vérifier le bon de départ à l’accueil',text:'Le bon de départ du voyageur est bien présent. Je peux le rassurer.'}]},
-  {id:'rando-sentier',giver:'rando-elle',name:'Le sentier du matin',reward:2,
-   offer:'Nous partons tôt demain. Vous pouvez regarder les indications au panneau de la galerie ? On préfère se perdre dans le paysage que devant la porte.',
-   thanks:'Merci ! On passera à l’accueil avant de partir pour les conditions du jour. Ce soir, on peut enfin poser les sacs.',
-   steps:[{x:13,z:18.3,label:'Consulter le panneau de la galerie',text:'Le panneau indique le parcours et rappelle de vérifier les conditions à l’accueil avant de partir.'}]}
- ];
+  {
+    "id": "perrine-linge",
+    "giver": "perrine",
+    "name": "Le calme avant les bains",
+    "reward": 3,
+    "offer": "Les bains ouvrent, le linge manque. Prends un lot au chariot, puis dépose-le sur le banc du bassin. Le « parcours sérénité » commence chez nous par un aller-retour.",
+    "thanks": "Linge en place, ouverture tenue. Trois points pour toi. La direction appellera probablement ça de l’anticipation.",
+    "steps": [
+      {
+        "x": -6,
+        "z": 10,
+        "label": "Prendre le linge propre",
+        "text": "Lot de linge pris au chariot. Rien à compter deux fois, ce qui simplifie déjà le contrôle."
+      },
+      {
+        "x": -2.2,
+        "z": -8,
+        "label": "Déposer les serviettes au bassin",
+        "text": "Serviettes déposées au banc du bassin. Je peux confirmer l’ouverture à Perrine."
+      }
+    ]
+  },
+  {
+    "id": "gonzalo-service",
+    "giver": "gonzalo",
+    "name": "Le dernier tour de service",
+    "reward": 4,
+    "offer": "Contrôle le passe, à l’entrée de la cuisine, puis le palier devant le local technique. Reviens me faire le point. Un passage libre vaut mieux qu’un mail sur la fluidité du service.",
+    "thanks": "Passe libre, palier rangé. Quatre points. On vient de terminer un plan d’action sans créer de comité.",
+    "steps": [
+      {
+        "x": 17.6,
+        "z": -8.5,
+        "label": "Contrôler le passe du restaurant",
+        "text": "Passe contrôlé : plateaux rangés, entrée de cuisine dégagée. Le service peut circuler sans négocier avec le mobilier."
+      },
+      {
+        "x": 16,
+        "z": -11.6,
+        "label": "Contrôler le palier technique",
+        "text": "Palier technique contrôlé. Rien dans le passage. Je retourne voir Gonzalo avant qu’un carton y trouve une vocation."
+      }
+    ]
+  },
+  {
+    "id": "laborde-echarpe",
+    "giver": "laborde",
+    "name": "Une écharpe au salon",
+    "reward": 2,
+    "offer": "J’ai laissé mon écharpe près des fauteuils du salon. Vous me la rapportez ? Je préfère vous donner une localisation avant que cela devienne une enquête de satisfaction.",
+    "thanks": "C’est bien elle. Merci. Je vais essayer de conserver mes affaires jusqu’au prochain questionnaire.",
+    "steps": [
+      {
+        "x": 13,
+        "z": 9.8,
+        "label": "Récupérer l’écharpe au salon",
+        "text": "Écharpe retrouvée près du fauteuil. État intact ; la réclamation peut encore être évitée."
+      }
+    ]
+  },
+  {
+    "id": "valise-navette",
+    "giver": "client-valise",
+    "name": "Le départ de demain",
+    "reward": 2,
+    "offer": "Pouvez-vous vérifier mon bon de navette au poste d’accueil ? J’ai une confirmation, mais j’aimerais aussi avoir un départ.",
+    "thanks": "Départ confirmé. Parfait. Je vais pouvoir passer la nuit à craindre autre chose.",
+    "steps": [
+      {
+        "x": 20,
+        "z": 16.5,
+        "label": "Vérifier le bon de départ à l’accueil",
+        "text": "Bon de navette retrouvé : départ confirmé. Je peux le dire au voyageur sans employer le conditionnel."
+      }
+    ]
+  },
+  {
+    "id": "rando-sentier",
+    "giver": "rando-elle",
+    "name": "Le sentier du matin",
+    "reward": 2,
+    "offer": "Les indications du sentier sont au panneau de la galerie. Vous pouvez les vérifier ? On aimerait commencer la randonnée après avoir trouvé la sortie.",
+    "thanks": "Merci. On confirmera la météo à l’accueil. Pour l’orientation, j’ai désormais un témoin indépendant.",
+    "steps": [
+      {
+        "x": 13,
+        "z": 18.3,
+        "label": "Consulter le panneau de la galerie",
+        "text": "Itinéraire repéré sur le panneau. Le rappel météo est bien visible ; je vais le transmettre avant qu’il soit traité comme une option."
+      }
+    ]
+  }
+];
  const names={perrine:'Perrine',gonzalo:'Gonzalo',laborde:'Mme Laborde','client-valise':'Voyageur','rando-elle':'Voyageuse'};
  const gonzalo=api.makeActor?api.makeActor({id:'gonzalo',n:'Gonzalo'}):makeChar({uni:'#3e3940',pants:'#34352e',sash:'#71764b',boots:'#3d3229',hair:'#39291f',skin:'#dbaf83',hs:'short',acc:['radio']});
  if(!api.makeActor)gonzalo.scale.setScalar(.98);gonzalo.position.set(18,0,11.8);gonzalo.rotation.y=-.3;
  COL.push({x1:17.65,x2:18.35,z1:11.45,z2:12.15});
- NPCS.push({o:gonzalo,talkId:'gonzalo',n:'Gonzalo',cls:'Chef de service',org:'Cauterets',m:72,voice:170,say:['On fait simple : un passage libre, un client rassuré, et on avance.','Le planning tient encore. Ne parlons pas trop fort.','Un bon service, c’est surtout une équipe qui se parle.']});
+ NPCS.push({o:gonzalo,talkId:'gonzalo',n:'Gonzalo',cls:'Chef de service',org:'Cauterets',m:72,voice:170,say:["On tient le service. Ne le déclarons pas trop vite, on nous retirerait quelqu’un.", "Je demande un passage libre. Si on le formalise davantage, il faudra une réunion de lancement.", "Le prochain qui dit « fluidifier » prend deux plateaux et montre."]});
  function actorId(n){
   if(n.talkId)return n.talkId;
   const c=CH.find(c=>c.n===n.n);if(c)return c.id;
@@ -72,16 +144,18 @@ window.GCStories=function(api){
   talkingActor=n;if(n.el){n.el.remove();n.el=null}n.cd=performance.now()+8000;
   const P=api.player();if(P)n.o.rotation.y=Math.atan2(P.position.x-n.o.position.x,P.position.z-n.o.position.z);
   const id=actorId(n),q=quests.find(q=>q.giver===id),s=q&&state(q);
-  const smallTalk=()=>api.dialog([[n.n,n.say[(n.chatIndex=(n.chatIndex||0)+1)%n.say.length],'happy'],['{me}','On se recroise tout à l’heure. Bon courage pour la suite du service.','smile']]);
-  if(!q){api.choose(n.n,'Tu voulais me parler ?',['Prendre des nouvelles','À plus tard'],i=>{if(i===0)smallTalk()},'neutral');return}
-  if(s.status==='off')api.choose(n.n,q.offer,['Je m’en occupe','Prendre des nouvelles','Plus tard'],i=>{if(i===0){accept(q);api.dialog([[n.n,'Merci. '+q.steps[0].label+', puis reviens me voir.','happy']])}else if(i===1)smallTalk()},'worried');
-  else if(s.status==='active')api.choose(n.n,'Comment ça avance ? Il reste à '+q.steps[s.step].label.toLowerCase()+'.',['Rappeler l’objectif','Prendre des nouvelles','Continuer ma tournée'],i=>{if(i===0)api.dialog([[n.n,q.steps[s.step].label+'. Après ça, reviens me voir.','neutral']]);else if(i===1)smallTalk()},'neutral');
+  const smallTalk=()=>api.dialog([[n.n,n.say[(n.chatIndex=(n.chatIndex||0)+1)%n.say.length],'happy'],['{me}','Je te laisse. Fais signe si ça coince avant la relève.','smile']]);
+  if(!q){api.choose(n.n,'Tu as une minute ?',['Faire le point','À plus tard'],i=>{if(i===0)smallTalk()},'neutral');return}
+  if(s.status==='off')api.choose(n.n,q.offer,['Je m’en occupe','Faire le point','Plus tard'],i=>{if(i===0){accept(q);api.dialog([[n.n,q.steps[0].label+'. Ensuite, reviens me faire le point.','happy']])}else if(i===1)smallTalk()},'worried');
+  else if(s.status==='active')api.choose(n.n,'Comment ça avance ? Il reste à '+q.steps[s.step].label.toLowerCase()+'.',['Rappeler l’objectif','Faire le point','Continuer ma tournée'],i=>{if(i===0)api.dialog([[n.n,q.steps[s.step].label+'. Après ça, reviens me voir.','neutral']]);else if(i===1)smallTalk()},'neutral');
   else if(s.status==='ready')api.choose(n.n,'Tu as terminé ?',['Faire le compte rendu','Plus tard'],i=>{if(i===0&&collect(q))api.dialog([[n.n,q.thanks,'relieved'],['{me}','C’est fait. Je reprends ma tournée.','smile']])},'happy');
-  else api.choose(n.n,'Encore merci pour '+q.name.toLowerCase()+'. Tout va bien depuis.',['Prendre des nouvelles','À plus tard'],i=>{if(i===0)smallTalk()},'happy');
+  else api.choose(n.n,'Le point est réglé. On profite du répit ou tu as autre chose ?',['Faire le point','À plus tard'],i=>{if(i===0)smallTalk()},'happy');
  }
+ function objectives(){return quests.filter(q=>state(q).status==='active').map(q=>{const step=state(q).step;return{...q.steps[step],q,step,marker:targets[q.id]}})}
  function targetNear(pos,limit){let best=null,dist=limit;
+  for(const o of objectives()){const d=Math.hypot(pos.x-o.x,pos.z-o.z);if(d<dist){dist=d;best={t:'side',q:o.q,step:o.step}}}
+  if(best)return{best,dist};
   for(const n of NPCS){if(!canTalk(n))continue;const d=Math.hypot(pos.x-n.o.position.x,pos.z-n.o.position.z);if(d<dist){dist=d;best={t:'npc',n}}}
-  for(const q of quests){const s=state(q);if(s.status!=='active')continue;const step=q.steps[s.step];const d=Math.hypot(pos.x-step.x,pos.z-step.z);if(d<dist){dist=d;best={t:'side',q,step:s.step}}}
   return{best,dist};
  }
  function interact(q,index){const s=state(q);if(s.status!=='active'||s.step!==index)return;
@@ -103,5 +177,5 @@ window.GCStories=function(api){
   for(const q of quests){const s=state(q);let marker=targets[q.id];if(!marker){marker=new THREE.Mesh(new THREE.RingGeometry(.34,.43,24),new THREE.MeshBasicMaterial({color:'#d47c52',side:THREE.DoubleSide}));marker.rotation.x=-Math.PI/2;scene.add(marker);targets[q.id]=marker}
    marker.visible=s.status==='active';if(marker.visible){const step=q.steps[s.step];marker.position.set(step.x,.065,step.z);marker.scale.setScalar(1+Math.sin(t/450)*.06);}}
  }
- return{portrait,restore,talk,targetNear,interact,hud,update,quests,state,accept,collect,actorId,get talkingActor(){return talkingActor},hold(n){talkingActor=n},close(){talkingActor=null}};
+ return{portrait,restore,talk,targetNear,objectives,interact,hud,update,quests,state,accept,collect,actorId,get talkingActor(){return talkingActor},hold(n){talkingActor=n},close(){talkingActor=null}};
 };

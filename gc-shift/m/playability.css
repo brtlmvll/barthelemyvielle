@@ -1,0 +1,44 @@
+/* Focused overlays: portraits near the action, map on demand, flat green rewards. */
+#npcPeek{left:calc(50% - 220px);top:22svh;width:184px;transform:translateX(-50%);padding:0 0 8px;background:transparent;color:#edf2dc;border-radius:0}
+#npcPeekArt{width:184px;height:200px;aspect-ratio:auto}
+#npcPeekName{padding:7px 16px;background:#163d2ded;border-radius:3px;max-width:100%;font-size:12px}
+#npcPeek small{background:#163d2ded;margin:0;padding:0 12px 7px;border-radius:0 0 3px 3px;color:#d4dfc6;font-size:10px;opacity:1}
+#dlg .dialogue-art{height:clamp(190px,32svh,310px);justify-content:center;padding-left:0}
+#portraitFrame{max-width:78vw}
+#bPortrait{right:calc(50% - 330px);top:140px;width:180px}
+.battle-art{width:180px;height:195px}
+#prompt{cursor:pointer;pointer-events:auto!important}
+#prompt:focus-visible{outline:3px solid #e6b88e;outline-offset:3px}
+#mapPanel{position:fixed;inset:0;z-index:26;display:flex;flex-direction:column;background:#102e24;color:#eef2db;padding:24px max(20px,4vw);gap:14px}
+#mapPanel.hidden{display:none!important}
+#mapPanel>header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex:none}
+#mapPanel h2{margin:0;font-size:28px;letter-spacing:.04em}#mapPanel header p{margin:5px 0 0;color:#bdcfae;font-size:12px}
+#mapClose,#mapPanel footer button{background:#dfebcb;color:#173c2c;border:1px solid #9db18d;border-radius:4px;padding:10px 16px;min-height:44px;font:700 12px Avenir,sans-serif;cursor:pointer}
+.map-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);gap:24px;min-height:0;flex:1;max-width:1100px;width:100%;margin:auto}
+.map-drawing{min-height:0;overflow:hidden;background:#142e23;border:1px solid #4d6c50;border-radius:5px}
+#hotelMap{width:100%;height:100%;display:block;touch-action:manipulation}
+#hotelMap [data-goal]{cursor:pointer}
+.map-info{min-height:0;display:flex;flex-direction:column;gap:10px}
+.map-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:#d1dfc2;line-height:1.6}
+.map-legend span:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pin);margin-right:5px}
+#mapGoals{overflow:auto;min-height:0;flex:1;display:flex;flex-direction:column;gap:7px}
+#mapGoals button{display:flex;gap:12px;align-items:center;min-height:54px;background:#1c3e2e;border:1px solid #4f6e50;border-radius:4px;padding:11px 12px;color:#edf2db;text-align:left;cursor:pointer;font:600 12px/1.35 Avenir,sans-serif;flex:none}
+#mapGoals button.selected{border-color:#e8bc91;background:#2e5037}#mapGoals button>b{font-size:18px;min-width:20px;text-align:center}
+#mapGoals small{display:block;color:#baccad;font-weight:400;font-size:11px;margin-top:4px}
+#mapPanel footer{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;flex:none}#mapCaption{font-size:12px;color:#c6d9b8;margin:0;line-height:1.4}
+#mapPanel button:focus-visible{outline:3px solid #e6b88e;outline-offset:2px}
+#splash,#splash.img{background:rgba(7,42,27,.82)!important;animation:none!important;clip-path:none!important;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:24px;box-sizing:border-box;text-align:center}
+#splash small{color:#c3d6af;font:700 11px Avenir,sans-serif;letter-spacing:.22em}
+#splash strong{color:#eff3d9;font:900 clamp(30px,6vw,72px)/1.1 Avenir,sans-serif;text-transform:uppercase;letter-spacing:.045em;max-width:900px}
+#end{background:rgba(8,40,27,.96)!important;color:#eff3db}#end h2,#end h3,#end p,#end .esc{color:#eff3db!important;text-shadow:none!important}#end .em{display:none}
+@media(max-width:760px){
+ #hud .tl{right:12px!important;gap:5px!important}#hud .tl button{padding:0 9px!important;font-size:9px!important;transform:none!important}#hud #bMenu{min-width:44px}
+  #quests.min{display:none!important}
+ #npcPeek{left:calc(50% - 78px);top:clamp(128px,23svh,195px);width:154px;font-size:11px}#npcPeekArt{width:154px;height:167px}#npcPeekName{font-size:11px;padding:6px 12px}#npcPeek small{font-size:9px}
+ #dlg .dialogue-art{height:clamp(150px,29svh,250px);padding-left:0;justify-content:center}
+ #bPortrait{right:calc(50% - 140px);top:140px;width:130px}.battle-art{width:130px;height:142px}
+ #mapPanel{padding:max(14px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom));gap:10px}#mapPanel h2{font-size:22px}#mapPanel header p{font-size:10px}
+ .map-layout{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) minmax(110px,23svh);gap:10px}.map-info{gap:6px}.map-legend{font-size:10px;gap:9px}#mapGoals button{padding:8px 10px;min-height:48px;font-size:11px}#mapGoals small{font-size:10px}#mapPanel footer button{padding:8px 13px}#mapCaption{font-size:10px}
+}
+@media(max-height:600px){#dlg .dialogue-art{height:clamp(120px,24svh,150px)}#npcPeek{top:120px;width:140px}#npcPeekArt{width:140px;height:150px}#mapPanel{padding-top:10px;padding-bottom:10px;gap:6px}#mapPanel header p{display:none}}
+@media(max-height:500px) and (orientation:landscape){.map-layout{grid-template-columns:1.2fr 1fr;grid-template-rows:minmax(0,1fr)}#mapPanel h2{font-size:18px}#mapPanel footer{position:absolute;bottom:12px;left:12px;right:auto}.map-drawing{padding-bottom:44px}}
