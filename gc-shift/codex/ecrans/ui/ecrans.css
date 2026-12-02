@@ -1,0 +1,76 @@
+/* Overlay optionnel sur les deux écrans de GC Shift. Charger après le CSS actuel. */
+#title.gc-auberge {
+  --gc-ivoire: #f0eadc;
+  --gc-pin: #2f5044;
+  background: #232938 url("../fonds/titre-auberge.webp") 64% center / cover no-repeat !important;
+  overflow: hidden;
+  color: var(--gc-ivoire);
+}
+#title.gc-auberge::before {
+  inset: 0;
+  height: 100%;
+  opacity: 1;
+  background: linear-gradient(90deg, #1d2434d9 0%, #23293838 63%, transparent 92%);
+  pointer-events: none;
+}
+#title.gc-auberge > .px, #title.gc-auberge > .hero { display: none; }
+#title.gc-auberge .in {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  justify-self: start;
+  transform: none;
+  padding: clamp(20px, 5vw, 78px);
+  margin: 0 0 5vh;
+}
+#title.gc-auberge .in .sub {
+  background: transparent;
+  color: var(--gc-ivoire);
+  border-top: 1px solid #e8ebd873;
+  padding: 9px 0 0;
+  transform: none;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+#title.gc-auberge .tap {
+  left: clamp(20px, 5vw, 78px);
+  color: var(--gc-ivoire);
+  animation: none;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+#select.gc-auberge {
+  color: #23332c;
+  background: #f0eadb url("../fonds/selection-auberge.webp") right center / cover no-repeat !important;
+}
+#select.gc-auberge::before {
+  background: linear-gradient(90deg, #f3eddfec 0%, #f1ecddb8 59%, transparent 100%);
+  inset: 0;
+  pointer-events: none;
+}
+#select.gc-auberge :is(header,.cards,.cont,.go) { position: relative; }
+#select.gc-auberge .card {
+  transform: none;
+  border: 1px solid #89998b;
+  box-shadow: none;
+  border-radius: 2px;
+  background: #f7f3e8de;
+}
+#select.gc-auberge .card > * { transform: none; }
+#select.gc-auberge .card.on {
+  border-inline-start: 4px solid #ad6355;
+  background: #f8f2e4;
+}
+#select.gc-auberge .card img.art { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; }
+#select.gc-auberge .card .nm { color: #294d41; letter-spacing: .07em; }
+#select.gc-auberge .card .rl { color: #566a5d; }
+#select.gc-auberge .go { background: #294d41; color: #f8f1df; }
+@media (max-width: 720px) {
+  #title.gc-auberge { background-position: 69% center !important; }
+  #title.gc-auberge .in { align-self: start; margin-top: 7vh; }
+  #title.gc-auberge .in h1 img { width: min(81vw, 500px); }
+  #select.gc-auberge { background-position: 65% center !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #title.gc-auberge *, #select.gc-auberge * { animation: none !important; transition: none !important; }
+}
