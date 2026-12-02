@@ -1,0 +1,65 @@
+{
+  "deterministicPlans": [
+    {
+      "id": "floor1",
+      "rooms": 8,
+      "boxes": 293,
+      "actions": 4,
+      "reachableCells": 6866
+    },
+    {
+      "id": "floor2",
+      "rooms": 8,
+      "boxes": 300,
+      "actions": 4,
+      "reachableCells": 6840
+    },
+    {
+      "id": "floor3",
+      "rooms": 8,
+      "boxes": 307,
+      "actions": 4,
+      "reachableCells": 6814
+    },
+    {
+      "id": "basement",
+      "rooms": 4,
+      "boxes": 229,
+      "actions": 4,
+      "reachableCells": 7823
+    },
+    {
+      "id": "outside",
+      "rooms": 0,
+      "boxes": 295,
+      "actions": 3,
+      "reachableCells": 33056
+    }
+  ],
+  "checks": [
+    "all service actions reachable with open doors",
+    "colored modular scene constructed",
+    "player excluded from hidden base world",
+    "door state restored",
+    "rewards idempotent",
+    "custom level map",
+    "sector boundaries enforced",
+    "repeated unload removes collisions and scene groups"
+  ],
+  "passed": true,
+  "browser": {
+    "desktop": "Passed: hall access, all three upper floors, door opening, walking into room, service check, basement, park, custom maps, save/reload and return to ground",
+    "mobileViewport": [
+      390,
+      844
+    ],
+    "mobileRenderBranch": true,
+    "physicalPhone": false,
+    "criticalGroundGoalsReachable": 13,
+    "freshBrowserConsoleErrors": [],
+    "observedSectorCadence": "Around 50–57 fps after warm-up in this browser; no physical-phone guarantee",
+    "rendering": "One generated sector, shared instanced furniture, colored edge batch, dormant ground world hidden, no postprocessing",
+    "directPanelTap": "Passed at 390 × 844: visible stairs sign opens level selector; level entry and return to ground verified",
+    "groundAccessibleCellsAtHalfMetreGrid": 13424
+  }
+}

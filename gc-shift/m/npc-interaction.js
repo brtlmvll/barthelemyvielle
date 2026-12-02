@@ -45,7 +45,7 @@
     if(Math.abs(x-cx)<=hw&&Math.abs(y-cy)<=hh){box.getCenter(point);candidates.push({n,depth:point.distanceTo(ray.ray.origin),direct:false})}
    }
    candidates.sort((a,b)=>Number(b.direct)-Number(a.direct)||a.depth-b.depth);
-   const hits=candidates.length?ray.intersectObjects(scene.children,true):[];
+   const hits=candidates.length?ray.intersectObjects(scene.children.filter(visible),true):[];
    for(const c of candidates){
     // A visible wall or another character in front prevents talking through it.
     let obstruction=false;

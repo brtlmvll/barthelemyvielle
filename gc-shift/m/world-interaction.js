@@ -19,7 +19,7 @@
    }
    if(!candidates.length)return null;
    candidates.sort((a,b)=>a.depth-b.depth);
-   const hits=ray.intersectObjects(scene.children,true);
+   const hits=ray.intersectObjects(scene.children.filter(visible),true);
    for(const c of candidates){let occluded=false;
     for(const h of hits){const o=h.object;if(!o.isMesh||!visible(o)||o.userData.ink)continue;
      if(owns(o,c.t))break;

@@ -1,0 +1,11 @@
+GC Shift — exploration procédurale
+
+Accès : hall, signal ÉTAGES / SOUS-SOL ; galerie, signal PARC / SENTIER. Clic, toucher ou E.
+
+3 étages, 8 chambres chacun, variantes stables par graine. Portes utilisables, mobilier, linge et fenêtres à vérifier. Sous-sol : lingerie, réserve sèche, atelier, local de tri et vestiaires. Parc : boucle balisée, terrasse, cour de livraison, belvédère et retour à l’hôtel. Les accès utilisent une sélection de niveau ; les escaliers ne se gravissent pas librement en hauteur.
+
+Un seul secteur généré est conservé. Le rez-de-chaussée est mis en retrait pendant la visite ; ses missions et son état restent conservés. Les portes et contrôles effectués sont sauvegardés. Carte adaptée au niveau.
+
+Rez-de-chaussée enrichi : transats et linge du spa, lecture, chaises du restaurant, eau au bar, rangements de maintenance, accès signalés. Les clients itinérants respectent les collisions et le parcours du voyageur renard évite la cuisine. Artwork temporaire conservé pendant le chargement du modèle 3D.
+
+Test : node gc-shift/codex/verification/test-exploration.cjs /chemin/vers/three-r128.cjs
