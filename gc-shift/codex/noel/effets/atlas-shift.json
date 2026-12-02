@@ -1,0 +1,48 @@
+{
+  "source": "atlas-shift.png",
+  "frameSize": 64,
+  "fps": 12,
+  "framesPerEffect": 8,
+  "effects": [
+    {
+      "id": "glissade",
+      "row": 0,
+      "loop": false
+    },
+    {
+      "id": "neige",
+      "row": 1,
+      "loop": false
+    },
+    {
+      "id": "orbe",
+      "row": 2,
+      "loop": false
+    },
+    {
+      "id": "cristal",
+      "row": 3,
+      "loop": false
+    },
+    {
+      "id": "aspiration",
+      "row": 4,
+      "loop": false
+    },
+    {
+      "id": "electricite",
+      "row": 5,
+      "loop": false
+    },
+    {
+      "id": "humeur",
+      "row": 6,
+      "loop": false
+    },
+    {
+      "id": "musique",
+      "row": 7,
+      "loop": false
+    }
+  ]
+}
