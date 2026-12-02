@@ -532,18 +532,49 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
  #select .cont{margin:0 auto 20px;display:block}
  #select .cont.hidden{display:none!important}
 }
+
+/* ===== Écran titre blanc (même langage que la sélection Codex) ===== */
+#title{background:#fff!important;color:#0a3d2a!important;display:grid!important;grid-template-rows:auto 1fr auto;align-items:center;justify-items:center;padding:6vh 4vw 5vh!important;overflow:hidden}
+#title>:not(.in):not(.trow):not(.tmenu):not(.tver){display:none!important}
+#title::before,#title::after{display:none!important}
+#title .in{position:static!important;transform:none!important;inset:auto!important;width:auto!important;margin:0!important;text-align:center!important;animation:tin .9s cubic-bezier(.2,.8,.2,1) both}
+#title h1.logo img{width:min(64vw,720px)!important;height:auto!important;max-height:none!important;filter:none!important;animation:none!important;display:block;margin:0 auto!important}
+#title .trule,#title .sub,#title .trule span{text-shadow:none!important;filter:none!important}
+#title .trule{display:flex!important;justify-content:center!important;align-items:center;gap:16px;margin-top:14px!important;color:#0a3d2a!important;font:800 13px/1 "Avenir Next",Avenir,sans-serif!important;letter-spacing:.34em!important;text-transform:uppercase}
+#title .trule i{display:block;width:64px;height:1px;background:#0a3d2a;opacity:.5}
+#title .sub{background:none!important;color:#5d6f63!important;transform:none!important;margin-top:10px!important;font:600 10px/1 "Avenir Next",Avenir,sans-serif!important;letter-spacing:.3em!important;text-transform:uppercase;padding:0!important;border:0!important}
+#title .trow{display:flex;justify-content:center;align-items:flex-end;gap:clamp(4px,1.2vw,18px);width:min(94vw,1250px);align-self:center}
+#title .trow .portrait-window{flex:1 1 0;max-width:200px;animation:tpin .8s cubic-bezier(.2,.8,.2,1) both,sfl 5.2s ease-in-out infinite;animation-delay:calc(var(--i)*.08s + .2s),calc(var(--i)*-.7s)}
+#title .tmenu{position:static!important;transform:none!important;inset:auto!important;width:auto!important;display:flex!important;flex-direction:row!important;gap:12px!important;align-items:center!important;animation:tin .9s .5s cubic-bezier(.2,.8,.2,1) both}
+#title .tmenu button{position:static!important;background:#fff!important;color:#0a3d2a!important;border:1px solid #0a3d2a!important;border-radius:0!important;padding:16px 30px!important;font:800 12px/1 "Avenir Next",Avenir,sans-serif!important;letter-spacing:.28em!important;text-transform:uppercase;text-shadow:none!important;box-shadow:none!important;animation:none!important;min-height:48px;transition:background .2s,color .2s}
+#title .tmenu button:first-child{background:#0a3d2a!important;color:#fff!important}
+#title .tmenu button:hover{background:#2f5d46!important;color:#fff!important}
+#title .tmenu button i{display:none!important}
+#title .tmenu button.hidden{display:none!important}
+#title .tver{position:absolute!important;display:block!important;right:18px;bottom:14px;top:auto!important;color:#8a978e!important;font:600 9px/1 ui-monospace,Menlo,monospace!important;letter-spacing:.2em}
+#title .tver b{color:#2f5d46!important}
+@keyframes tin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes tpin{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+@media(max-width:760px){#title{padding:7svh 5vw 6svh!important}
+ #title h1.logo img{width:84vw!important}
+ #title .trule{font-size:10px!important;letter-spacing:.22em!important}#title .trule i{width:28px}
+ #title .trow{flex-wrap:wrap;gap:8px 6px;width:92vw}
+ #title .trow .portrait-window{flex:0 0 22%;max-width:none}
+ #title .tmenu{flex-direction:column!important;width:100%!important}
+ #title .tmenu button{width:100%!important}}
 </style>
 </head>
 <body>
 <canvas id="c"></canvas>
 
 <div id="title" class="screen">
-  <div class="in"><h1 class="logo"><img src="t_logo.png" alt="Garden &amp; City — Shift"></h1><div class="trule"><i></i><span>La nuit avant le réveillon</span><i></i></div><div class="sub">Cauterets · Hautes-Pyrénées · 05 h 00</div></div>
+  <div class="in"><h1 class="logo"><img src="m/wordmark.png" alt="Garden &amp; City — Shift"></h1><div class="trule"><i></i><span>La nuit avant le réveillon</span><i></i></div><div class="sub">Cauterets · Hautes-Pyrénées · 05 h 00</div></div>
   <div class="px l1"></div><div class="px l2"></div><div class="px l3"></div><img class="hero" src="nox_front.png" alt="">
   <canvas id="tsnow"></canvas><div class="tshade"></div>
   <div class="tmarq" aria-hidden="true"><div><span>NUIT&nbsp;·&nbsp;SHIFT&nbsp;·&nbsp;RÉVEILLON&nbsp;·&nbsp;CAUTERETS&nbsp;·&nbsp;</span><span>NUIT&nbsp;·&nbsp;SHIFT&nbsp;·&nbsp;RÉVEILLON&nbsp;·&nbsp;CAUTERETS&nbsp;·&nbsp;</span></div></div>
   <svg class="tbrush" viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true"><path class="b1" d="M-80,700 C300,520 700,760 1100,420 S1500,180 1700,120"/><path class="b2" d="M-80,760 C320,600 760,820 1150,500 S1520,260 1700,210"/></svg>
   <div class="troster" aria-hidden="true"><img src="m/r-alba-pied.png" alt=""><img src="m/r-rico-pied.png" alt=""><img src="m/r-nox-pied.png" alt=""><img src="m/r-perrine-pied.png" alt=""><img src="m/r-mila-pied.png" alt=""><img src="m/r-teo-pied.png" alt=""></div>
+  <div class="trow" aria-hidden="true"><span class="portrait-window" style="--portrait-x:0%;--portrait-y:0%;--i:0"></span><span class="portrait-window" style="--portrait-x:50%;--portrait-y:0%;--i:1"></span><span class="portrait-window" style="--portrait-x:100%;--portrait-y:0%;--i:2"></span><span class="portrait-window" style="--portrait-x:0%;--portrait-y:50%;--i:3"></span><span class="portrait-window" style="--portrait-x:50%;--portrait-y:50%;--i:4"></span><span class="portrait-window" style="--portrait-x:100%;--portrait-y:50%;--i:5"></span><span class="portrait-window" style="--portrait-x:0%;--portrait-y:100%;--i:6"></span></div>
   <nav class="tmenu"><button data-a="new"><i></i>Prendre son service</button><button data-a="cont" class="hidden" id="tCont"><i></i>Continuer</button><button data-a="team"><i></i>Équipiers</button></nav>
   <div class="tver">GC—SHIFT <b>//</b> BUILD 12.02 <b>//</b> 05:00 <b>//</b> −6 °C</div><div class="tflash"></div>
   
