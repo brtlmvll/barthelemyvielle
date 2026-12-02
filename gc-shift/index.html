@@ -534,20 +534,16 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 }
 
 </style>
+<link rel="stylesheet" href="m/mobile-release.css?v=20261202e">
 </head>
 <body>
 <canvas id="c"></canvas>
 
-<div id="title" class="screen">
-  <div class="in"><h1 class="logo"><img src="t_logo.png" alt="Garden &amp; City — Shift"></h1><div class="trule"><i></i><span>La nuit avant le réveillon</span><i></i></div><div class="sub">Cauterets · Hautes-Pyrénées · 05 h 00</div></div>
-  <div class="px l1"></div><div class="px l2"></div><div class="px l3"></div><img class="hero" src="nox_front.png" alt="">
-  <canvas id="tsnow"></canvas><div class="tshade"></div>
-  <div class="tmarq" aria-hidden="true"><div><span>NUIT&nbsp;·&nbsp;SHIFT&nbsp;·&nbsp;RÉVEILLON&nbsp;·&nbsp;CAUTERETS&nbsp;·&nbsp;</span><span>NUIT&nbsp;·&nbsp;SHIFT&nbsp;·&nbsp;RÉVEILLON&nbsp;·&nbsp;CAUTERETS&nbsp;·&nbsp;</span></div></div>
-  <svg class="tbrush" viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true"><path class="b1" d="M-80,700 C300,520 700,760 1100,420 S1500,180 1700,120"/><path class="b2" d="M-80,760 C320,600 760,820 1150,500 S1520,260 1700,210"/></svg>
-  <div class="troster" aria-hidden="true"><img src="m/r-alba-pied.png" alt=""><img src="m/r-rico-pied.png" alt=""><img src="m/r-nox-pied.png" alt=""><img src="m/r-perrine-pied.png" alt=""><img src="m/r-mila-pied.png" alt=""><img src="m/r-teo-pied.png" alt=""></div>
-  <nav class="tmenu"><button data-a="new"><i></i>Prendre son service</button><button data-a="cont" class="hidden" id="tCont"><i></i>Continuer</button><button data-a="team"><i></i>Équipiers</button></nav>
-  <div class="tver">GC—SHIFT <b>//</b> BUILD 12.02 <b>//</b> 05:00 <b>//</b> −6 °C</div><div class="tflash"></div>
-  
+<div id="title" class="screen gc-clean">
+ <div class="in"><p class="eyebrow">CAUTERETS · HAUTES-PYRÉNÉES</p><h1 class="logo"><span>GARDEN &amp; CITY</span><strong>SHIFT</strong></h1><p class="intro">Une équipe. Un hôtel.<br>La nuit vous appartient.</p></div>
+ <div class="troster" aria-label="Les sept équipiers"><figure><span class="portrait-window" style="--portrait-x:0%;--portrait-y:0%"></span><figcaption>Nox</figcaption></figure><figure><span class="portrait-window" style="--portrait-x:50%;--portrait-y:0%"></span><figcaption>Alba</figcaption></figure><figure><span class="portrait-window" style="--portrait-x:100%;--portrait-y:0%"></span><figcaption>Mila</figcaption></figure><figure><span class="portrait-window" style="--portrait-x:0%;--portrait-y:50%"></span><figcaption>Rico</figcaption></figure><figure><span class="portrait-window" style="--portrait-x:50%;--portrait-y:50%"></span><figcaption>Téo</figcaption></figure><figure><span class="portrait-window" style="--portrait-x:100%;--portrait-y:50%"></span><figcaption>Perrine</figcaption></figure><figure><span class="portrait-window" style="--portrait-x:0%;--portrait-y:100%"></span><figcaption>Noam</figcaption></figure></div>
+ <nav class="tmenu" aria-label="Démarrer"><button data-a="new">PRENDRE SON SERVICE <span>↗</span></button><button data-a="cont" class="hidden" id="tCont">CONTINUER</button><button data-a="team">DÉCOUVRIR L’ÉQUIPE</button></nav>
+ <div class="tver">LA NUIT AVANT LE RÉVEILLON <span>05:00 · −6 °C</span></div><canvas id="tsnow" hidden></canvas>
 </div>
 
 <div id="select" class="screen hidden gc-auberge">
@@ -564,7 +560,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   <div id="prompt" class="hidden"></div>
   <button id="act">ACTION</button>
   <div id="joy" class="hidden"><i></i></div>
-  <div class="zm"><button id="zIn" aria-label="Zoom avant">+</button><button id="zOut" aria-label="Zoom arrière">−</button></div>
+  <div class="zm" aria-label="Zoom de la caméra"><small>ZOOM</small><button id="zIn" aria-label="Zoom avant">+</button><button id="zOut" aria-label="Zoom arrière">−</button></div>
   <div class="help">ZQSD / flèches : bouger · glisser : caméra · E : agir · Tab : grille</div>
 </div>
 
@@ -676,8 +672,6 @@ const goSel=()=>{sfx('declic-cle',.5);veil(()=>{$('title').classList.add('hidden
 $('title').querySelector('.tmenu').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();if(b.dataset.a=='cont'){sfx('declic-cle',.5);veil(()=>{$('title').classList.add('hidden');$('cont').click()})}else goSel()});
 $('title').querySelectorAll('.tmenu button').forEach(b=>b.addEventListener('mouseenter',()=>beep(880+Math.random()*80,.05,.03)));
 $('title').addEventListener('click',goSel);
-(()=>{const cv=$('tsnow'),c=cv.getContext('2d');let F=[];const rs=()=>{cv.width=innerWidth;cv.height=innerHeight;F=[...Array(innerWidth<760?60:140)].map(()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:.6+Math.random()*2.2,v:.3+Math.random()*.9,w:Math.random()*6}))};rs();addEventListener('resize',rs);
- const tick=t=>{if($('title').classList.contains('hidden'))return;c.clearRect(0,0,cv.width,cv.height);c.fillStyle='rgba(255,255,255,.85)';F.forEach(f=>{f.y+=f.v;f.x+=Math.sin(t/900+f.w)*.4;if(f.y>cv.height){f.y=-4;f.x=Math.random()*cv.width}c.globalAlpha=.35+f.r/4;c.beginPath();c.arc(f.x,f.y,f.r,0,7);c.fill()});requestAnimationFrame(tick)};requestAnimationFrame(tick)})();
 $('go').addEventListener('click',()=>{if(!unlocked(CH[pick]))return;veil(()=>start(CH[pick]))});
 let SV=null;try{SV=JSON.parse(localStorage.getItem('gcshift')||'null')}catch(e){}
 try{if(localStorage.getItem('gcmenu')=='select'){localStorage.removeItem('gcmenu');$('title').classList.add('hidden');$('select').classList.remove('hidden')}}catch(e){}
@@ -686,8 +680,9 @@ if(NX&&CH.find(c=>c.id==NX)){SV=null;$('title').classList.add('hidden');setTimeo
 if(SV&&CH.find(c=>c.id==SV.ch)){$('tCont').classList.remove('hidden');$('tCont').lastChild.textContent='Continuer · '+CH.find(c=>c.id==SV.ch).n;$('cont').textContent='Continuer avec '+CH.find(c=>c.id==SV.ch).n;$('cont').classList.remove('hidden');$('cont').addEventListener('click',()=>start(CH.find(c=>c.id==SV.ch),SV))}
 
 /* ---------- THREE ---------- */
-const cv=$('c'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
-const MOB=matchMedia('(pointer:coarse)').matches;let DPR=Math.min(devicePixelRatio,MOB?1.5:2);R.setPixelRatio(DPR);
+const MOBILE_RENDER=matchMedia('(pointer:coarse)').matches||innerWidth<760;
+const cv=$('c'),R=new THREE.WebGLRenderer({canvas:cv,antialias:!MOBILE_RENDER,powerPreference:'high-performance'});
+const MOB=matchMedia('(pointer:coarse)').matches;let DPR=Math.min(devicePixelRatio,MOB?1.25:1.5);R.setPixelRatio(DPR);
 const scene=new THREE.Scene();scene.background=new THREE.Color('#d3dfe8');scene.fog=new THREE.Fog('#d3dfe8',45,115);
 const cam=new THREE.PerspectiveCamera(50,1,.3,300);
 const HEMI=new THREE.HemisphereLight('#ffffff','#dfe6e0',.63);scene.add(HEMI);
@@ -712,7 +707,7 @@ const WH=2.7,WALLS=[];
 /* UV à l'échelle du monde : la texture garde sa taille quelle que soit la longueur du mur */
 function wuv(m,k){const g=m.geometry,p=g.parameters,uv=g.attributes.uv,F=[[p.depth,p.height],[p.depth,p.height],[p.width,p.depth],[p.width,p.depth],[p.width,p.height],[p.width,p.height]];
  for(let f=0;f<6;f++)for(let v=0;v<4;v++){const i=f*4+v;uv.setXY(i,uv.getX(i)*F[f][0]/k,uv.getY(i)*F[f][1]/k)}uv.needsUpdate=true;return m}
-function TXM(u,c){const t=new THREE.TextureLoader().load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=16;return new THREE.MeshToonMaterial({color:c,map:t,gradientMap:gm})}
+function TXM(u,c){const t=new THREE.TextureLoader().load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=MOB?2:4;return new THREE.MeshToonMaterial({color:c,map:t,gradientMap:gm})}
 const M_ENDUIT=TXM('m/p-enduit-mineral.jpg','#ffffff'),M_BOIS=TXM('m/p-boiserie-sauge.jpg','#ffffff');
 /* papiers peints Midjourney de Bart (motifs Garden & City), un par secteur */
 const MWP={};const wpOf=(x,z)=>{const k=x<-3?'couloir':z<-6&&x<8?'spa':x>=8&&z<6?'resto':z<3?'bar':'hall';return MWP[k]||(MWP[k]=TXM('m/mj-mur-'+k+'.jpg','#ffffff'))};
@@ -1033,7 +1028,7 @@ const dog=new THREE.Group();(()=>{const P=(geo,col,x,y,z,rx=0)=>{const m=new THR
  dog.userData.tail=P(new THREE.CylinderGeometry(.04,.05,.32,5),'#b07a4a',0,.7,-.46,-.9);})();
 dog.position.set(-8,0,29);scene.add(dog);
 /* neige */
-const SN=MOB?450:900,snG=new THREE.BufferGeometry(),snP=new Float32Array(SN*3);for(let i=0;i<SN;i++){snP[i*3]=Math.random()*80-40;snP[i*3+1]=Math.random()*22;snP[i*3+2]=Math.random()*70-30}
+const SN=MOB?100:320,snG=new THREE.BufferGeometry(),snP=new Float32Array(SN*3);for(let i=0;i<SN;i++){snP[i*3]=Math.random()*80-40;snP[i*3+1]=Math.random()*22;snP[i*3+2]=Math.random()*70-30}
 snG.setAttribute('position',new THREE.BufferAttribute(snP,3));
 /* guirlandes lumineuses : auvent de la galerie, clôture, sapin du parvis */
 const GARL=[];(()=>{const geo=new THREE.SphereGeometry(.07,6,4),mA=new THREE.MeshBasicMaterial({color:'#fff2c9'}),mB=new THREE.MeshBasicMaterial({color:'#9fe3b8'});
@@ -1167,7 +1162,7 @@ addEventListener('keyup',e=>keys[e.code]=false);
 const ptr={};
 cv.addEventListener('pointerdown',e=>{
  if(S.paused)return;cv.setPointerCapture(e.pointerId);
- const joy=e.pointerType=='touch'&&e.clientX<innerWidth/2&&!Object.values(ptr).some(p=>p.j);
+ const joy=e.pointerType=='touch'&&e.clientX<innerWidth*.45&&e.clientY>innerHeight*.55&&!Object.values(ptr).some(p=>p.j);
  ptr[e.pointerId]={x:e.clientX,y:e.clientY,sx:e.clientX,sy:e.clientY,j:joy};
  if(joy){const j=$('joy');j.classList.remove('hidden');j.style.left=e.clientX+'px';j.style.top=e.clientY+'px';j.firstChild.style.transform=''}
 });
@@ -1183,9 +1178,10 @@ $('bMenu').addEventListener('click',()=>{if(dOpen)return;S.paused=true;save();$(
 $('pC').addEventListener('click',()=>{save();try{localStorage.setItem('gcmenu','select')}catch(e){}veil(()=>location.reload())});$('pT').addEventListener('click',()=>{save();location.reload()});
 $('bQ').addEventListener('click',()=>$('quests').classList.toggle('hidden'));
 document.querySelector('#quests h3').addEventListener('click',()=>$('quests').classList.toggle('min'));
-$('quests').classList.add('min');
-let cd=innerWidth<760?6.5:7,lastMove=-9999;const zoom=d=>cd=Math.max(4.5,Math.min(22,cd+d));window.GCCD=v=>cd=v;
-$('zIn').addEventListener('click',()=>zoom(-2));$('zOut').addEventListener('click',()=>zoom(2));
+$('quests').classList.add('min');if(MOB||innerWidth<760)$('quests').classList.add('hidden');
+let cd=innerWidth<760?9:7,lastMove=-9999;const zoom=d=>cd=Math.max(4.5,Math.min(22,cd+d));window.GCCD=v=>cd=v;
+$('zIn').addEventListener('click',()=>zoom(-1.5));$('zOut').addEventListener('click',()=>zoom(1.5));
+for(const id of ['zIn','zOut']){$(id).addEventListener('pointerdown',e=>e.stopPropagation());$(id).style.touchAction='manipulation';}
 cv.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY>0?1.2:-1.2)},{passive:false});
 let pinch=0;
 
@@ -1555,16 +1551,8 @@ function start(c,sv){
  splash('Nuit 1');setTimeout(()=>{if(!dOpen)
  dialog([['{me}','Début du service au Garden & City. Le hall est calme… pour l’instant.'],['{me}','Ma mission de départ : '+(QUESTS.find(q=>q.req==NODES[c.start].id)||QUESTS[0]).n+'. Les marqueurs verts au-dessus des lieux indiquent les missions accessibles.'],['{me}','Cadenas = compétence à débloquer : j’appuie sur « Grille » (elle clignote quand j’ai des points), je choisis une case voisine et je la débloque. Les cristaux verts rapportent des points.']])},1700);
 }
-/* flou optique façon maquette (tilt-shift) : net au centre, flou en haut et en bas */
-const TS=(()=>{const mk=()=>new THREE.WebGLRenderTarget(4,4,{minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter});
- const A=mk(),B=new THREE.WebGLRenderTarget(4,4,{minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter});
- const mat=dir=>new THREE.ShaderMaterial({uniforms:{t:{value:null},px:{value:new THREE.Vector2()},dir:{value:dir},amt:{value:MOB?2.2:3.2}},vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',
-  fragmentShader:'uniform sampler2D t;uniform vec2 px,dir;uniform float amt;varying vec2 v;void main(){float f=smoothstep(.12,.5,abs(v.y-.52))*amt;vec4 c=texture2D(t,v)*.2270;vec2 o=dir*px*f;c+=(texture2D(t,v+o*1.385)+texture2D(t,v-o*1.385))*.3162;c+=(texture2D(t,v+o*3.231)+texture2D(t,v-o*3.231))*.0703;if(dir.y>.5)c.rgb*=mix(1.,.8,smoothstep(.42,.95,length((v-.5)*vec2(1.1,1.))*1.25));gl_FragColor=c;}',depthTest:false,depthWrite:false});
- const H=mat(new THREE.Vector2(1,0)),V=mat(new THREE.Vector2(0,1)),q=new THREE.Mesh(new THREE.PlaneGeometry(2,2),H),sc=new THREE.Scene(),oc=new THREE.OrthographicCamera(-1,1,1,-1,0,1);sc.add(q);
- const sz=new THREE.Vector2();let on=false;
- return{size(){R.getDrawingBufferSize(sz);A.setSize(sz.x,sz.y);B.setSize(sz.x>>1,sz.y>>1);H.uniforms.px.value.set(1/sz.x,1/sz.y);V.uniforms.px.value.set(2/sz.x,2/sz.y)},
-  render(){if(!on){R.render(scene,cam);return}R.setRenderTarget(A);R.render(scene,cam);q.material=H;H.uniforms.t.value=A.texture;R.setRenderTarget(B);R.render(sc,oc);q.material=V;V.uniforms.t.value=B.texture;R.setRenderTarget(null);R.render(sc,oc)},
-  set on(v){on=v}}})();window.GCTS=v=>TS.on=v;
+/* Rendu direct : aucun flou, aucune passe de post-traitement. */
+const TS={size(){},render(){R.render(scene,cam)},set on(v){}};window.GCTS=()=>false;
 function resize(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();TS.size()}
 addEventListener('resize',resize);resize();
 let last=performance.now();const CT=new THREE.Vector3(15,0,27);let CD=12,MOVT=0,EXT=0;const LEAD={x:0,z:0};
@@ -1580,7 +1568,7 @@ function reactUpd(dt,t){if(!P)return;
  for(const s2 of STEPS){const k=(t-s2.t)/14000;s2.m.material.opacity=Math.max(0,.7*(1-k))}}
 let FTA=16,FTN=0;
 function loop(t){
- const dt=Math.min(.05,(t-last)/1000);FTA=FTA*.95+(t-last)*.05;if(++FTN%120==0&&P){if(FTA>24&&DPR>.75){DPR=Math.max(.75,DPR-.15);R.setPixelRatio(DPR);TS.size()}else if(FTA<15&&DPR<Math.min(devicePixelRatio,MOB?1.5:2)){DPR=Math.min(devicePixelRatio,MOB?1.5:2,DPR+.1);R.setPixelRatio(DPR);TS.size()}}last=t;
+ const dt=Math.min(.05,(t-last)/1000);FTA=FTA*.95+(t-last)*.05;if(++FTN%120==0&&P){if(FTA>24&&DPR>1){DPR=Math.max(1,DPR-.15);R.setPixelRatio(DPR);TS.size()}else if(FTA<15&&DPR<Math.min(devicePixelRatio,MOB?1.25:1.5)){DPR=Math.min(devicePixelRatio,MOB?1.25:1.5,DPR+.1);R.setPixelRatio(DPR);TS.size()}}last=t;
  if(!P){requestAnimationFrame(loop);return;}
  if(P&&!S.paused){
   let fx=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0)+joyV.x;
