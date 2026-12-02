@@ -687,7 +687,7 @@ if(SV&&CH.find(c=>c.id==SV.ch)){$('tCont').classList.remove('hidden');$('tCont')
 
 /* ---------- THREE ---------- */
 const cv=$('c'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
-const MOB=matchMedia('(pointer:coarse)').matches;R.setPixelRatio(Math.min(devicePixelRatio,MOB?1.5:2));
+const MOB=matchMedia('(pointer:coarse)').matches;let DPR=Math.min(devicePixelRatio,MOB?1.25:1.35);R.setPixelRatio(DPR);
 const scene=new THREE.Scene();scene.background=new THREE.Color('#d3dfe8');scene.fog=new THREE.Fog('#d3dfe8',45,115);
 const cam=new THREE.PerspectiveCamera(50,1,.3,300);
 const HEMI=new THREE.HemisphereLight('#ffffff','#dfe6e0',.63);scene.add(HEMI);
@@ -830,6 +830,14 @@ box(6,0,28,2.4,.5,.7,'#ffffff',{solid:true});box(24-3,0,30,.7,.5,2.4,'#ffffff',{
 /* accueil */
 box(21.6,0,14.2,.8,1.1,5,'#2f5d46',{solid:true});box(21.6,1.1,14.2,1,.12,5.2,'#ffffff');box(23.85,1.2,14.2,.1,1.2,3,'#e2c9a2');
 for(let i=0;i<6;i++)box(23.78,1.4,13+i*.5,.05,.25,.18,'#2fa36b',{edges:false});
+/* sapin sculpté : étages décalés, neige sur chaque étage, tronc */
+function fir(x,z,h=3){const g=new THREE.Group(),n=4,cA=mat('#2f5d46'),cB=mat('#24483a');
+ const tr=new THREE.Mesh(new THREE.CylinderGeometry(.09*h/3,.13*h/3,h*.22,6),mat('#5a4636'));tr.position.y=h*.11;g.add(tr);
+ for(let i=0;i<n;i++){const k=i/(n-1),r=(.62-.4*k)*h/2.4,hh=h*(.36-.06*k),y=h*(.16+.2*i);
+  const c=new THREE.Mesh(new THREE.ConeGeometry(r,hh,8),i%2?cB:cA);c.position.y=y+hh/2;c.rotation.y=i*.4;outline(c,1.05);g.add(c);
+  const sn=new THREE.Mesh(new THREE.ConeGeometry(r*.5,hh*.42,8),SNM);sn.position.y=y+hh*.79;sn.rotation.y=i*.4+.2;g.add(sn)}
+ const top=new THREE.Mesh(new THREE.ConeGeometry(.09,.22,5),SNM);top.position.y=h*.93;g.add(top);
+ g.position.set(x,0,z);g.rotation.y=(x*7+z*3)%6;scene.add(g);return g}
 function plant(x,z){box(x,0,z,.7,.7,.7,'#ffffff',{solid:true});const p=new THREE.Mesh(new THREE.IcosahedronGeometry(.7,0),mat('#5d7f45'));p.position.set(x,1.25,z);outline(p);scene.add(p)}
 /* salon */
 box(.5,0,9,1,.5,3.2,'#5d7f45',{solid:true});box(.05,.5,9,.2,.6,3.2,'#4f6e3c');box(5.5,0,9,1,.5,3.2,'#5d7f45',{solid:true});box(5.95,.5,9,.2,.6,3.2,'#4f6e3c');box(3,0,9,1,.4,1.8,'#e2c9a2',{solid:true});
@@ -845,7 +853,13 @@ tbl(-.5,-4.5);tbl(-.5,1);
 for(let i=0;i<4;i++)box(-14.8,0,6.5+i*2.4,.1,2.2,1.2,'#2fa36b');for(let i=0;i<3;i++)box(-3.2,0,7+i*3.6,.1,2.2,1.2,'#2fa36b');
 box(-19.5,0,15.5,3,.6,4,'#ffffff',{solid:true});box(-19.5,.6,17.2,3,.5,.6,'#dff3e8');box(-22.6,0,11.5,1,.7,1,'#e2c9a2',{solid:true});
 /* soins AIGA : cabines */
-for(let i=0;i<3;i++){box(-22.5,0,-19+i*4,2.6,2.2,.12,'#eef1ec');box(-19.5,0,-17+i*4,.8,.5,2,'#f6f7f4',{solid:true})}
+for(let i=0;i<3;i++){const z0=-19+i*4;
+ const pw=box(-22.5,0,z0,2.6,2.2,.12,'#eef1ec');pw.material=M_BOIS;wuv(pw,.9);box(-22.5,2.2,z0,2.7,.08,.18,'#2f5d46',{edges:false});
+ const zc=-17+i*4;box(-19.5,0,zc,.8,.5,2,'#f6f7f4',{solid:true}).visible=false;
+ [[-19.82,zc-.85],[-19.18,zc-.85],[-19.82,zc+.85],[-19.18,zc+.85]].forEach(([lx,lz])=>box(lx,0,lz,.07,.55,.07,'#5a4636',{edges:false}));
+ box(-19.5,.55,zc,.84,.14,2.04,'#2f5d46');box(-19.5,.69,zc-.75,.6,.08,.36,'#f7f8f5');
+ const tw=box(-19.5,.7,zc+.35,.62,.06,.5,'#dbe6e1');tw.rotation.y=.15;
+ const st=box(-20.4,0,zc+.9,.34,.5,.34,'#5a4636');const cd=new THREE.Mesh(new THREE.CylinderGeometry(.04,.04,.16,8),new THREE.MeshBasicMaterial({color:'#fff2c9'}));cd.position.set(-20.4,.6,zc+.9);scene.add(cd)}
 /* local technique */
 box(16,.6,-20.75,2.2,1.6,.3,'#cfd8d2');for(let i=0;i<4;i++)box(23.6,0,-20+i*1.2,.4,2.4,.25,'#8a9093');box(11,0,-18.5,2,1.8,1.2,'#8a9093',{solid:true});
 /* objets 3D de Codex (gabarits en mètres, monde à l'échelle 1.5) */
@@ -1316,7 +1330,7 @@ function zoneGLB(f,cb){if(!PGL)return;PGL.load('m/'+f+'.gltf.json',g=>{const m=g
 setTimeout(()=>{
  zoneGLB('cx-hall',()=>{hideRegion(-.8,6.8,6.4,14.2);hideSeg(5.5,12.5,18);hideSeg(17.5,24,18);hideSeg(-3,2,3);hideSeg(4,8,3);seg(5.5,18,8,18)});
  zoneGLB('cx-accueil',()=>hideRegion(20.4,23.9,10.6,17.6));
- zoneGLB('cx-jardin',()=>hideRegion(-23.5,23.5,23.4,35.6));
+ zoneGLB('cx-jardin',m=>{hideRegion(-23.5,23.5,23.4,35.6);const pts=[];m.traverse(o=>{if(/^Conifere/.test(o.name)){const v=new THREE.Vector3();o.getWorldPosition(v);const b=new THREE.Box3().setFromObject(o);pts.push([v.x,v.z,b.max.y-b.min.y]);o.visible=false}});pts.forEach(([x,z,h])=>fir(x,z,Math.max(2.2,h)))});
  hideRegion(18.6,23.9,-12.9,-4.7);cuisine();
 },800);
 /* ---------- CUISINE (d'après la planche des décors) ---------- */
@@ -1537,13 +1551,13 @@ function start(c,sv){
  dialog([['{me}','Début du service au Garden & City. Le hall est calme… pour l’instant.'],['{me}','Ma mission de départ : '+(QUESTS.find(q=>q.req==NODES[c.start].id)||QUESTS[0]).n+'. Les marqueurs verts au-dessus des lieux indiquent les missions accessibles.'],['{me}','Cadenas = compétence à débloquer : j’appuie sur « Grille » (elle clignote quand j’ai des points), je choisis une case voisine et je la débloque. Les cristaux verts rapportent des points.']])},1700);
 }
 /* flou optique façon maquette (tilt-shift) : net au centre, flou en haut et en bas */
-const TS=(()=>{const mk=()=>{const o={minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter};return R.capabilities.isWebGL2&&THREE.WebGLMultisampleRenderTarget?new THREE.WebGLMultisampleRenderTarget(4,4,o):new THREE.WebGLRenderTarget(4,4,o)};
+const TS=(()=>{const mk=()=>new THREE.WebGLRenderTarget(4,4,{minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter});
  const A=mk(),B=new THREE.WebGLRenderTarget(4,4,{minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter});
  const mat=dir=>new THREE.ShaderMaterial({uniforms:{t:{value:null},px:{value:new THREE.Vector2()},dir:{value:dir},amt:{value:MOB?2.2:3.2}},vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',
   fragmentShader:'uniform sampler2D t;uniform vec2 px,dir;uniform float amt;varying vec2 v;void main(){float f=smoothstep(.12,.5,abs(v.y-.52))*amt;vec4 c=texture2D(t,v)*.2270;vec2 o=dir*px*f;c+=(texture2D(t,v+o*1.385)+texture2D(t,v-o*1.385))*.3162;c+=(texture2D(t,v+o*3.231)+texture2D(t,v-o*3.231))*.0703;gl_FragColor=c;}',depthTest:false,depthWrite:false});
  const H=mat(new THREE.Vector2(1,0)),V=mat(new THREE.Vector2(0,1)),q=new THREE.Mesh(new THREE.PlaneGeometry(2,2),H),sc=new THREE.Scene(),oc=new THREE.OrthographicCamera(-1,1,1,-1,0,1);sc.add(q);
  const sz=new THREE.Vector2();let on=true;
- return{size(){R.getDrawingBufferSize(sz);A.setSize(sz.x,sz.y);B.setSize(sz.x,sz.y);H.uniforms.px.value.set(1/sz.x,1/sz.y);V.uniforms.px.value.set(1/sz.x,1/sz.y)},
+ return{size(){R.getDrawingBufferSize(sz);A.setSize(sz.x,sz.y);B.setSize(sz.x>>1,sz.y>>1);H.uniforms.px.value.set(1/sz.x,1/sz.y);V.uniforms.px.value.set(2/sz.x,2/sz.y)},
   render(){if(!on){R.render(scene,cam);return}R.setRenderTarget(A);R.render(scene,cam);q.material=H;H.uniforms.t.value=A.texture;R.setRenderTarget(B);R.render(sc,oc);q.material=V;V.uniforms.t.value=B.texture;R.setRenderTarget(null);R.render(sc,oc)},
   set on(v){on=v}}})();window.GCTS=v=>TS.on=v;
 function resize(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();TS.size()}
@@ -1559,8 +1573,9 @@ function reactUpd(dt,t){if(!P)return;
  if(pos.z>18.6&&!S.paused){if(!lastStep||Math.hypot(pos.x-lastStep.x,pos.z-lastStep.z)>.55){const side=STEPS.length%2?.13:-.13,a=P.rotation.y;
   const m=new THREE.Mesh(STG,STM.clone());m.rotation.x=-Math.PI/2;m.scale.set(1,1.6,1);m.rotation.z=-a;m.position.set(pos.x+Math.cos(a)*side,.012,pos.z-Math.sin(a)*side);scene.add(m);STEPS.push({m,t});lastStep={x:pos.x,z:pos.z};if(STEPS.length>60){const o=STEPS.shift();scene.remove(o.m)}}}
  for(const s2 of STEPS){const k=(t-s2.t)/14000;s2.m.material.opacity=Math.max(0,.7*(1-k))}}
+let FTA=16,FTN=0;
 function loop(t){
- const dt=Math.min(.05,(t-last)/1000);last=t;
+ const dt=Math.min(.05,(t-last)/1000);FTA=FTA*.95+(t-last)*.05;if(++FTN%120==0&&P){if(FTA>24&&DPR>.75){DPR=Math.max(.75,DPR-.15);R.setPixelRatio(DPR);TS.size()}else if(FTA<15&&DPR<(MOB?1.25:1.35)){DPR=Math.min(MOB?1.25:1.35,DPR+.1);R.setPixelRatio(DPR);TS.size()}}last=t;
  if(!P){requestAnimationFrame(loop);return;}
  if(P&&!S.paused){
   let fx=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0)+joyV.x;
