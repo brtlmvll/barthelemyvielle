@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head><meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Garden &amp; City — Shift</title>
@@ -711,7 +710,7 @@ const WH=2.7,WALLS=[];
 function wuv(m,k){const g=m.geometry,p=g.parameters,uv=g.attributes.uv,F=[[p.depth,p.height],[p.depth,p.height],[p.width,p.depth],[p.width,p.depth],[p.width,p.height],[p.width,p.height]];
  for(let f=0;f<6;f++)for(let v=0;v<4;v++){const i=f*4+v;uv.setXY(i,uv.getX(i)*F[f][0]/k,uv.getY(i)*F[f][1]/k)}uv.needsUpdate=true;return m}
 function TXM(u,c){const t=new THREE.TextureLoader().load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=16;return new THREE.MeshToonMaterial({color:c,map:t,gradientMap:gm})}
-const M_ENDUIT=mat('#f7f8f5'),M_BOIS=mat('#2f5d46');
+const M_ENDUIT=TXM('m/p-enduit-mineral.jpg','#ffffff'),M_BOIS=TXM('m/p-boiserie-sauge.jpg','#ffffff');
 function seg(xa,za,xb,zb){
  const x=(xa+xb)/2,z=(za+zb)/2,w=Math.abs(xb-xa)||.3,d=Math.abs(zb-za)||.3;
  const wm=box(x,0,z,w,WH,d,'#f6efe0',{solid:true});wm.material=M_ENDUIT;wuv(wm,1.6);
@@ -750,13 +749,13 @@ const planks=(a,b)=>(g,S)=>{g.fillStyle=a;g.fillRect(0,0,S,S);for(let i=0;i<4;i+
 const tiles=(a,j)=>(g,S)=>{g.fillStyle=a;g.fillRect(0,0,S,S);g.fillStyle=j;g.fillRect(0,0,S,5);g.fillRect(0,0,5,S)};
 const check=(a,b)=>(g,S)=>{g.fillStyle=a;g.fillRect(0,0,S,S);g.fillStyle=b;g.fillRect(0,0,S/2,S/2);g.fillRect(S/2,S/2,S/2,S/2)};
 const snowT=(g,S)=>{g.fillStyle='#dde6ec';g.fillRect(0,0,S,S);let r=7;const R2=()=>(r=(r*16807)%2147483647)/2147483647;for(let i=0;i<14;i++){const x=R2()*S,y=R2()*S,rr=40+R2()*90;const gr=g.createRadialGradient(x,y,0,x,y,rr);gr.addColorStop(0,'rgba(170,196,214,.35)');gr.addColorStop(1,'rgba(170,196,214,0)');g.fillStyle=gr;g.fillRect(0,0,S,S)}};
-const FLS={'#efe6d4':[planks('#c9a57c','#c19c72'),2.4],'#e2c9a2':[planks('#8f6c4e','#87654a'),2.4],'#2f5d46':[null,0,'#2f5d46'],
- '#dfe7e6':[tiles('#bfe0d9','#f4fbf9'),1],'#cfd8d2':[tiles('#7f8984','#5f6964'),1.2],'#e9e3d3':[check('#f2f1ea','#2f5d46'),2],
- '#d9d2c3':[tiles('#b7bcb3','#8e948b'),.7],'#55606a':[null,0,'#4f5752'],'#a9c48a':[null,0,'#a9bf93'],'#ffffff':[snowT,14]};
+const FLS={'#efe6d4':['m/s-parquet-chene-fume.jpg',1.8],'#e2c9a2':['m/s-cuisine-ceramique-sauge.jpg',2.2],'#2f5d46':['m/s-moquette-fougeres.jpg',1.6],
+ '#dfe7e6':['m/s-aiga-email-givre.jpg',2.6],'#cfd8d2':['m/s-basalte-veines.jpg',2.2],'#e9e3d3':[check('#f2f1ea','#2f5d46'),2],
+ '#d9d2c3':['m/p-paves-gres-hiver.jpg',1.6],'#55606a':[null,0,'#4f5752'],'#a9c48a':[null,0,'#a9bf93'],'#ffffff':[snowT,14]};
 const FLM={};
 function floorTex(m,t,rx,rz){const c=m.userData.c,f=FLS[c];if(!f){m.material=mat(c);return m}
  if(!f[0]){m.material=new THREE.MeshToonMaterial({color:f[2],gradientMap:gm});return m}
- const p=m.geometry.parameters,tx=(FLM[c]||(FLM[c]=gtex(256,f[0]))).clone();tx.needsUpdate=true;tx.repeat.set(p.width/f[1],p.depth/f[1]);
+ const p=m.geometry.parameters,tx=typeof f[0]=='string'?(()=>{const t=new THREE.TextureLoader().load(f[0]);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=R.capabilities.getMaxAnisotropy();return t})():(FLM[c]||(FLM[c]=gtex(256,f[0]))).clone();tx.needsUpdate=true;tx.repeat.set(p.width/f[1],p.depth/f[1]);
  m.material=new THREE.MeshToonMaterial({map:tx,gradientMap:gm});return m}
 /* ===== CARTE D'APRÈS LE PLAN RÉEL (niveau 1 résidence) ===== */
 const ZONES=[['Cuisine',18.5,24,-13,-4.5],['Accueil',9,24,11,18],['Hall',8,24,6,18],['Salon',-3,8,3,18],['Bar',-3,8,-7,3],['Restaurant',8,24,-13,6],['Piscine',-8,8,-21,-7],['Bassin enfants',-15,-8,-21,-6],['Soins AIGA',-24,-15,-21,-6],['Jacuzzi',-8,-3,-7,5],['Aile des chambres',-24,-3,5,18],['Couloir ouest',-24,-8,-6,5],['Local technique',8,24,-21,-13],['Galerie couverte',-3,24,18,23],['Jardin',-24,24,23,36]];
