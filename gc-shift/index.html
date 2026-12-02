@@ -480,6 +480,19 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #dA[src*='v4-']{clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
 #hud .who,#quests,#form .fl,#sphC,#ds{background:rgba(255,255,255,.86)!important;backdrop-filter:blur(6px)}
 #minimap,#mm{opacity:.9}
+
+/* Sélection : écran de Codex (fond auberge, équipiers en pied) */
+#select.gc-auberge{color:#23332c;background:#f0eadb url("m/selection-auberge.jpg") right center/cover no-repeat!important}
+#select.gc-auberge::before{content:"";position:absolute;background:linear-gradient(90deg,#f3eddff0 0%,#f1ecdde0 72%,#f1ecdd80 100%);inset:0;pointer-events:none}
+#select.gc-auberge :is(header,.cards,.cont,.go){position:relative}
+#select.gc-auberge .card{transform:none;border:1px solid #89998b;box-shadow:none;border-radius:2px;background:#f7f3e8de}
+#select.gc-auberge .card>*{transform:none}
+#select.gc-auberge .card.on{border-inline-start:4px solid #ad6355;background:#f8f2e4}
+#select.gc-auberge .card img,#select.gc-auberge .card img.art{clip-path:none!important;aspect-ratio:auto!important;object-fit:contain!important}
+#select.gc-auberge .card .nm{color:#294d41;letter-spacing:.07em}
+#select.gc-auberge .card .rl{color:#566a5d}
+#select.gc-auberge .go{background:#294d41;color:#f8f1df}
+@media(max-width:720px){#select.gc-auberge{background-position:65% center!important}}
 </style>
 </head>
 <body>
@@ -497,7 +510,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   
 </div>
 
-<div id="select" class="screen hidden">
+<div id="select" class="screen hidden gc-auberge">
   <header><img class="slogo" src="m/wordmark.png" alt="Garden &amp; City — Shift"><div class="srule"><i></i><h2>Choisissez votre équipier</h2><i></i></div><p>Chaque équipier démarre sur une zone différente de la grille</p></header>
   <div class="cards" id="cards"></div>
   <button class="cont hidden" id="cont"></button>
@@ -976,7 +989,7 @@ function moodUpd(){NPCS.forEach(n=>{if(n.m===undefined||!n.o)return;if(!n.mp){n.
  const ps=new THREE.Scene();ps.add(new THREE.HemisphereLight('#ffffff','#9fd6b4',.8));const l=new THREE.DirectionalLight('#fff',.7);l.position.set(3,5,6);ps.add(l);
  const pc=new THREE.PerspectiveCamera(28,1.2,.1,50);pc.position.set(1.4,1.9,5.4);pc.lookAt(0,1.25,0);
  const imgs=document.querySelectorAll('.card img');
- CH.forEach((c,i)=>{if(c.art){imgs[i].src=c.art;imgs[i].classList.add('art');return}const m=makeChar(c,ps);m.rotation.y=.35;pr.render(ps,pc);imgs[i].src=pr.domElement.toDataURL();ps.remove(m)});
+ const RP={nox:1,alba:1,mila:1,rico:1,teo:1,perrine:1,saia:1,elio:1,seve:1};CH.forEach((c,i)=>{if(c.art){imgs[i].src=RP[c.id]?'m/r-'+c.id+'-pied.png':(c.id=='noam'?'m/card-noam.png':c.art);imgs[i].classList.add('art');return}const m=makeChar(c,ps);m.rotation.y=.35;pr.render(ps,pc);imgs[i].src=pr.domElement.toDataURL();ps.remove(m)});
  pr.dispose();}catch(e){}})();
 npcGLB(guest,'np-arrivee');npcGLB(tour,'np-rando-elle');npcGLB(tour2,'np-rando-lui');npcGLB(cat,'chat',1,true);npcGLB(dog,'chien',1,true);
 
