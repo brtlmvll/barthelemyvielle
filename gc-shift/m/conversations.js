@@ -47,6 +47,7 @@ window.GCStories=function(api){
   const c=speaker==='{me}'?S.ch:CH.find(c=>c.n===speaker||(speaker==='Collègue'&&c.id==='rico'));
   const id=c?c.id:['Gonzalo','Direction'].includes(speaker)?'gonzalo':null;
   const e=emotions[emotion]??0;
+  if(speaker==='Marouwa'){const me=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:2})[emotion]??0;return{src:'m/marouwa-expressions.png',width:768,height:512,frame:[me%3*256,Math.floor(me/3)*256,256,256],label:'Marouwa'};}
   if(id==='gonzalo'){const ge=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:3})[emotion]??0;return{src:'m/gonzalo-expressions.png',width:1536,height:1024,frame:[ge%3*512,Math.floor(ge/3)*512,512,512],label:'Gonzalo'};}
   if(id&&rows[id]!==undefined)return{src:'m/expressions-equipe.png',width:1536,height:1024,frame:[1073+e*77,rows[id],76,116],label:c.n};
   if(c)return{src:c.bust||c.art,label:c.n};
