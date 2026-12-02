@@ -482,12 +482,12 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #minimap,#mm{opacity:.9}
 
 /* Sélection : écran de Codex (fond auberge, équipiers en pied) */
-#select.gc-auberge{color:#23332c;background:#f0eadb url("m/selection-auberge.jpg") right center/cover no-repeat!important}
-#select.gc-auberge::before{content:"";position:absolute;background:linear-gradient(90deg,#f3eddff0 0%,#f1ecdde0 72%,#f1ecdd80 100%);inset:0;pointer-events:none}
+#select.gc-auberge{color:#23332c;background:#fff!important}
+
 #select.gc-auberge :is(header,.cards,.cont,.go){position:relative}
-#select.gc-auberge .card{transform:none;border:1px solid #89998b;box-shadow:none;border-radius:2px;background:#f7f3e8de}
+#select.gc-auberge .card{transform:none;border:0;box-shadow:none;border-radius:0;background:#fff}
 #select.gc-auberge .card>*{transform:none}
-#select.gc-auberge .card.on{border-inline-start:4px solid #ad6355;background:#f8f2e4}
+#select.gc-auberge .card.on{border:0;background:#fff}
 #select.gc-auberge .card img,#select.gc-auberge .card img.art{clip-path:none!important;aspect-ratio:auto!important;object-fit:contain!important}
 #select.gc-auberge .card .nm{color:#294d41;letter-spacing:.07em}
 #select.gc-auberge .card .rl{color:#566a5d}
@@ -990,7 +990,7 @@ function moodUpd(){NPCS.forEach(n=>{if(n.m===undefined||!n.o)return;if(!n.mp){n.
  const ps=new THREE.Scene();ps.add(new THREE.HemisphereLight('#ffffff','#9fd6b4',.8));const l=new THREE.DirectionalLight('#fff',.7);l.position.set(3,5,6);ps.add(l);
  const pc=new THREE.PerspectiveCamera(28,1.2,.1,50);pc.position.set(1.4,1.9,5.4);pc.lookAt(0,1.25,0);
  const imgs=document.querySelectorAll('.card img');
- const RP={nox:1,alba:1,mila:1,rico:1,teo:1,perrine:1,saia:1,elio:1,seve:1};CH.forEach((c,i)=>{if(c.art){imgs[i].src=RP[c.id]?'m/r-'+c.id+'-pied.png':(c.id=='noam'?'m/card-noam.png':c.art);imgs[i].classList.add('art');return}const m=makeChar(c,ps);m.rotation.y=.35;pr.render(ps,pc);imgs[i].src=pr.domElement.toDataURL();ps.remove(m)});
+ const RP={nox:1,alba:1,mila:1,rico:1,teo:1,perrine:1,saia:1,elio:1,seve:1};CH.forEach((c,i)=>{if(c.art){imgs[i].src=RP[c.id]?'m/r-'+c.id+'-buste.png':c.art;imgs[i].classList.add('art');return}const m=makeChar(c,ps);m.rotation.y=.35;pr.render(ps,pc);imgs[i].src=pr.domElement.toDataURL();ps.remove(m)});
  pr.dispose();}catch(e){}})();
 npcGLB(guest,'np-arrivee');npcGLB(tour,'np-rando-elle');npcGLB(tour2,'np-rando-lui');npcGLB(cat,'chat',1,true);npcGLB(dog,'chien',1,true);
 
@@ -1441,7 +1441,17 @@ function start(c,sv){
  splash('Nuit 1');setTimeout(()=>{if(!dOpen)
  dialog([['{me}','Début du service au Garden & City. Le hall est calme… pour l’instant.'],['{me}','Ma mission de départ : '+(QUESTS.find(q=>q.req==NODES[c.start].id)||QUESTS[0]).n+'. Les marqueurs verts au-dessus des lieux indiquent les missions accessibles.'],['{me}','Cadenas = compétence à débloquer : j’appuie sur « Grille » (elle clignote quand j’ai des points), je choisis une case voisine et je la débloque. Les cristaux verts rapportent des points.']])},1700);
 }
-function resize(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}
+/* flou optique façon maquette (tilt-shift) : net au centre, flou en haut et en bas */
+const TS=(()=>{const mk=()=>{const o={minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter};return R.capabilities.isWebGL2&&THREE.WebGLMultisampleRenderTarget?new THREE.WebGLMultisampleRenderTarget(4,4,o):new THREE.WebGLRenderTarget(4,4,o)};
+ const A=mk(),B=new THREE.WebGLRenderTarget(4,4,{minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter});
+ const mat=dir=>new THREE.ShaderMaterial({uniforms:{t:{value:null},px:{value:new THREE.Vector2()},dir:{value:dir},amt:{value:MOB?2.2:3.2}},vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',
+  fragmentShader:'uniform sampler2D t;uniform vec2 px,dir;uniform float amt;varying vec2 v;void main(){float f=smoothstep(.12,.5,abs(v.y-.52))*amt;vec4 c=texture2D(t,v)*.2270;vec2 o=dir*px*f;c+=(texture2D(t,v+o*1.385)+texture2D(t,v-o*1.385))*.3162;c+=(texture2D(t,v+o*3.231)+texture2D(t,v-o*3.231))*.0703;gl_FragColor=c;}',depthTest:false,depthWrite:false});
+ const H=mat(new THREE.Vector2(1,0)),V=mat(new THREE.Vector2(0,1)),q=new THREE.Mesh(new THREE.PlaneGeometry(2,2),H),sc=new THREE.Scene(),oc=new THREE.OrthographicCamera(-1,1,1,-1,0,1);sc.add(q);
+ const sz=new THREE.Vector2();let on=true;
+ return{size(){R.getDrawingBufferSize(sz);A.setSize(sz.x,sz.y);B.setSize(sz.x,sz.y);H.uniforms.px.value.set(1/sz.x,1/sz.y);V.uniforms.px.value.set(1/sz.x,1/sz.y)},
+  render(){if(!on){R.render(scene,cam);return}R.setRenderTarget(A);R.render(scene,cam);q.material=H;H.uniforms.t.value=A.texture;R.setRenderTarget(B);R.render(sc,oc);q.material=V;V.uniforms.t.value=B.texture;R.setRenderTarget(null);R.render(sc,oc)},
+  set on(v){on=v}}})();window.GCTS=v=>TS.on=v;
+function resize(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();TS.size()}
 addEventListener('resize',resize);resize();
 let last=performance.now();const CT=new THREE.Vector3(15,0,27);let CD=12,MOVT=0,EXT=0;const LEAD={x:0,z:0};
 /* décor qui réagit : objets légers bousculés, traces de pas dans la neige */
@@ -1499,7 +1509,7 @@ function loop(t){
   {const ct=t/4000;cat.position.set(6+Math.cos(ct)*2.2,0,30+Math.sin(ct*1.3)*1.6);cat.rotation.y=Math.atan2(-Math.sin(ct),Math.cos(ct*1.3)*1.3)+Math.PI/2;cat.userData.tail.rotation.z=Math.sin(t/300)*.4}}
  burUpd(dt);kidsUpd(t,dt);if(P){debrisUpd(t);drawMap();compass(t);if(((t/500)|0)%2==0)ambUpdate(pos.z>18.2)}
  if(P&&t-(window._sv||0)>5000){window._sv=t;save()}
- if(!P){const a=t/9000;cam.position.set(Math.sin(a)*24,10,14+Math.cos(a)*24);cam.lookAt(0,1.5,6);R.render(scene,cam);requestAnimationFrame(loop);return}
+ if(!P){const a=t/9000;cam.position.set(Math.sin(a)*24,10,14+Math.cos(a)*24);cam.lookAt(0,1.5,6);TS.render();requestAnimationFrame(loop);return}
  const tgt=BT.on?BT.c:(P?P.position:pos);const mv=t-lastMove<250;MOVT=mv?MOVT+dt:Math.max(0,MOVT-dt*1.5);
  const zb={'Restaurant':2,'Piscine':3,'Jardin':3.5,'Galerie couverte':1,'Hall':1.2,'Aile des chambres':1,'Bassin enfants':1.5}[zoneAt(pos.x,pos.z)]||0;
  EXT+=(Math.min(5,Math.max(0,MOVT-1.2)*2.2)+zb-EXT)*Math.min(1,dt*1.2);const ld=Math.min(1.8,MOVT*1.2),ry=P?P.rotation.y:0;LEAD.x+=(Math.sin(ry)*ld-LEAD.x)*Math.min(1,dt*2);LEAD.z+=(Math.cos(ry)*ld-LEAD.z)*Math.min(1,dt*2);
@@ -1511,7 +1521,7 @@ function loop(t){
   WALLS.forEach(w=>{let cut=false;const N=w.xa!==undefined?8:0;for(let i=0;i<=N&&!cut;i++){const px=N?w.xa+(w.xb-w.xa)*i/N:w.x,pz=N?w.za+(w.zb-w.za)*i/N:w.z,wx=px-tgt.x,wz=pz-tgt.z,tt=wx*ux+wz*uz,pp=Math.abs(wx*uz-wz*ux);if(tt>.4&&tt<cl+2&&pp<3)cut=true}
    if(w.wide){const tt=(w.z-tgt.z)*uz;if(tt>-.6&&tt<cl+2)cut=true}const goal=cut?.12:1;w.k+=(goal-w.k)*Math.min(1,dt*8);
    if(w.b)w.m.visible=w.k>.5;else{w.m.scale.y=w.k;w.m.position.y=WH*w.k/2}})}
- R.render(scene,cam);requestAnimationFrame(loop);
+ TS.render();requestAnimationFrame(loop);
 }
 requestAnimationFrame(loop);
 }
