@@ -27,8 +27,8 @@ window.GCStories=function(api){
    steps:[{x:13,z:18.3,label:'Consulter le panneau de la galerie',text:'Le panneau indique le parcours et rappelle de vérifier les conditions à l’accueil avant de partir.'}]}
  ];
  const names={perrine:'Perrine',gonzalo:'Gonzalo',laborde:'Mme Laborde','client-valise':'Voyageur','rando-elle':'Voyageuse'};
- const gonzalo=makeChar({uni:'#3e3940',pants:'#34352e',sash:'#71764b',boots:'#3d3229',hair:'#39291f',skin:'#dbaf83',hs:'short',acc:['radio']});
- gonzalo.scale.setScalar(1.1);gonzalo.position.set(18,0,11.8);gonzalo.rotation.y=-.3;
+ const gonzalo=api.makeActor?api.makeActor({id:'gonzalo',n:'Gonzalo'}):makeChar({uni:'#3e3940',pants:'#34352e',sash:'#71764b',boots:'#3d3229',hair:'#39291f',skin:'#dbaf83',hs:'short',acc:['radio']});
+ if(!api.makeActor)gonzalo.scale.setScalar(.98);gonzalo.position.set(18,0,11.8);gonzalo.rotation.y=-.3;
  COL.push({x1:17.65,x2:18.35,z1:11.45,z2:12.15});
  NPCS.push({o:gonzalo,talkId:'gonzalo',n:'Gonzalo',cls:'Chef de service',org:'Cauterets',m:72,voice:170,say:['On fait simple : un passage libre, un client rassuré, et on avance.','Le planning tient encore. Ne parlons pas trop fort.','Un bon service, c’est surtout une équipe qui se parle.']});
  function actorId(n){

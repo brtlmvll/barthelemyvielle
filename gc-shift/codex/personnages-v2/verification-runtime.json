@@ -1,0 +1,28 @@
+{
+  "characters": [
+    {
+      "id": "nox",
+      "height": 2.55,
+      "foot": 0
+    },
+    {
+      "id": "gonzalo",
+      "height": 2.68,
+      "foot": 0
+    },
+    {
+      "id": "marouwa",
+      "height": 2.65,
+      "foot": 2.220446049250313e-16
+    }
+  ],
+  "checks": [
+    "three character heights normalized with grounded feet",
+    "animated source transform preserved",
+    "UV face maps preserved",
+    "toon conversion retains base color",
+    "painted face excluded from outlines",
+    "game script syntax",
+    "snow step and roof snow audio create no sources"
+  ]
+}

@@ -63,3 +63,18 @@
 @media(max-width:760px){#title.gc-clean .troster{max-height:300px}#title.gc-clean .troster .portrait-window{width:100%!important;height:auto!important;aspect-ratio:1}}
 #title.gc-clean.hidden{display:none!important}
 @media(max-width:760px){#hud .tl{flex-direction:row!important;align-items:center!important}#mm{display:none!important}#hud #act{display:block!important}#hud #form{font-size:9px!important}#hud #form .fl{padding:7px 9px!important;letter-spacing:.04em!important}}
+
+/* Compact HUD: only useful information stays on the scene. */
+#bubs{display:none!important}
+#sphC{display:none!important}
+#hud .who{min-width:0!important;padding:10px 14px!important;box-shadow:none!important;border-radius:4px}
+#hud .who .r,#hud .who .sp{display:none!important}
+#hud .who .n{font-size:15px!important;letter-spacing:.08em!important}
+#mm{top:72px!important;width:120px!important;height:104px!important;border-width:1px!important}
+#form .fl{box-shadow:none!important;border:0!important;border-radius:4px}
+#form button:disabled{display:none!important}
+#form:not(.full):not(.on){opacity:.72}
+#toast{left:12px!important;right:12px!important;top:auto!important;bottom:110px!important;transform:translateY(200px);transition:transform .15s,opacity .15s;opacity:0}
+#toast.show{transform:none!important;opacity:1}
+#toast div{width:max-content;max-width:min(420px,calc(100vw - 24px))!important;font-size:10px!important;letter-spacing:.04em!important;line-height:1.45!important;padding:10px 12px!important;border:0!important;border-radius:5px!important;box-shadow:none!important}
+@media(max-width:760px){#form .fl{min-width:0!important;width:120px}#form:not(.full):not(.on) .fl span{font-size:8px}#mm{display:none!important}#toast{bottom:116px!important;right:82px!important}#toast div{max-width:100%!important}#title.gc-clean .tver{font-size:8px!important}#title.gc-clean .intro br::after{content:' '}}
