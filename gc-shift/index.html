@@ -1361,6 +1361,8 @@ addEventListener('resize',resize);resize();
 let last=performance.now();const CT=new THREE.Vector3(15,0,27);let CD=12,MOVT=0,EXT=0;const LEAD={x:0,z:0};
 function loop(t){
  const dt=Math.min(.05,(t-last)/1000);last=t;
+ // Les menus couvrent entièrement le monde : garder le GPU libre avant la partie.
+ if(!P){requestAnimationFrame(loop);return}
  if(P&&!S.paused){
   let fx=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0)+joyV.x;
   let fy=(keys.KeyW||keys.ArrowUp?1:0)-(keys.KeyS||keys.ArrowDown?1:0)+joyV.y;
