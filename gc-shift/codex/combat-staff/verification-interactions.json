@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "3D actor tap selection",
+    "wall occlusion",
+    "hidden actor rejection",
+    "one greeting per approach",
+    "per-actor reentry cooldown",
+    "tap plays voice and opens dialogue",
+    "paused dialogue prevents duplicate activation",
+    "drag/pinch/cancel/long press do not activate",
+    "animals make their own sound"
+  ]
+}
