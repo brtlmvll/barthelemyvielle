@@ -1,0 +1,90 @@
+{
+  "threeRevision": "128",
+  "loader": "GLTFLoader r128 utilisé par le jeu",
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Work",
+    "Attack",
+    "Hit",
+    "Victory",
+    "Skill"
+  ],
+  "checks": [
+    "syntaxe du jeu",
+    "chargement GLB",
+    "locomotion Idle/Walk/Run",
+    "clips de service et combat",
+    "retour automatique à Idle",
+    "interruption Work par déplacement",
+    "repli Walk pour les autres personnages",
+    "repère Head pour accessoire"
+  ],
+  "poses": [
+    {
+      "clip": "Idle",
+      "bounds": [
+        0.6977284942030906,
+        1.6333400005960461,
+        0.29624728858470917
+      ]
+    },
+    {
+      "clip": "Walk",
+      "bounds": [
+        0.6977284942030906,
+        1.6333400005960461,
+        0.29624728858470917
+      ]
+    },
+    {
+      "clip": "Run",
+      "bounds": [
+        0.6977284942030906,
+        1.5764958815723753,
+        0.9100800885928444
+      ]
+    },
+    {
+      "clip": "Work",
+      "bounds": [
+        0.8709676188620818,
+        1.651139032482619,
+        0.6245364675595366
+      ]
+    },
+    {
+      "clip": "Attack",
+      "bounds": [
+        0.5976881053565279,
+        1.6599606902555661,
+        0.9578936498897591
+      ]
+    },
+    {
+      "clip": "Hit",
+      "bounds": [
+        0.7083221812807944,
+        1.658685283280227,
+        0.4070861090353231
+      ]
+    },
+    {
+      "clip": "Victory",
+      "bounds": [
+        0.8386559775927607,
+        1.6362579167074698,
+        0.3647494122669994
+      ]
+    },
+    {
+      "clip": "Skill",
+      "bounds": [
+        1.2130484086184223,
+        1.6460558124465818,
+        0.5596443846880166
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "compteur": "crédits Codex du compte partagé",
+  "premiereLecture": 496.24619,
+  "lectureAvantPush": 457.89603,
+  "ecartObserve": 38.35016,
+  "limiteMesure": "Première lecture après recherche initiale du contexte. Inclut récupération des références, essais de rendu, premier modèle écarté, reconstruction verte, vérifications et intégration. Activité éventuelle d’autres chats indissociable. Le push et la fin du compte rendu peuvent ajouter de la consommation.",
+  "statut": "Lot pilote uniquement ; aucun engagement automatique des crédits restants."
+}

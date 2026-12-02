@@ -1,0 +1,21 @@
+{
+  "appearanceReference": "GC-Shift-Atelier.html / cauterets/production/modeles/nox.webp",
+  "rigReference": "gc-shift/codex/duo/glb/noam.glb",
+  "sha256": "b89c700d754ca6eea194bf8622029524a2bf531c2e00a90efee9987a178cc9eb",
+  "bytes": 364772,
+  "meshCount": 19,
+  "rigidMeshes": true,
+  "joints": 17,
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Work",
+    "Attack",
+    "Hit",
+    "Victory",
+    "Skill"
+  ],
+  "creditBaseline": 496.24619,
+  "status": "Pilote, intégration et appréciation artistique en jeu à confirmer"
+}
