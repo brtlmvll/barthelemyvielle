@@ -590,7 +590,8 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 <script src="m/world-interaction.js?v=20261202p"></script>
 <script src="m/hotel-map.js?v=20261202p"></script>
 <script src="m/characters-v2.js?v=20261202o"></script>
-<script src="m/exploration.js?v=20261202p"></script>
+<script src="m/environment-style.js?v=20261202q"></script>
+<script src="m/exploration.js?v=20261202q"></script>
 <script src="m/npc-interaction.js?v=20261202p"></script>
 <script src="m/staff-combat.js?v=20261202j"></script>
 <script src="m/conversations.js?v=20261202k"></script>
@@ -1707,9 +1708,9 @@ function loop(t){
  const zb={'Restaurant':2,'Piscine':3,'Jardin':3.5,'Galerie couverte':1,'Hall':1.2,'Aile des chambres':1,'Bassin enfants':1.5}[zoneAt(pos.x,pos.z)]||0;
  EXT+=(Math.min(5,Math.max(0,MOVT-1.2)*2.2)+zb-EXT)*Math.min(1,dt*1.2);const ld=Math.min(1.8,MOVT*1.2),ry=P?P.rotation.y:0;LEAD.x+=(Math.sin(ry)*ld-LEAD.x)*Math.min(1,dt*2);LEAD.z+=(Math.cos(ry)*ld-LEAD.z)*Math.min(1,dt*2);
  {const k=Math.min(1,dt*6);CT.x+=(tgt.x+LEAD.x-CT.x)*k;CT.z+=(tgt.z+LEAD.z-CT.z)*k;CD+=((BT.on?(innerWidth<760?11:7.5):cd+EXT)-CD)*k}
- const ph=BT.on?.5:EXPLORATION?.sector==='outside'?.52:.85+Math.sin(t/5300)*.018,yw=BT.on?BT.yaw+Math.sin(t/2600)*.12:yaw+Math.sin(t/4200)*.04;
+ const ph=BT.on?.5:EXPLORATION?.sector==='outside'?(.8-.55*Math.max(0,Math.min(1,(-pos.z-24)/10))):.85+Math.sin(t/5300)*.018,yw=BT.on?BT.yaw+Math.sin(t/2600)*.12:yaw+Math.sin(t/4200)*.04;
  cam.position.set(CT.x+Math.sin(yw)*CD*Math.cos(ph),CD*Math.sin(ph)+1,CT.z+Math.cos(yw)*CD*Math.cos(ph));
- cam.lookAt(CT.x,1.2,CT.z);
+ cam.lookAt(CT.x,1.2+(!BT.on&&EXPLORATION?.sector==='outside'?Math.max(0,Math.min(1,(-pos.z-24)/10))*2.2:0),CT.z);
  {const cx=cam.position.x-tgt.x,cz=cam.position.z-tgt.z,cl=Math.hypot(cx,cz)||1,ux=cx/cl,uz=cz/cl;
   WALLS.forEach(w=>{let cut=false;const N=w.xa!==undefined?8:0;for(let i=0;i<=N&&!cut;i++){const px=N?w.xa+(w.xb-w.xa)*i/N:w.x,pz=N?w.za+(w.zb-w.za)*i/N:w.z,wx=px-tgt.x,wz=pz-tgt.z,tt=wx*ux+wz*uz,pp=Math.abs(wx*uz-wz*ux);if(tt>.4&&tt<cl+2&&pp<3)cut=true}
    if(w.wide){const tt=(w.z-tgt.z)*uz;if(tt>-.6&&tt<cl+2)cut=true}const goal=cut?.12:1;w.k+=(goal-w.k)*Math.min(1,dt*8);

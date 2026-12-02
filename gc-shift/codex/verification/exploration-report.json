@@ -3,37 +3,37 @@
     {
       "id": "floor1",
       "rooms": 8,
-      "boxes": 293,
+      "boxes": 635,
       "actions": 4,
       "reachableCells": 6866
     },
     {
       "id": "floor2",
       "rooms": 8,
-      "boxes": 300,
+      "boxes": 648,
       "actions": 4,
       "reachableCells": 6840
     },
     {
       "id": "floor3",
       "rooms": 8,
-      "boxes": 307,
+      "boxes": 661,
       "actions": 4,
       "reachableCells": 6814
     },
     {
       "id": "basement",
       "rooms": 4,
-      "boxes": 229,
+      "boxes": 267,
       "actions": 4,
       "reachableCells": 7823
     },
     {
       "id": "outside",
       "rooms": 0,
-      "boxes": 295,
+      "boxes": 391,
       "actions": 3,
-      "reachableCells": 33056
+      "reachableCells": 32806
     }
   ],
   "checks": [
@@ -47,19 +47,24 @@
     "repeated unload removes collisions and scene groups"
   ],
   "passed": true,
-  "browser": {
-    "desktop": "Passed: hall access, all three upper floors, door opening, walking into room, service check, basement, park, custom maps, save/reload and return to ground",
-    "mobileViewport": [
-      390,
-      844
-    ],
-    "mobileRenderBranch": true,
-    "physicalPhone": false,
-    "criticalGroundGoalsReachable": 13,
-    "freshBrowserConsoleErrors": [],
-    "observedSectorCadence": "Around 50–57 fps after warm-up in this browser; no physical-phone guarantee",
-    "rendering": "One generated sector, shared instanced furniture, colored edge batch, dormant ground world hidden, no postprocessing",
-    "directPanelTap": "Passed at 390 × 844: visible stairs sign opens level selector; level entry and return to ground verified",
-    "groundAccessibleCellsAtHalfMetreGrid": 13424
+  "visualPass": {
+    "surfaces": "Native CanvasTextures projected after each instance transform at a consistent world scale; timber, parquet, tatami, linen, stone and snow. Window illustration uses local UVs.",
+    "geometry": "Rounded cushions and mattress; slatted bed heads; framed landscape windows; door frames and handles; open bath with basin; fern leaves; layered snow pines and low snow banks.",
+    "park": "Rounded loop, rotated modular path pieces, continuous terrain beyond playable boundary, low-poly ridge with snowcaps, viewpoint camera.",
+    "service": "Linen appears on the bed after preparation; task effect and reward survive reload. Check positions are near their actual room fixtures.",
+    "geometryChecks": "Shared surface library, finite positions and normals, unit instance bounds for rounded box, pine and mound passed.",
+    "browser": {
+      "viewport": [
+        390,
+        844
+      ],
+      "forcedMobileRendering": true,
+      "physicalPhone": false,
+      "observedParkFps": 53,
+      "consoleErrors": [],
+      "shaderCompilationErrors": [],
+      "tested": "Room entry, material rendering, service check, map updates, park traversal, panorama"
+    },
+    "performance": "Instanced geometry, shared textures, one contact-shadow batch. No postprocessing or blur."
   }
 }
