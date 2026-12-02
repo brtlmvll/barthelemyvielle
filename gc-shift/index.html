@@ -400,6 +400,17 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #dlg .dch button:hover{background:var(--g3)!important;color:#fff!important}
 #select .card[data-i="6"] img{height:min(31vh,255px)!important}
 #dA{filter:drop-shadow(0 10px 18px rgba(10,61,42,.25))}
+#title .tbrush{display:none!important}
+#title .troster{right:-1vw!important;bottom:-3vh!important;justify-content:flex-end}
+#title .troster img{height:min(74vh,700px)!important;margin-left:-13vw!important;filter:drop-shadow(0 24px 30px rgba(0,0,0,.55))!important}
+#title .troster img:nth-child(1){display:none}#title .troster img:nth-child(6){height:min(66vh,620px)!important}
+#title .troster img:nth-child(2),#title .troster img:nth-child(5){height:min(70vh,660px)!important}
+#title .troster img:nth-child(3){height:min(82vh,780px)!important;z-index:2;position:relative}
+#title .troster img:nth-child(4){height:min(76vh,720px)!important;position:relative;z-index:1}
+@media(max-width:760px){#title .troster{right:-30vw!important;opacity:1}#title .troster img{height:52vh!important;margin-left:-22vw!important}#title .troster img:nth-child(3){height:58vh!important}}
+#select .card img,#select .card img.art{height:min(48vh,420px)!important}
+#ds.urgent{background:#c9703c;color:#fff;animation:urg .8s steps(2) infinite}#ds.urgent i{background:#fff}@keyframes urg{50%{opacity:.6}}
+#end .esc{font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.24em;color:var(--g3);margin:4px 0 10px}#end .esc b{font-size:30px;letter-spacing:.08em;margin:0 10px}#end .esc i{font-style:normal;opacity:.55;font-size:10px}
 </style>
 </head>
 <body>
@@ -444,7 +455,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 
 <div id="bubs"></div>
 <canvas id="mm" class="hidden" width="300" height="260"></canvas>
-<div id="battle" class="hidden"><div class="bt"><span class="k">COMBAT</span><b id="bTitle"></b></div><div class="bm" id="bMsg"></div><div class="bc"><div id="bCmd"></div></div><div class="bf"><div id="bMe"></div><div id="bFoes"></div></div></div><div id="veil"></div><div id="end" class="hidden"><div class="ec"><img src="m/c-shift.png" alt="Shift terminé" class="em"><img id="eStamp" class="stamp" alt=""><h2 class="big">Shift OK</h2><p id="eS"></p><h3>Reprendre la nuit avec un autre équipier</h3><div id="eC" class="echars"></div><button class="btn lt" id="eX">Continuer à explorer</button></div></div>
+<div id="battle" class="hidden"><div class="bt"><span class="k">COMBAT</span><b id="bTitle"></b></div><div class="bm" id="bMsg"></div><div class="bc"><div id="bCmd"></div></div><div class="bf"><div id="bMe"></div><div id="bFoes"></div></div></div><div id="veil"></div><div id="end" class="hidden"><div class="ec"><img src="m/c-shift.png" alt="Shift terminé" class="em"><img id="eStamp" class="stamp" alt=""><h2 class="big">Shift OK</h2><div id="eSc" class="esc"></div><p id="eS"></p><h3>Reprendre la nuit avec un autre équipier</h3><div id="eC" class="echars"></div><button class="btn lt" id="eX">Continuer à explorer</button></div></div>
 <div id="pause" class="hidden"><div class="pc"><img src="m/wordmark.png" alt="" style="mix-blend-mode:multiply"><button class="btn" id="pR">Reprendre</button><button class="btn lt" id="pC">Changer d’équipier</button><button class="btn lt" id="pT">Écran titre</button><p>Progression sauvegardée automatiquement.</p></div></div>
 <div id="term" class="hidden"><div class="tc"><div class="th"><b>Poste de réception · Garden &amp; City</b><button class="btn lt" id="tX">Fermer</button></div><div id="tB"></div></div></div>
 <div id="toast"><div id="tI"></div></div>
@@ -458,11 +469,11 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 /* ---------- DATA ---------- */
 const CH=[
- {id:'nox',voice:190,say:['Ronde de 2 h faite. Rien à signaler.','Tu as croisé le chat du jardin ?','Il neige sur le Cabaliros, regarde.'],n:'Nox',r:'Veilleur des Ombres',hair:'#141414',uni:'#3f5a45',art:'m/r-nox-pied.png',bust:'m/r-nox-buste.png',hs:'curly',acc:['radio'],pants:'#2e4636',sash:'#c9b48a',boots:'#c9b48a',skin:'#f0d2b4',radio:1,start:'3,2',base:{vit:4,cha:3,end:6}},
- {id:'alba',voice:330,say:['Le 7 a demandé un réveil à 6 h.','Pense aux arrivées tardives !','Le registre est à jour, chef.'],n:'Alba',r:'Gardienne du Seuil',hs:'short',acc:[],art:'m/r-alba-pied.png',bust:'m/r-alba-buste.png',hair:'#b8582a',uni:'#4f5a3a',pants:'#59613f',sash:'#4f5a3a',boots:'#3d3229',skin:'#e2b48c',start:'1,1',base:{vit:3,cha:6,end:4}},
- {id:'mila',voice:380,say:['Encore une chaussette orpheline…','La 12 est nickel, enfin !','Tu as vu mon chariot ?'],n:'Mila',r:'Fée des Étages',hs:'bob',acc:['apron'],art:'m/r-mila-pied.png',bust:'m/r-mila-buste.png',hair:'#1d1a18',uni:'#6b7350',pants:'#5a6342',sash:'#d8c7a3',boots:'#3d3229',skin:'#e6bf98',start:'5,1',base:{vit:6,cha:4,end:4}},
- {id:'rico',voice:160,say:['Un génépi pour la route ?','Le shaker, tout est dans le poignet.','Ce soir, spritz myrtille.'],n:'Rico',r:'Alchimiste du Bar',hs:'curly',acc:['apronL'],art:'m/r-rico-pied.png',bust:'m/r-rico-buste.png',hair:'#1d1a18',uni:'#e8dcc0',pants:'#5d6545',sash:'#3e3631',boots:'#3d3229',skin:'#c99167',start:'1,3',base:{vit:4,cha:5,end:4}},
- {id:'teo',voice:210,say:['Si ça clignote, c’est normal… je crois.','La chaudière ronronne, bon signe.','Qui a encore branché une bouilloire ?'],n:'Téo',r:'Mage des Machines',hs:'short',acc:['tools'],art:'m/r-teo-pied.png',bust:'m/r-teo-buste.png',hair:'#1d1a18',uni:'#5a6342',pants:'#59613f',sash:'#3e3631',boots:'#3d3229',skin:'#d9a57c',start:'5,3',base:{vit:4,cha:3,end:6}},
+ {id:'nox',mdl:'cx-nox',voice:190,say:['Ronde de 2 h faite. Rien à signaler.','Tu as croisé le chat du jardin ?','Il neige sur le Cabaliros, regarde.'],n:'Nox',r:'Veilleur des Ombres',hair:'#141414',uni:'#3f5a45',art:'m/r-nox-pied.png',bust:'m/r-nox-buste.png',hs:'curly',acc:['radio'],pants:'#2e4636',sash:'#c9b48a',boots:'#c9b48a',skin:'#f0d2b4',radio:1,start:'3,2',base:{vit:4,cha:3,end:6}},
+ {id:'alba',mdl:'cx-alba',voice:330,say:['Le 7 a demandé un réveil à 6 h.','Pense aux arrivées tardives !','Le registre est à jour, chef.'],n:'Alba',r:'Gardienne du Seuil',hs:'short',acc:[],art:'m/r-alba-pied.png',bust:'m/r-alba-buste.png',hair:'#b8582a',uni:'#4f5a3a',pants:'#59613f',sash:'#4f5a3a',boots:'#3d3229',skin:'#e2b48c',start:'1,1',base:{vit:3,cha:6,end:4}},
+ {id:'mila',mdl:'cx-mila',voice:380,say:['Encore une chaussette orpheline…','La 12 est nickel, enfin !','Tu as vu mon chariot ?'],n:'Mila',r:'Fée des Étages',hs:'bob',acc:['apron'],art:'m/r-mila-pied.png',bust:'m/r-mila-buste.png',hair:'#1d1a18',uni:'#6b7350',pants:'#5a6342',sash:'#d8c7a3',boots:'#3d3229',skin:'#e6bf98',start:'5,1',base:{vit:6,cha:4,end:4}},
+ {id:'rico',mdl:'cx-rico',voice:160,say:['Un génépi pour la route ?','Le shaker, tout est dans le poignet.','Ce soir, spritz myrtille.'],n:'Rico',r:'Alchimiste du Bar',hs:'curly',acc:['apronL'],art:'m/r-rico-pied.png',bust:'m/r-rico-buste.png',hair:'#1d1a18',uni:'#e8dcc0',pants:'#5d6545',sash:'#3e3631',boots:'#3d3229',skin:'#c99167',start:'1,3',base:{vit:4,cha:5,end:4}},
+ {id:'teo',mdl:'cx-teo',voice:210,say:['Si ça clignote, c’est normal… je crois.','La chaudière ronronne, bon signe.','Qui a encore branché une bouilloire ?'],n:'Téo',r:'Mage des Machines',hs:'short',acc:['tools'],art:'m/r-teo-pied.png',bust:'m/r-teo-buste.png',hair:'#1d1a18',uni:'#5a6342',pants:'#59613f',sash:'#3e3631',boots:'#3d3229',skin:'#d9a57c',start:'5,3',base:{vit:4,cha:3,end:6}},
  {id:'perrine',mdl:'cx-perrine',voice:340,say:['Le hammam est à 45 degrés, comme mon humeur.','Respirez. Non, pas comme ça.','Les serviettes chaudes sont prêtes. Les clients, moins.'],n:'Perrine',r:'Sylphide des Sources',art:'m/r-perrine-pied.png',bust:'m/r-perrine-buste.png',start:'0,0',base:{vit:4,cha:6,end:5}},
  {id:'noam',mdl:'cx-noam',voice:200,say:['J’ai rangé la réserve. Elle s’est dérangée toute seule.','Trois palettes, zéro bon de livraison. Classique.','Si quelqu’un cherche les rallonges, elles sont dans le sapin.'],n:'Noam',r:'Passeur des Réserves',art:'m/card-noam.png',bust:'m/card-noam.png',start:'6,2',base:{vit:5,cha:3,end:6}},
  {id:'saia',mdl:'alba',lock:['shift',1,'Terminer un shift'],voice:250,say:['La garbure attend depuis 18 h, elle aussi.','Qui a touché à mon poivrier ?'],n:'Saïa',r:'Cheffe des Fourneaux',art:'m/r-saia-pied.png',bust:'m/r-saia-buste.png',start:'0,2',base:{vit:3,cha:4,end:7}},
@@ -960,7 +971,7 @@ function nextDlg(){if(CHO)return;if(!dQ.length){dOpen=false;S.paused=false;$('dl
 $('dlg').addEventListener('click',nextDlg);
 function finish(id){S.done.add(id);energy(30);sfx('quete-validee');if(id=='bar')setTimeout(()=>sfx('verre-rempli'),300);burst(pos.x,pos.z);const g=3+(has('memoire')?1:0);S.sp+=g;splash('Mission accomplie');setTimeout(()=>toast('+'+g+' points de compétence'),900);hud();
  if(S.done.size==QUESTS.length)setTimeout(()=>dialog([['Direction','Service impeccable. Tout l’hôtel dort tranquille ce soir.']],endShift),1900)}
-function endShift(){{const st=$('eStamp');st.src=(S.falls||0)>=3?'m/cx-tampon-verglas.png':SAP.st>=3?'m/cx-tampon-sapin.png':'m/cx-tampon-employe-du-mois.png';st.classList.remove('go');void st.offsetWidth;st.classList.add('go')}let done=[];try{done=JSON.parse(localStorage.getItem('gcdone')||'[]')}catch(e){}if(!done.includes(S.ch.id))done.push(S.ch.id);try{localStorage.setItem('gcdone',JSON.stringify(done));localStorage.removeItem('gcshift')}catch(e){}
+function endShift(){const SC=S.done.size*100+S.orbs*10+(S.wins||0)*50+Math.max(0,SAP.st)*100-(S.falls||0)*20;try{if(SC>lsN('gcbest','0'))localStorage.setItem('gcbest',SC)}catch(e){}setTimeout(()=>{const e=$('eSc');if(e)e.innerHTML='SCORE <b>'+String(Math.max(0,SC)).padStart(5,'0')+'</b> <i>MEILLEUR '+String(lsN('gcbest','0')).padStart(5,'0')+'</i>'},50);{const st=$('eStamp');st.src=(S.falls||0)>=3?'m/cx-tampon-verglas.png':SAP.st>=3?'m/cx-tampon-sapin.png':'m/cx-tampon-employe-du-mois.png';st.classList.remove('go');void st.offsetWidth;st.classList.add('go')}let done=[];try{done=JSON.parse(localStorage.getItem('gcdone')||'[]')}catch(e){}if(!done.includes(S.ch.id))done.push(S.ch.id);try{localStorage.setItem('gcdone',JSON.stringify(done));localStorage.removeItem('gcshift')}catch(e){}
  S.paused=true;chime();$('eS').textContent=S.ch.n+' · '+QUESTS.length+' missions · '+S.orbs+'/'+ORBS.length+' sphères · '+S.un.size+' compétences · '+done.length+'/'+CH.length+' équipiers terminés';
  $('eC').innerHTML=CH.filter(c=>c.id!=S.ch.id&&unlocked(c)).map(c=>`<button data-id="${c.id}" class="${done.includes(c.id)?'ok':''}"><img src="${c.art}" alt="">${esc(c.n)}<small>${esc(c.r)}${done.includes(c.id)?' · déjà fait':''}</small></button>`).join('');$('end').classList.remove('hidden')}
 $('eC').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;try{localStorage.setItem('gcnext',b.dataset.id)}catch(err){}location.reload()});
@@ -1022,7 +1033,7 @@ function music2(){if(MUS||!AC)return;const out=AC.createGain();out.gain.value=.0
 
 /* ---------- BANDEAU TECHNIQUE (esprit Kojima) ---------- */
 let CLK0=0,DSL=0,DAWN=0;function dsUpd(t){if(t-DSL<400)return;DSL=t;if(!CLK0)CLK0=t;const m=Math.min(420,300+(t-CLK0)/5000),hh=String(m/60|0).padStart(2,'0'),mm=String(m%60|0).padStart(2,'0');$('dsT').textContent=hh+':'+mm;$('dsZ').textContent=(zoneAt(pos.x,pos.z)||(pos.z>36?'Rue de la Raillère':'Extérieur')).toUpperCase();
- if(m>=420&&!DAWN){DAWN=1;chime();toast('07:00. Aube. Le petit-déjeuner commence. Personne ne vous a vu partir',1)}}
+ $('ds').classList.toggle('urgent',m>=405&&m<420);if(m>=420&&!DAWN){DAWN=1;chime();toast('07:00. Aube. Le petit-déjeuner commence. Personne ne vous a vu partir',1);setTimeout(()=>{if(!S.paused)endShift()},2600)}}
 /* ---------- PRÉ DES MARMOTTES (au-delà de la rue) ---------- */
 (()=>{let sd=3;const r=()=>(sd=(sd*16807)%2147483647)/2147483647;const gm2=mat('#7fa65a'),gm3=mat('#9cbf6e'),rk=mat('#b9b3a6');
  for(let i=0;i<220;i++){const x=-38+r()*76,z=45.5+r()*18,h=.4+r()*.7;const c=new THREE.Mesh(new THREE.ConeGeometry(.12+r()*.1,h,4),i%2?gm2:gm3);c.position.set(x,h/2,z);c.rotation.y=r()*3;scene.add(c)}
@@ -1087,7 +1098,7 @@ function bAct(k){if(BT.busy||!BT.on)return;const alive=BT.foes.filter(f=>f.hp>0)
  setTimeout(()=>{if(BT.foes.every(f=>f.hp<=0))return battleEnd(1);foeTurn()},800)}
 function foeTurn(){const alive=BT.foes.filter(f=>f.hp>0);let i=0;const nx=()=>{if(!BT.on)return;if(i>=alive.length){BT.busy=false;bRender('À vous.');return}const f=alive[i++];const to=new THREE.Vector3().lerpVectors(f.g.position,P.position,.75);tween(f.g,to,340,true);
   setTimeout(()=>{const d=Math.max(1,2+((Math.random()*3)|0)-Math.floor(stats().end/4));S.hp-=d;popNum(P,'−'+d,'#ffb4a0');document.body.animate([{transform:'translateX(-5px)'},{transform:'translateX(5px)'},{transform:'none'}],{duration:180});bRender(f.n+' mord. −'+d+' PV.');if(S.hp<=0){setTimeout(()=>battleEnd(-1),600);return}setTimeout(nx,420)},170)};nx()}
-function battleEnd(r,fled){BT.on=false;BT.busy=false;$('battle').classList.add('hidden');$('hud').classList.remove('battle');if(MUS&&MUS.g)MUS.g.gain.setTargetAtTime(.32,AC.currentTime,.6);
+function battleEnd(r,fled){if(r>0)S.wins=(S.wins||0)+1;BT.on=false;BT.busy=false;$('battle').classList.add('hidden');$('hud').classList.remove('battle');if(MUS&&MUS.g)MUS.g.gain.setTargetAtTime(.32,AC.currentTime,.6);
  BT.foes.forEach(f=>{f.g.rotation.z=0;f.m.st='flee'});MCOOL=performance.now()+12000;S.paused=false;
  if(r>0){const n=BT.foes.length;S.sp+=n;energy(20);chime();toast(pk(WIN)+' · +'+n+' points',1);S.hp=Math.min(hpMax(),S.hp+6)}
  else if(r<0){S.sp=Math.max(0,S.sp-3);pos.set(15,0,12);S.hp=hpMax();wah();toast(pk(LOSE)+' · −3 points',1)}
@@ -1239,7 +1250,7 @@ function spawnStaff(c){CH.forEach(o=>{if(o.id==c.id)return;if(o.id=='mila'){wand
  const p=STAFFPOS[o.id];if(!p)return;const g=makeSprite(o);g.position.set(p[0],0,p[1]);NPCS.push({o:g,n:o.n,voice:o.voice,say:o.say});COL.push({x1:p[0]-.35,x2:p[0]+.35,z1:p[1]-.35,z2:p[1]+.35})})}
 function start(c,sv){
  spawnStaff(c);S.ch=c;S.un=new Set([c.start]);ambience();music();P=c.art?makeSprite(c):makeChar(c);beep(520,.1);
- $('select').classList.add('hidden');$('hud').classList.remove('hidden');setTimeout(()=>{formHud();formAcc()},300);
+ $('select').classList.add('hidden');$('hud').classList.remove('hidden');CLK0=0;DAWN=0;setTimeout(()=>toast('Objectif : hôtel prêt pour le réveillon avant 07:00. Check-in, chambre 07, sapin du hall',1),4200);setTimeout(()=>{formHud();formAcc()},300);
  $('mm').classList.remove('hidden');$('hN').textContent=c.n;const hb=$('hB');if(c.bust){hb.src=c.bust;hb.style.display=''}else hb.style.display='none';$('hR').textContent=c.r;applySkills();hud();S.paused=false;
  if(sv){S.sp=sv.sp;S.un=new Set(sv.un);S.done=new Set(sv.done);S.ronde=new Set(sv.ronde);sv.orbs.forEach((g,i)=>{if(g&&ORBS[i]){ORBS[i].got=true;S.orbs++}});pos.set(sv.pos[0],0,sv.pos[1]);yaw=sv.yaw||0;
   RONDE.forEach(r=>{if(S.ronde.has(r.n))r.r.material.color.set('#2fa36b')});sv.doors.forEach(k=>{const d=DOORS[k];d.userData.open=true;d.position.y=-WH;const i=COL.findIndex(c=>c.m===d);if(i>=0)COL.splice(i,1)});applySkills();hud();toast('Partie reprise');return}
