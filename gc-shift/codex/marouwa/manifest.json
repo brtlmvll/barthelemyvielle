@@ -1,0 +1,23 @@
+{
+  "name": "Marouwa",
+  "role": "Réceptionniste",
+  "status": "Artwork en pied approuvé dans le chat ; premier rendu 3D à soumettre à Bart avant déclinaison. Prototype géométrique rejeté, exclu de ce lot.",
+  "artwork": "art/marouwa-pied.png",
+  "expressions": {
+    "file": "art/marouwa-expressions.png",
+    "width": 1536,
+    "height": 1024,
+    "columns": 3,
+    "rows": 2,
+    "order": [
+      "neutral",
+      "happy",
+      "worried",
+      "angry",
+      "surprised",
+      "relieved"
+    ]
+  },
+  "representation3D": "À produire depuis les images avec UV et texture ; aucun GLB livré dans ce lot.",
+  "reviewGate": "Un seul aperçu texturé en scène, avis de Bart, puis poursuite de production."
+}
