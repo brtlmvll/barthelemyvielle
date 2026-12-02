@@ -421,6 +421,10 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #title .tmarq{opacity:0!important;animation:none!important}
 @media(max-width:760px){#title .l1{background-size:cover!important;background-position:30% center!important}#title .tshade{background:linear-gradient(0deg,rgba(9,17,28,.95) 0,rgba(9,17,28,.85) 42%,rgba(9,17,28,0) 70%)!important}
  #title .in{right:auto;left:50%;transform:translateX(-50%)!important;top:auto;bottom:34vh;width:84vw;text-align:center!important}#title .tmenu{right:0!important;left:0!important;transform:none!important;width:auto;top:auto;bottom:9vh;align-items:center}}
+#select .card img[src*='v4-']{height:min(30vh,260px)!important;aspect-ratio:1/1!important;object-fit:cover;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+#dA[src*='v4-']{clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+#hud .who,#quests,#form .fl,#sphC,#ds{background:rgba(255,255,255,.86)!important;backdrop-filter:blur(6px)}
+#minimap,#mm{opacity:.9}
 </style>
 </head>
 <body>
@@ -479,13 +483,13 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 /* ---------- DATA ---------- */
 const CH=[
- {id:'nox',mdl:'cx-nox',voice:190,say:['Ronde de 2 h faite. Rien à signaler.','Tu as croisé le chat du jardin ?','Il neige sur le Cabaliros, regarde.'],n:'Nox',r:'Veilleur des Ombres',hair:'#141414',uni:'#3f5a45',art:'m/r-nox-pied.png',bust:'m/r-nox-buste.png',hs:'curly',acc:['radio'],pants:'#2e4636',sash:'#c9b48a',boots:'#c9b48a',skin:'#f0d2b4',radio:1,start:'3,2',base:{vit:4,cha:3,end:6}},
- {id:'alba',mdl:'cx-alba',voice:330,say:['Le 7 a demandé un réveil à 6 h.','Pense aux arrivées tardives !','Le registre est à jour, chef.'],n:'Alba',r:'Gardienne du Seuil',hs:'short',acc:[],art:'m/r-alba-pied.png',bust:'m/r-alba-buste.png',hair:'#b8582a',uni:'#4f5a3a',pants:'#59613f',sash:'#4f5a3a',boots:'#3d3229',skin:'#e2b48c',start:'1,1',base:{vit:3,cha:6,end:4}},
- {id:'mila',mdl:'cx-mila',voice:380,say:['Encore une chaussette orpheline…','La 12 est nickel, enfin !','Tu as vu mon chariot ?'],n:'Mila',r:'Fée des Étages',hs:'bob',acc:['apron'],art:'m/r-mila-pied.png',bust:'m/r-mila-buste.png',hair:'#1d1a18',uni:'#6b7350',pants:'#5a6342',sash:'#d8c7a3',boots:'#3d3229',skin:'#e6bf98',start:'5,1',base:{vit:6,cha:4,end:4}},
- {id:'rico',mdl:'cx-rico',voice:160,say:['Un génépi pour la route ?','Le shaker, tout est dans le poignet.','Ce soir, spritz myrtille.'],n:'Rico',r:'Alchimiste du Bar',hs:'curly',acc:['apronL'],art:'m/r-rico-pied.png',bust:'m/r-rico-buste.png',hair:'#1d1a18',uni:'#e8dcc0',pants:'#5d6545',sash:'#3e3631',boots:'#3d3229',skin:'#c99167',start:'1,3',base:{vit:4,cha:5,end:4}},
- {id:'teo',mdl:'cx-teo',voice:210,say:['Si ça clignote, c’est normal… je crois.','La chaudière ronronne, bon signe.','Qui a encore branché une bouilloire ?'],n:'Téo',r:'Mage des Machines',hs:'short',acc:['tools'],art:'m/r-teo-pied.png',bust:'m/r-teo-buste.png',hair:'#1d1a18',uni:'#5a6342',pants:'#59613f',sash:'#3e3631',boots:'#3d3229',skin:'#d9a57c',start:'5,3',base:{vit:4,cha:3,end:6}},
- {id:'perrine',mdl:'cx-perrine',voice:340,say:['Le hammam est à 45 degrés, comme mon humeur.','Respirez. Non, pas comme ça.','Les serviettes chaudes sont prêtes. Les clients, moins.'],n:'Perrine',r:'Sylphide des Sources',art:'m/r-perrine-pied.png',bust:'m/r-perrine-buste.png',start:'0,0',base:{vit:4,cha:6,end:5}},
- {id:'noam',mdl:'cx-noam',voice:200,say:['J’ai rangé la réserve. Elle s’est dérangée toute seule.','Trois palettes, zéro bon de livraison. Classique.','Si quelqu’un cherche les rallonges, elles sont dans le sapin.'],n:'Noam',r:'Passeur des Réserves',art:'m/card-noam.png',bust:'m/card-noam.png',start:'6,2',base:{vit:5,cha:3,end:6}},
+ {id:'nox',mdl:'cx-nox',voice:190,say:['Ronde de 2 h faite. Rien à signaler.','Tu as croisé le chat du jardin ?','Il neige sur le Cabaliros, regarde.'],n:'Nox',r:'Veilleur des Ombres',hair:'#141414',uni:'#3f5a45',art:'m/v4-nox.jpg',bust:'m/v4-nox.jpg',hs:'curly',acc:['radio'],pants:'#2e4636',sash:'#c9b48a',boots:'#c9b48a',skin:'#f0d2b4',radio:1,start:'3,2',base:{vit:4,cha:3,end:6}},
+ {id:'alba',mdl:'cx-alba',voice:330,say:['Le 7 a demandé un réveil à 6 h.','Pense aux arrivées tardives !','Le registre est à jour, chef.'],n:'Alba',r:'Gardienne du Seuil',hs:'short',acc:[],art:'m/v4-alba.jpg',bust:'m/v4-alba.jpg',hair:'#b8582a',uni:'#4f5a3a',pants:'#59613f',sash:'#4f5a3a',boots:'#3d3229',skin:'#e2b48c',start:'1,1',base:{vit:3,cha:6,end:4}},
+ {id:'mila',mdl:'cx-mila',voice:380,say:['Encore une chaussette orpheline…','La 12 est nickel, enfin !','Tu as vu mon chariot ?'],n:'Mila',r:'Fée des Étages',hs:'bob',acc:['apron'],art:'m/v4-mila.jpg',bust:'m/v4-mila.jpg',hair:'#1d1a18',uni:'#6b7350',pants:'#5a6342',sash:'#d8c7a3',boots:'#3d3229',skin:'#e6bf98',start:'5,1',base:{vit:6,cha:4,end:4}},
+ {id:'rico',mdl:'cx-rico',voice:160,say:['Un génépi pour la route ?','Le shaker, tout est dans le poignet.','Ce soir, spritz myrtille.'],n:'Rico',r:'Alchimiste du Bar',hs:'curly',acc:['apronL'],art:'m/v4-rico.jpg',bust:'m/v4-rico.jpg',hair:'#1d1a18',uni:'#e8dcc0',pants:'#5d6545',sash:'#3e3631',boots:'#3d3229',skin:'#c99167',start:'1,3',base:{vit:4,cha:5,end:4}},
+ {id:'teo',mdl:'cx-teo',voice:210,say:['Si ça clignote, c’est normal… je crois.','La chaudière ronronne, bon signe.','Qui a encore branché une bouilloire ?'],n:'Téo',r:'Mage des Machines',hs:'short',acc:['tools'],art:'m/v4-teo.jpg',bust:'m/v4-teo.jpg',hair:'#1d1a18',uni:'#5a6342',pants:'#59613f',sash:'#3e3631',boots:'#3d3229',skin:'#d9a57c',start:'5,3',base:{vit:4,cha:3,end:6}},
+ {id:'perrine',mdl:'cx-perrine',voice:340,say:['Le hammam est à 45 degrés, comme mon humeur.','Respirez. Non, pas comme ça.','Les serviettes chaudes sont prêtes. Les clients, moins.'],n:'Perrine',r:'Sylphide des Sources',art:'m/v4-perrine.jpg',bust:'m/v4-perrine.jpg',start:'0,0',base:{vit:4,cha:6,end:5}},
+ {id:'noam',mdl:'cx-noam4',voice:200,say:['J’ai rangé la réserve. Elle s’est dérangée toute seule.','Trois palettes, zéro bon de livraison. Classique.','Si quelqu’un cherche les rallonges, elles sont dans le sapin.'],n:'Noam',r:'Passeur des Réserves',art:'m/v4-noam.jpg',bust:'m/v4-noam.jpg',start:'6,2',base:{vit:5,cha:3,end:6}},
  {id:'saia',mdl:'cx-saia',lock:['shift',1,'Terminer un shift'],voice:250,say:['La garbure attend depuis 18 h, elle aussi.','Qui a touché à mon poivrier ?'],n:'Saïa',r:'Cheffe des Fourneaux',art:'m/r-saia-pied.png',bust:'m/r-saia-buste.png',start:'0,2',base:{vit:3,cha:4,end:7}},
  {id:'elio',mdl:'cx-elio',lock:['sph',50,'Retrouver 50 sphères'],voice:200,say:['Table 4 veut du pain. Encore.','Je porte, donc je suis.'],n:'Élio',r:'Funambule de Salle',art:'m/r-elio-pied.png',bust:'m/r-elio-buste.png',start:'3,4',base:{vit:6,cha:5,end:3}},
  {id:'seve',mdl:'cx-seve',lock:['shift',3,'Terminer trois shifts'],voice:300,say:['Le planning est fait. Il est faux, mais il est fait.','On garde le sourire, c’est dans le contrat.'],n:'Sève',r:'Stratège des Plannings',art:'m/r-seve-pied.png',bust:'m/r-seve-buste.png',start:'3,0',base:{vit:4,cha:7,end:4}}
@@ -636,6 +640,7 @@ floorTex(box(0,-.2,40,220,.1,140,'#a9c48a',{edges:false}),TX.grass,55,35);
 floorTex(box(10.5,-.08,20.5,27,.1,5,'#d9d2c3',{edges:false}),IMT('a/sol_paves.jpg'),7,1.4);
 floorTex(box(15,-.08,29,4,.1,13,'#d9d2c3',{edges:false}),IMT('a/sol_paves.jpg'),1,3.4);
 floorTex(box(16,-.07,10,3.2,.1,7,'#2f5d46',{edges:false}),TX.carpet,1.2,2.6);
+floorTex(box(13.25,-.088,-3.5,10.5,.1,19,'#e9e3d3',{edges:false}),IMT('m/tx-damier.jpg'),6,11);
 /* bassins (eau animée, non franchissables) */
 const WATER=[];function water(x,z,w,d,c='#7fcfd0'){const m=new THREE.Mesh(new THREE.PlaneGeometry(w,d),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:.88}));m.rotation.x=-Math.PI/2;m.position.set(x,.06,z);scene.add(m);WATER.push(m);
  box(x,0,z-d/2-.15,w+.6,.25,.3,'#f3e7cc',{solid:true});box(x,0,z+d/2+.15,w+.6,.25,.3,'#f3e7cc',{solid:true});box(x-w/2-.15,0,z,.3,.25,d,'#f3e7cc',{solid:true});box(x+w/2+.15,0,z,.3,.25,d,'#f3e7cc',{solid:true});COL.push({x1:x-w/2,x2:x+w/2,z1:z-d/2,z2:z+d/2});return m}
@@ -675,8 +680,8 @@ poster('a/p1.jpg',8.15,15.5,Math.PI/2);poster('a/p3.jpg',23.8,10,-Math.PI/2);pos
 poster('a/p5.jpg',-2.85,-4,Math.PI/2);poster('a/p6.jpg',23.8,-8,-Math.PI/2);poster('a/p4.jpg',23.8,-2,-Math.PI/2);poster('a/p8.jpg',2,-6.85,0);
 poster('a/p9.jpg',-23.8,-12,Math.PI/2);poster('a/sig.jpg',12,6.15,0,2.1,1.4,1.9);poster('a/pic.jpg',20.5,6.15,0,2.1,1.4,1.9);
 const ORN=[];function crystal(u,x,y,z,h,spin){const t=new THREE.TextureLoader().load(u);const m=new THREE.Mesh(new THREE.PlaneGeometry(h*.71,h),new THREE.MeshBasicMaterial({map:t,blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,side:THREE.DoubleSide}));m.position.set(x,y,z);m.userData={spin,y0:y,ph:Math.random()*6};scene.add(m);ORN.push(m);return m}
-crystal('a/sapin.jpg',9.6,1.5,7.6,3,0);crystal('a/sapin2.jpg',22.4,1.5,7.6,3,0);crystal('a/sapin.jpg',22.4,1.4,-11.6,2.8,0);
-[[12,2.5,9],[19,2.5,10],[16,2.6,15],[2,2.5,8],[2,2.5,14],[14,2.5,-4],[20,2.5,-9],[-4.5,2.4,-3],[0,2.6,-12]].forEach(([x,y,z],i)=>crystal(['a/etoile.jpg','a/flocon.jpg','a/boule.jpg','a/flocon2.jpg'][i%4],x,y,z,.7,1));
+
+;
 [[9.6,7.6],[22.4,7.6],[22.4,-11.6]].forEach(([x,z])=>{[[-.5,.3,'#c0392b'],[.45,.25,'#2f5d46'],[0,.5,'#f3e7cc']].forEach(([dx,dz,c],i)=>{box(x+dx,0,z+dz,.45+i*.08,.38+i*.06,.45,c);box(x+dx,0,z+dz,.08,.4+i*.06,.47,'#e8c46e',{edges:false})})});
 {const pl=new THREE.PointLight('#ffd59a',.8,16);pl.position.set(18,2.4,12);scene.add(pl);const pb=new THREE.PointLight('#ffb978',.8,14);pb.position.set(2,2.4,-2);scene.add(pb)}
 /* accessoires */
@@ -899,14 +904,14 @@ const RENNE=[];(()=>{const cv=document.createElement('canvas');cv.width=cv.heigh
 function rennUpd(t){RENNE.forEach((r,i)=>{const [a,b]=r.g.children;a.material.opacity=.65+Math.sin(t/230+i)*.35;b.material.opacity=.65+Math.sin(t/230+i+3.1)*.35;r.g.children[2].material.opacity=.28+Math.sin(t/900)*.08;
  if(i==0&&P&&!r.seen&&Math.hypot(pos.x-r.x,pos.z-r.z)<3){r.seen=true;chime();babble('Oooh, le grand renne !',300);S.sp++;toast('Le grand renne lumineux est arrivé. Cinq personnes l’ont monté, une seule a lu la notice · +1 point',1);hud()}})}
 /* ---------- ORBS ---------- */
-const ORBS=[];const GLT=[...Array(14).keys()].map(i=>new THREE.TextureLoader().load('m/globe'+i+'.png'));const burT0=new THREE.TextureLoader().load('a/etoile.jpg');
+const ORBS=[];const GLT=[...Array(14).keys()].map(i=>new THREE.TextureLoader().load('m/globe'+i+'.png'));const burT0=(()=>{const cv=document.createElement('canvas');cv.width=cv.height=64;const c=cv.getContext('2d'),g=c.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,.9)');g.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=g;c.fillRect(0,0,64,64);return new THREE.CanvasTexture(cv)})();
 const RING=(()=>{const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');c.strokeStyle='#161a17';c.lineWidth=5;c.beginPath();c.arc(64,64,60,0,7);c.stroke();return new THREE.CanvasTexture(cv)})();
-function sphere(x,z,t){const m=new THREE.Group(),i=ORBS.length;const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:GLT[(i*5)%GLT.length],transparent:true,depthWrite:false}));sp.scale.setScalar(.62);m.add(sp);
- const rg=new THREE.Sprite(new THREE.SpriteMaterial({map:RING,transparent:true,depthWrite:false}));rg.scale.setScalar(.64);m.add(rg);
- const h=new THREE.Sprite(new THREE.SpriteMaterial({map:burT0,color:t?'#ffd27a':'#d8f5e2',blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,opacity:.35}));h.scale.setScalar(1.25);m.add(h);
+function sphere(x,z,t){const m=new THREE.Group(),i=ORBS.length;const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:GLT[(i*5)%GLT.length],transparent:true,depthWrite:false}));sp.scale.setScalar(.42);sp.material.opacity=.92;m.add(sp);
+ const rg=new THREE.Sprite(new THREE.SpriteMaterial({map:RING,transparent:true,depthWrite:false}));rg.scale.setScalar(.44);m.add(rg);
+ const h=new THREE.Sprite(new THREE.SpriteMaterial({map:burT0,color:t?'#e8c46e':'#2fa36b',transparent:true,depthWrite:false,opacity:.25}));h.scale.setScalar(.8);m.add(h);
  m.position.set(x,1,z);scene.add(m);ORBS.push({m,t,got:false})}
 [[12,9,0],[21,12,0],[2,6,0],[-1,-5.5,0],[20,-11,0],[11,0,0],[-12,-3,0],[-6,15,0],[5,-9,0],[-20,30,'lynx'],[22,27,'lynx'],[-20,-19,'lynx'],[10,-20,'lampe'],[22,-15,'lampe']].forEach(([x,z,t])=>sphere(x,z,t));
-{let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;let n=0,k=0;while(n<86&&k<5000){k++;const x=-23.4+rnd()*46.8,z=-20.4+rnd()*82;if(hit(x,z)||hit(x+.5,z)||hit(x-.5,z)||hit(x,z+.5)||hit(x,z-.5))continue;if([[11,33,2.2],[19,31,1.8],[-6,30,2],[3,40,2.4],[-14,40,2.2],[22,41,2],[-20,28,1.6]].some(([cx,cz,r])=>Math.hypot(x-cx,z-cz)<r+.4))continue;if(ORBS.some(o=>Math.hypot(o.m.position.x-x,o.m.position.z-z)<2.2))continue;sphere(x,z,0);n++}}
+{let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;let n=0,k=0;while(n<86&&k<5000){k++;const x=-23.4+rnd()*46.8,z=-20.4+rnd()*82;if(hit(x,z)||hit(x+.5,z)||hit(x-.5,z)||hit(x,z+.5)||hit(x,z-.5))continue;if([[11,33,2.2],[19,31,1.8],[-6,30,2],[3,40,2.4],[-14,40,2.2],[22,41,2],[-20,28,1.6]].some(([cx,cz,r])=>Math.hypot(x-cx,z-cz)<r+.4))continue;if(ORBS.some(o=>Math.hypot(o.m.position.x-x,o.m.position.z-z)<2.2))continue;if(z<18&&ORBS.filter(o=>o.m.position.z<18).length>=24)continue;sphere(x,z,0);n++}}
 
 /* ---------- INTERACTABLES ---------- */
 function ring(x,z){const r=new THREE.Mesh(new THREE.TorusGeometry(.9,.08,6,24),new THREE.MeshBasicMaterial({color:'#9aa'}));r.rotation.x=-Math.PI/2;r.position.set(x,.08,z);scene.add(r);box(x,0,z,.25,1.4,.25,'#0a3d2a');return r}
@@ -1061,6 +1066,10 @@ function music2(){if(MUS||!AC)return;const out=AC.createGain();out.gain.value=.0
 /* ---------- BANDEAU TECHNIQUE (esprit Kojima) ---------- */
 let CLK0=0,DSL=0,DAWN=0;function dsUpd(t){if(t-DSL<400)return;DSL=t;if(!CLK0)CLK0=t;const m=Math.min(420,300+(t-CLK0)/5000),hh=String(m/60|0).padStart(2,'0'),mm=String(m%60|0).padStart(2,'0');$('dsT').textContent=hh+':'+mm;$('dsZ').textContent=(zoneAt(pos.x,pos.z)||(pos.z>36?'Rue de la Raillère':'Extérieur')).toUpperCase();
  $('ds').classList.toggle('urgent',m>=405&&m<420);if(m>=420&&!DAWN){DAWN=1;chime();toast('07:00. Aube. Le petit-déjeuner commence. Personne ne vous a vu partir',1);setTimeout(()=>{if(!S.paused)endShift()},2600)}}
+/* ---------- LIMITES VISIBLES ---------- */
+seg(-24,18,-24,23);seg(24,18,24,23);
+[[-32,36.05,16,.5],[32,36.05,16,.5],[-40,50,.6,28],[40,50,.6,28],[0,64.6,81,.8]].forEach(([x,z,w,d])=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,.9,d),mat('#f4f6f8'));b.position.set(x,.45,z);addEdges(b);scene.add(b)});
+[[-39.5,40],[39.5,40]].forEach(([x,z])=>{for(let i=0;i<5;i++){const b=new THREE.Mesh(new THREE.DodecahedronGeometry(.7+Math.random()*.4,0),mat('#f4f6f8'));b.position.set(x+(Math.random()-.5),.3,36.8+i*1.6);b.scale.y=.6;outline(b,1.05);scene.add(b)}});
 /* ---------- PRÉ DES MARMOTTES (au-delà de la rue) ---------- */
 (()=>{let sd=3;const r=()=>(sd=(sd*16807)%2147483647)/2147483647;const gm2=mat('#7fa65a'),gm3=mat('#9cbf6e'),rk=mat('#b9b3a6');
  for(let i=0;i<220;i++){const x=-38+r()*76,z=45.5+r()*18,h=.4+r()*.7;const c=new THREE.Mesh(new THREE.ConeGeometry(.12+r()*.1,h,4),i%2?gm2:gm3);c.position.set(x,h/2,z);c.rotation.y=r()*3;scene.add(c)}
@@ -1266,8 +1275,8 @@ $('gX').addEventListener('click',closeGrid);
 function applySkills(){ORBS.forEach(o=>o.m.visible=!o.got&&(!o.t||has(o.t)))}
 
 /* ---------- CÉLÉBRATION ---------- */
-const BUR=[];const burT=new THREE.TextureLoader().load('a/etoile.jpg');
-function burst(x,z){for(let i=0;i<22;i++){const m=new THREE.Sprite(new THREE.SpriteMaterial({map:burT,blending:THREE.AdditiveBlending,transparent:true,depthWrite:false}));m.scale.setScalar(.5);m.position.set(x,1.4,z);const a=Math.random()*6.28,v=2+Math.random()*3;m.userData={vx:Math.cos(a)*v,vz:Math.sin(a)*v,vy:3+Math.random()*4,life:1.4};scene.add(m);BUR.push(m)}}
+const BUR=[];const burT=(()=>{const cv=document.createElement('canvas');cv.width=cv.height=64;const c=cv.getContext('2d'),g=c.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.4,'rgba(255,255,255,.8)');g.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=g;c.fillRect(0,0,64,64);return new THREE.CanvasTexture(cv)})();
+function burst(x,z){for(let i=0;i<16;i++){const m=new THREE.Sprite(new THREE.SpriteMaterial({map:burT,color:['#2fa36b','#7fd39d','#cfeedd'][i%3],transparent:true,depthWrite:false,opacity:.85}));m.scale.setScalar(.16+Math.random()*.12);m.position.set(x,1.4,z);const a=Math.random()*6.28,v=2+Math.random()*3;m.userData={vx:Math.cos(a)*v,vz:Math.sin(a)*v,vy:3+Math.random()*4,life:1.4};scene.add(m);BUR.push(m)}}
 function burUpd(dt){for(let i=BUR.length-1;i>=0;i--){const m=BUR[i],u=m.userData;u.life-=dt;u.vy-=9*dt;m.position.x+=u.vx*dt;m.position.y+=u.vy*dt;m.position.z+=u.vz*dt;m.material.opacity=Math.max(0,u.life/1.4);m.material.rotation+=dt*4;if(u.life<=0){scene.remove(m);BUR.splice(i,1)}}}
 /* ---------- BOUSSOLE ---------- */
 const arrow=new THREE.Mesh(new THREE.ConeGeometry(.22,.6,4),new THREE.MeshBasicMaterial({color:'#ff5b3a'}));arrow.rotation.x=Math.PI/2;const arrowG=new THREE.Group();arrowG.add(arrow);arrow.position.z=.9;arrowG.visible=false;scene.add(arrowG);
@@ -1316,7 +1325,7 @@ function loop(t){
   $('hud').classList.toggle('moving',t-lastMove<700);near=findNear();const pr=$('prompt');
   if(near){const [txt,ok]=label(near);pr.textContent=matchMedia('(hover:hover)').matches?txt:txt.replace('E — ','');pr.className=ok?'':'no'}else pr.className='hidden';
  }
- ORBS.forEach((o,i)=>{o.m.position.y=1.1+Math.sin(t/600+i)*.14;o.m.children[2].material.opacity=.25+Math.sin(t/300+i*2)*.15;o.m.children[0].material.rotation=Math.sin(t/900+i)*.2});rennUpd(t);
+ ORBS.forEach((o,i)=>{o.m.position.y=1.1+Math.sin(t/600+i)*.14;o.m.children[2].material.opacity=.14+Math.sin(t/300+i*2)*.1;o.m.children[0].material.rotation=Math.sin(t/900+i)*.2});rennUpd(t);
  ITEMS.forEach(i=>{i.m.visible=!S.done.has(i.q);i.m.scale.setScalar(1+Math.sin(t/250)*.1);if(i.mk){const q=QUESTS.find(q=>q.id==i.q);i.mk.visible=!!P&&!S.done.has(i.q);const ok=P&&has(q.req);i.mk.material.map=ok?MKT:MKL;i.mk.material.opacity=ok?1:.55;i.mk.position.y=3.3+Math.sin(t/300+i.x)*.12}});
  for(const d of Object.values(DOORS))if(d.userData.open&&d.position.y>-WH)d.position.y-=dt*3;
  guest.rotation.y=Math.PI/2+Math.sin(t/900)*.2;
