@@ -577,8 +577,8 @@ const cv=$('c'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
 const MOB=matchMedia('(pointer:coarse)').matches;R.setPixelRatio(Math.min(devicePixelRatio,MOB?1.5:2));
 const scene=new THREE.Scene();scene.background=new THREE.Color('#d3dfe8');scene.fog=new THREE.Fog('#d3dfe8',45,115);
 const cam=new THREE.PerspectiveCamera(50,1,.3,300);
-scene.add(new THREE.HemisphereLight('#ffffff','#dfe6e0',.75));
-const sun=new THREE.DirectionalLight('#fff6ea',.6);sun.position.set(-20,22,18);scene.add(sun);
+scene.add(new THREE.HemisphereLight('#ffffff','#dfe6e0',.63));
+const sun=new THREE.DirectionalLight('#fff6ea',.42);sun.position.set(-20,22,18);scene.add(sun);
 const gm=new THREE.DataTexture(new Uint8Array([150,150,150,255,255,255,255,255]),2,1,THREE.RGBAFormat);
 gm.minFilter=gm.magFilter=THREE.NearestFilter;gm.needsUpdate=true;
 const QP=['#f7f8f5','#e7e6df','#c9cdc4','#8e9690','#2f5d46','#0a3d2a','#ff5b3a','#9fd8d0'].map(h=>new THREE.Color(h));
@@ -867,7 +867,6 @@ snG.setAttribute('position',new THREE.BufferAttribute(snP,3));
  for(let z=23.6;z<=35;z+=1.3){mound(-23.2+R2()*.4,z,.8+R2()*.8,.3+R2()*.35);mound(23.2-R2()*.4,z,.8+R2()*.8,.3+R2()*.35)}
  for(let x=-22;x<=22;x+=1.6){if(x>11&&x<19)continue;mound(x,23.4+R2()*.4,.6+R2()*.6,.22+R2()*.2)}
  for(let i=0;i<40;i++){const x=(R2()<.5?-1:1)*(25+R2()*14),z=37+R2()*26;mound(x,z,1.2+R2()*2,.4+R2()*.8)}
- for(let i=0;i<26;i++){const x=-21+R2()*42,z=25+R2()*9;if(x>11&&x<19)continue;mound(x,z,.5+R2()*1.1,.15+R2()*.3)}
  for(let x=-40;x<=40;x+=1.5){mound(x,36.6+R2()*.3,.7+R2()*.5,.25+R2()*.25);mound(x,43.6-R2()*.3,.7+R2()*.5,.25+R2()*.25)}})();const snow=new THREE.Points(snG,new THREE.PointsMaterial({color:'#ffffff',size:.13,transparent:true,opacity:.9}));scene.add(snow);
 /* oiseaux en vol */
 const BIRDS=[];for(let i=0;i<9;i++){const b=new THREE.Group();const wg=new THREE.BoxGeometry(.7,.03,.25),wm=mat('#2b3a33');const l=new THREE.Mesh(wg,wm),rr=new THREE.Mesh(wg,wm);l.position.x=-.35;rr.position.x=.35;
