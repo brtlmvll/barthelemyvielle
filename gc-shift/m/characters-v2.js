@@ -2,7 +2,7 @@
 (function(global){
  'use strict';
  const T=global.THREE;
- const models={nox:'m/characters/nox-artwork.glb',gonzalo:'m/characters/gonzalo-artwork.glb',marouwa:'m/characters/marouwa-artwork.glb',jade:'m/characters/jade-artwork.glb',thomas:'m/characters/thomas-artwork.glb',oceane:'m/characters/oceane-artwork.glb'};
+ const models={nox:'m/characters/nox-cheveux-v3.glb',gonzalo:'m/characters/gonzalo-artwork.glb',marouwa:'m/characters/marouwa-artwork.glb',jade:'m/characters/jade-cheveux-v3.glb',thomas:'m/characters/thomas-artwork.glb',oceane:'m/characters/oceane-artwork.glb'};
  const heights={nox:2.55,gonzalo:2.68,marouwa:2.65,jade:2.50,thomas:2.58,oceane:2.54};
  function material(source,gradientMap,vertexColors,outputEncoding=T.sRGBEncoding){
   if(!source)return source;

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "id": "nox",
+      "faceGeometryUVTexture": true,
+      "materialsPreserved": true,
+      "animationsPreserved": true
+    },
+    {
+      "id": "jade",
+      "faceGeometryUVTexture": true,
+      "materialsPreserved": true,
+      "animationsPreserved": true
+    }
+  ]
+}

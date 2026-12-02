@@ -589,7 +589,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 <script src="m/mission-state.js?v=20261202k"></script>
 <script src="m/world-interaction.js?v=20261202k"></script>
 <script src="m/hotel-map.js?v=20261202k"></script>
-<script src="m/characters-v2.js?v=20261202j"></script>
+<script src="m/characters-v2.js?v=20261202l"></script>
 <script src="m/npc-interaction.js?v=20261202k"></script>
 <script src="m/staff-combat.js?v=20261202j"></script>
 <script src="m/conversations.js?v=20261202k"></script>
@@ -919,7 +919,7 @@ function kit(id,m){const T=c=>new THREE.MeshToonMaterial({color:c,gradientMap:gm
 function attachGLB(g,id){if(!GL)return;const cid=g.userData.c&&g.userData.c.id,replacement=GCCharacters.models[cid];GL.load(replacement||id+'.gltf.json',gl=>{
  const m=gl.scene;if(!replacement&&id.startsWith('cx-')&&g.userData.c)sculptHead(m,g.userData.c);
  const visual=GCCharacters.prepare(m,{id:cid,gradientMap:gm,outputEncoding:R.outputEncoding});
- if(!MOB)inkify(visual);g.add(visual);g.userData.pv.visible=false;g.userData.characterVisual=visual;
+ if(!MOB||cid==='nox'||cid==='jade')inkify(visual);g.add(visual);g.userData.pv.visible=false;g.userData.characterVisual=visual;
  const mx=new THREE.AnimationMixer(m),cl=n=>{const a=gl.animations.find(x=>x.name==n);return a?mx.clipAction(a):null},idle=cl('Idle'),walk=cl('Walk');if(idle)idle.play();if(walk){walk.play();walk.setEffectiveWeight(0)}
  g.userData.glb={mx,idle,walk,w:0};MIX.push(g)},undefined,e=>{g.userData.pv.visible=true;console.error('Character load failed',cid||id,e)})}
 function makeActor(c){const g=new THREE.Group(),pv=new THREE.Group(),bb=new THREE.Group();g.add(pv);const sh=new THREE.Mesh(new THREE.CircleGeometry(.45,12),new THREE.MeshBasicMaterial({color:'#0a3d2a',transparent:true,opacity:.18}));sh.rotation.x=-Math.PI/2;sh.position.y=.02;g.add(sh);g.userData={sprite:true,pv,bb,c};scene.add(g);attachGLB(g,c.mdl||c.id);return g;}
