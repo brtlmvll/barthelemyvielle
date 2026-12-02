@@ -1,28 +1,11 @@
 {
-  "viewport": {
-    "width": 390,
-    "height": 844
+  "renderPolicy": "No added 3D outlines, hulls or edge strokes on characters, props or architecture",
+  "faces": "Original face textures and their drawn lines preserved; GLB assets unchanged",
+  "checks": {
+    "inlineJavaScriptSyntax": "passed",
+    "characterModuleSyntax": "passed",
+    "browserConsoleErrors": [],
+    "visualInGame": "Verified Nox and Jade, face artwork intact, no added model outline"
   },
-  "dpr": 1.25,
-  "environment": "Desktop browser using forced mobile rendering branch; not a physical phone",
-  "durationMs": 4000,
-  "before": {
-    "fps": 56.4,
-    "meanFrameMs": 17.74,
-    "p95FrameMs": 19.2,
-    "renderMs": 5.55,
-    "drawCalls": 269,
-    "triangles": 39072
-  },
-  "after": {
-    "fps": 56.4,
-    "meanFrameMs": 17.72,
-    "p95FrameMs": 22.1,
-    "renderMs": 4.86,
-    "drawCalls": 258,
-    "triangles": 64205
-  },
-  "consoleErrors": [],
-  "outline": "A, black, batched and animated; original face excluded",
-  "limitations": "One short static scene, actor positions and camera fixed; random ambient entities may vary. No physical phone performance guarantee."
+  "performance": "Removed outline geometry and draw passes; no new rendering effects added"
 }
