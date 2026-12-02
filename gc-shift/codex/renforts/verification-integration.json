@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "three model mappings and grounded proportions",
+    "UV face materials preserved",
+    "all WebAudio outputs obey master mute",
+    "ambient HTML audio muted before playback",
+    "audio starts enabled on the next opening",
+    "blur releases keyboard and joystick",
+    "old saves discard removed nodes and doors safely",
+    "rapid double start does not duplicate actors",
+    "inline script syntax"
+  ]
+}

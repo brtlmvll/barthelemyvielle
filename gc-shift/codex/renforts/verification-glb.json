@@ -1,0 +1,26 @@
+{
+  "validator": "Khronos glTF Validator",
+  "models": [
+    {
+      "id": "jade",
+      "bytes": 1720100,
+      "errors": 0,
+      "warnings": 0,
+      "animations": 2
+    },
+    {
+      "id": "thomas",
+      "bytes": 1745104,
+      "errors": 0,
+      "warnings": 0,
+      "animations": 2
+    },
+    {
+      "id": "oceane",
+      "bytes": 1730592,
+      "errors": 0,
+      "warnings": 0,
+      "animations": 2
+    }
+  ]
+}

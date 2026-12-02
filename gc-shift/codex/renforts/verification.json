@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checks": [
+    "twelve unique skill nodes, released keys preserved",
+    "thermal healing and weakness cure",
+    "Argentine fencing pierces armor/guard",
+    "reception HP/energy recovery",
+    "Korean signature hits twice",
+    "three future crew asset records",
+    "friendly duel exit restores actor transform",
+    "first-win reward saved once",
+    "marmot combat retained",
+    "stale battle timers ignored"
+  ],
+  "future": [
+    "jade",
+    "thomas",
+    "oceane"
+  ]
+}

@@ -47,6 +47,8 @@ window.GCStories=function(api){
   const c=speaker==='{me}'?S.ch:CH.find(c=>c.n===speaker||(speaker==='Collègue'&&c.id==='rico'));
   const id=c?c.id:['Gonzalo','Direction'].includes(speaker)?'gonzalo':null;
   const e=emotions[emotion]??0;
+  const crewId=({Jade:'jade',Thomas:'thomas','Océane':'oceane'})[speaker];
+  if(crewId){const ce=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:2})[emotion]??0;return{src:'m/expressions-'+crewId+'.png',width:1536,height:1024,frame:[ce%3*512,Math.floor(ce/3)*512,512,512],label:speaker};}
   if(speaker==='Marouwa'){const me=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:2})[emotion]??0;return{src:'m/marouwa-expressions.png',width:768,height:512,frame:[me%3*256,Math.floor(me/3)*256,256,256],label:'Marouwa'};}
   if(id==='gonzalo'){const ge=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:3})[emotion]??0;return{src:'m/gonzalo-expressions.png',width:1536,height:1024,frame:[ge%3*512,Math.floor(ge/3)*512,512,512],label:'Gonzalo'};}
   const PV={nox:[0,0],alba:[1,0],mila:[2,0],rico:[0,1],teo:[1,1],perrine:[2,1],noam:[0,2]};
