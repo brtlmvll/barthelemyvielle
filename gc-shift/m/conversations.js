@@ -49,7 +49,8 @@ window.GCStories=function(api){
   const e=emotions[emotion]??0;
   if(speaker==='Marouwa'){const me=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:2})[emotion]??0;return{src:'m/marouwa-expressions.png',width:768,height:512,frame:[me%3*256,Math.floor(me/3)*256,256,256],label:'Marouwa'};}
   if(id==='gonzalo'){const ge=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:3})[emotion]??0;return{src:'m/gonzalo-expressions.png',width:1536,height:1024,frame:[ge%3*512,Math.floor(ge/3)*512,512,512],label:'Gonzalo'};}
-  if(id&&rows[id]!==undefined)return{src:'m/expressions-equipe.png',width:1536,height:1024,frame:[1073+e*77,rows[id],76,116],label:c.n};
+  const PV={nox:[0,0],alba:[1,0],mila:[2,0],rico:[0,1],teo:[1,1],perrine:[2,1],noam:[0,2]};
+  if(id&&PV[id])return{src:'m/portraits-v04-alpha.png',width:1254,height:1254,frame:[PV[id][0]*418,PV[id][1]*418,418,418],label:c.n};
   if(c)return{src:c.bust||c.art,label:c.n};
   const found=talkingActor&&talkingActor.n===speaker?talkingActor:NPCS.find(n=>n.n===speaker);const nid=found&&actorId(found);
   const clients={'client-valise':[20,45,280,420],'rando-elle':[330,65,280,420],'rando-lui':[640,40,290,440],'chambre-07':[940,30,290,440],renard:[1200,80,280,420],hermine:[1470,110,280,420]};
