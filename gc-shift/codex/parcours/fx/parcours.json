@@ -1,0 +1,41 @@
+{
+  "texture": "parcours.png",
+  "frameSize": [
+    96,
+    96
+  ],
+  "fps": 12,
+  "framesPerEffect": 8,
+  "effects": [
+    {
+      "id": "verglas",
+      "row": 0,
+      "repeat": false
+    },
+    {
+      "id": "neige-toit",
+      "row": 1,
+      "repeat": false
+    },
+    {
+      "id": "orbe-depose",
+      "row": 2,
+      "repeat": false
+    },
+    {
+      "id": "debris-aspire",
+      "row": 3,
+      "repeat": false
+    },
+    {
+      "id": "reveil-porte",
+      "row": 4,
+      "repeat": false
+    },
+    {
+      "id": "phares-chasse-neige",
+      "row": 5,
+      "repeat": false
+    }
+  ]
+}
