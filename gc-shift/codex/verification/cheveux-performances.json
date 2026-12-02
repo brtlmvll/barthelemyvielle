@@ -1,11 +1,14 @@
 {
-  "renderPolicy": "No added 3D outlines, hulls or edge strokes on characters, props or architecture",
+  "renderPolicy": "Thin material-colored contours; olive for greens, warm ochre for cream, brown for dark neutral materials. No uniform black contour.",
+  "thickness": 0.007,
   "faces": "Original face textures and their drawn lines preserved; GLB assets unchanged",
   "checks": {
-    "inlineJavaScriptSyntax": "passed",
-    "characterModuleSyntax": "passed",
+    "syntax": "passed",
+    "distinctOliveAndTerracottaVertexColors": "passed",
+    "faceExcludedFromHull": "passed",
+    "batchedCharacterDrawPass": "passed",
     "browserConsoleErrors": [],
-    "visualInGame": "Verified Nox and Jade, face artwork intact, no added model outline"
+    "visualInGame": "Verified colored contours on Nox and Jade clothing and retained original face artwork"
   },
-  "performance": "Removed outline geometry and draw passes; no new rendering effects added"
+  "mobile": "Retains previous selective character outline policy and adaptive pixel ratio; no postprocessing added"
 }
