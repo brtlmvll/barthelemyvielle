@@ -1,0 +1,23 @@
+{
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 568
+    }
+  ],
+  "checks": [
+    "six équipiers visibles et entiers à l’accueil",
+    "sélection en deux colonnes",
+    "lignes de cartes sans chevauchement",
+    "portrait au-dessus du bloc texte",
+    "changement réel de case d’expression après acceptation",
+    "conversation Perrine réouverte sur son rappel de mission",
+    "dialogue Gonzalo lisible avec choix accessibles",
+    "absence de débordement horizontal"
+  ],
+  "consoleErrors": []
+}

@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "cinq quêtes acceptables",
+    "conversations réengageables",
+    "progression séquentielle",
+    "interactions idempotentes",
+    "récompense unique",
+    "reprise de sauvegarde",
+    "détection des objectifs proches",
+    "expressions réelles dans les atlas",
+    "Gonzalo présent comme PNJ"
+  ],
+  "questCount": 5,
+  "passed": true
+}
