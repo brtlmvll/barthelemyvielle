@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head><meta name="robots" content="noindex,nofollow">
+<head>
+<meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Garden &amp; City — Shift</title>
@@ -712,9 +713,11 @@ function wuv(m,k){const g=m.geometry,p=g.parameters,uv=g.attributes.uv,F=[[p.dep
  for(let f=0;f<6;f++)for(let v=0;v<4;v++){const i=f*4+v;uv.setXY(i,uv.getX(i)*F[f][0]/k,uv.getY(i)*F[f][1]/k)}uv.needsUpdate=true;return m}
 function TXM(u,c){const t=new THREE.TextureLoader().load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=16;return new THREE.MeshToonMaterial({color:c,map:t,gradientMap:gm})}
 const M_ENDUIT=TXM('m/p-enduit-mineral.jpg','#ffffff'),M_BOIS=TXM('m/p-boiserie-sauge.jpg','#ffffff');
+/* papiers peints Midjourney de Bart (motifs Garden & City), un par secteur */
+const MWP={};const wpOf=(x,z)=>{const k=x<-3?'couloir':z<-6&&x<8?'spa':x>=8&&z<6?'resto':z<3?'bar':'hall';return MWP[k]||(MWP[k]=TXM('m/mj-mur-'+k+'.jpg','#ffffff'))};
 function seg(xa,za,xb,zb){
  const x=(xa+xb)/2,z=(za+zb)/2,w=Math.abs(xb-xa)||.3,d=Math.abs(zb-za)||.3;
- const wm=box(x,0,z,w,WH,d,'#f6efe0',{solid:true});wm.material=M_ENDUIT;wuv(wm,1.6);
+ const wm=box(x,0,z,w,WH,d,'#f6efe0',{solid:true});wm.material=wpOf(x,z);wuv(wm,1.35);
  WALLS.push({m:wm,x,z,xa,za,xb,zb,b:0,k:1});
  const b=box(x,0,z,w+(w>.3?0:.06),.85,d+(d>.3?0:.06),'#2f5d46',{edges:false});b.material=M_BOIS;wuv(b,.9);
 }
