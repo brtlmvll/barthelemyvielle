@@ -1,0 +1,40 @@
+{
+  "renderer": "CPU: géométrie et animation du GLB livré, aplats deux tons et silhouette encrée",
+  "triangles": 8548,
+  "vertices": 8028,
+  "clips": [
+    [
+      "Idle",
+      2.4000000953674316
+    ],
+    [
+      "Walk",
+      0.9599999785423279
+    ],
+    [
+      "Run",
+      0.6000000238418579
+    ],
+    [
+      "Work",
+      2.0
+    ],
+    [
+      "Attack",
+      0.6499999761581421
+    ],
+    [
+      "Hit",
+      0.5
+    ],
+    [
+      "Victory",
+      1.399999976158142
+    ],
+    [
+      "Skill",
+      1.600000023841858
+    ]
+  ],
+  "note": "Contrôle GLTFLoader et rendu en moteur laissés à Claude. Chrome headless indisponible sur ce poste."
+}
