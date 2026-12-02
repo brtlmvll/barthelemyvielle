@@ -21,6 +21,26 @@
    const g=o.geometry;if(!g.boundingBox)g.computeBoundingBox();part.copy(g.boundingBox).applyMatrix4(o.matrixWorld);box.union(part)});
   return box;
  }
+ function outline(root,{color=0x161a17,thickness=.011}={}){
+  if(root.userData.characterOutline)return true;
+  root.updateMatrixWorld(true);const parts=[];let unsupported=false;
+  root.traverse(o=>{if(!o.isMesh||o.userData.ink)return;for(let p=o;p;p=p.parent){if(!p.visible)return;if(p===root)break}
+   if(o.isSkinnedMesh){unsupported=true;return}if(o.geometry.attributes.position&&o.geometry.attributes.normal)parts.push(o);
+  });
+  if(unsupported||!parts.length||parts.length>48)return false;
+  // One rigid bone per original mesh preserves its existing joint animation.
+  // Merge only the outline; the face and all shaded source meshes stay untouched.
+  const inverse=new T.Matrix4().copy(root.matrixWorld).invert(),matrix=new T.Matrix4(),normalMatrix=new T.Matrix3(),v=new T.Vector3(),n=new T.Vector3();
+  const positions=[],normals=[],indices=[],skinIndex=[],skinWeight=[];let offset=0;
+  parts.forEach((o,bone)=>{matrix.multiplyMatrices(inverse,o.matrixWorld);normalMatrix.getNormalMatrix(matrix);const p=o.geometry.attributes.position,no=o.geometry.attributes.normal;
+   for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).applyMatrix4(matrix);n.fromBufferAttribute(no,i).applyNormalMatrix(normalMatrix);positions.push(v.x,v.y,v.z);normals.push(n.x,n.y,n.z);skinIndex.push(bone,0,0,0);skinWeight.push(1,0,0,0)}
+   const index=o.geometry.index;if(index)for(let i=0;i<index.count;i++)indices.push(offset+index.getX(i));else for(let i=0;i<p.count;i++)indices.push(offset+i);offset+=p.count;
+  });
+  const geometry=new T.BufferGeometry();geometry.setAttribute('position',new T.Float32BufferAttribute(positions,3));geometry.setAttribute('normal',new T.Float32BufferAttribute(normals,3));geometry.setAttribute('skinIndex',new T.Uint16BufferAttribute(skinIndex,4));geometry.setAttribute('skinWeight',new T.Float32BufferAttribute(skinWeight,4));geometry.setIndex(indices);
+  const material=new T.MeshBasicMaterial({color,side:T.BackSide,skinning:true});material.onBeforeCompile=shader=>{shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n transformed += normal * '+Number(thickness).toFixed(6)+';')};
+  const edge=new T.SkinnedMesh(geometry,material);edge.name='CharacterInkBatch';edge.userData.ink=1;edge.frustumCulled=false;root.add(edge);edge.bind(new T.Skeleton(parts),root.matrixWorld.clone());root.userData.characterOutline=edge;
+  return true;
+ }
  function prepare(root,{id,height,gradientMap,outputEncoding=T.sRGBEncoding}={}){
   root.traverse(o=>{if(!o.isMesh)return;
    const array=Array.isArray(o.material);const mats=array?o.material:[o.material];
@@ -36,5 +56,5 @@
   wrapper.userData.character={id,height:target,sourceHeight:size.y,scale,foot:0,version:2};
   return wrapper;
  }
- global.GCCharacters={models,heights,prepare,bounds,material};
+ global.GCCharacters={models,heights,prepare,bounds,material,outline};
 })(window);
