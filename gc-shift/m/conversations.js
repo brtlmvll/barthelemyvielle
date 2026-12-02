@@ -52,9 +52,9 @@ window.GCStories=function(api){
   const PV={nox:[0,0],alba:[1,0],mila:[2,0],rico:[0,1],teo:[1,1],perrine:[2,1],noam:[0,2]};
   if(id&&rows[id]){const[y,h]=rows[id];return{src:'m/expressions-equipe-alpha.png?v=20261202c',width:948,height:1659,frame:[e*158,y,158,h],label:c.n};}
   if(c)return{src:c.bust||c.art,label:c.n};
-  const found=talkingActor&&talkingActor.n===speaker?talkingActor:NPCS.find(n=>n.n===speaker);const nid=found&&actorId(found);
-  const clients={'client-valise':[20,45,280,420],'rando-elle':[330,65,280,420],'rando-lui':[640,40,290,440],'chambre-07':[940,30,290,440],renard:[1200,80,280,420],hermine:[1470,110,280,420]};
-  if(clients[nid])return{src:'m/voyageurs-atlas.png',width:1774,height:887,frame:clients[nid],label:speaker};
+  const found=talkingActor&&talkingActor.n===speaker?talkingActor:NPCS.find(n=>n.n===speaker);const nid=(found&&actorId(found))||({Randonneur:'rando-lui',Randonneuse:'rando-elle','Client en peignoir':'chambre-07','Chambre 07':'chambre-07',Renard:'renard',Hermine:'hermine','Mme Laborde':'laborde'})[speaker]||(/Lasserre|Dufau|Prat|valise/i.test(speaker)?'client-valise':null);
+  const clients=new Set(['client-valise','rando-elle','rando-lui','chambre-07','renard','hermine','laborde']);
+  if(clients.has(nid)){const ne=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:5})[emotion]??0;return{src:'m/expressions-'+nid+'.png?v=20261202d',width:1536,height:1024,frame:[ne%3*512,Math.floor(ne/3)*512,512,512],label:speaker};}
   if(nid)return{src:'m/pt-'+nid+'.png',label:speaker};
   return null;
  }

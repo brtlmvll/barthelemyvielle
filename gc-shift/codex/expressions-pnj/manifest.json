@@ -1,0 +1,42 @@
+{
+  "mode": "Outil imagegen intégré, génération de variantes depuis références existantes",
+  "characters": [
+    "client-valise",
+    "rando-elle",
+    "rando-lui",
+    "chambre-07",
+    "renard",
+    "hermine",
+    "laborde"
+  ],
+  "newExpressions": 42,
+  "files": {
+    "pattern": "m/expressions-{id}.png",
+    "width": 1536,
+    "height": 1024,
+    "columns": 3,
+    "rows": 2,
+    "cellWidth": 512,
+    "cellHeight": 512,
+    "order": [
+      "neutral",
+      "happy",
+      "worried",
+      "angry",
+      "surprised",
+      "relieved"
+    ]
+  },
+  "existingSeriesPreserved": [
+    "Gonzalo",
+    "Marouwa",
+    "7 équipiers v0.4"
+  ],
+  "validation": [
+    "Tests de correspondance des 42 variantes et bornes des cadres",
+    "Tests des cinq quêtes et sauvegardes",
+    "Contrôle visuel sur fond coloré : Mme Laborde neutre/surprise, renard",
+    "Canaux alpha inspectés"
+  ],
+  "scope": "Expressions de dialogue ; ne remplace aucun modèle 3D."
+}
