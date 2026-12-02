@@ -189,7 +189,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 /* lot accueil Codex */
 #title{background:#0b1e33!important;overflow:hidden}
 #title .px{position:absolute;inset:-2%;background:center/cover no-repeat;pointer-events:none}
-#title .l1{background-image:url(m/acc-ciel.jpg);animation:px1 8s ease-in-out infinite alternate}
+#title .l1{background-image:url(m/titre-auberge.jpg);background-position:right center!important;animation:px1 8s ease-in-out infinite alternate}
 #title .l2{background-image:url(m/acc-mont.png);animation:px2 8s ease-in-out infinite alternate}
 #title .l3{background-image:url(m/acc-orme.png);animation:px3 8s ease-in-out infinite alternate}
 @keyframes px1{from{transform:translate(-.12%,-.05%)}to{transform:translate(.12%,.05%)}}
@@ -390,6 +390,16 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #end .stamp.go{animation:stamp .45s 1s cubic-bezier(.2,1.5,.4,1) forwards}
 @keyframes stamp{0%{opacity:0;transform:rotate(-7deg) scale(2.2)}100%{opacity:1;transform:rotate(-7deg) scale(1)}}
 @media(max-width:760px){#end{background-position:70% center!important}#end::before{background:linear-gradient(0deg,#fff 0,#fff 55%,rgba(255,255,255,.7) 100%)}#end .ec{margin:0 auto!important}}
+#title .l2,#title .l3{display:none}#title .troster img:nth-child(6){animation-delay:1.6s,2.4s;height:min(44vh,400px)}
+#select .card img,#select .card img.art{aspect-ratio:auto!important;height:min(40vh,330px)!important;width:auto!important;max-width:100%;margin:0 auto;display:block}
+/* dialogues v2 */
+#dlg .tx{background:#fff!important;border:0!important;border-left:4px solid var(--g3)!important;box-shadow:0 4px 22px rgba(10,61,42,.18)!important;transform:none!important;clip-path:none!important;font:500 15px/1.55 "Avenir Next",Avenir,"Nunito Sans",sans-serif!important;color:#1d2a22;padding:20px 24px!important}
+#dlg .sp{transform:none!important;background:var(--g3)!important;color:#fff!important;border:0!important;box-shadow:none!important;clip-path:none!important;font:700 11px/1 "Avenir Next",Avenir,sans-serif!important;letter-spacing:.28em;text-transform:uppercase;padding:9px 14px!important}
+#dlg .nx{font:700 10px/1 ui-monospace,Menlo,monospace!important;letter-spacing:.2em;text-transform:uppercase;color:var(--g)!important}
+#dlg .dch button{border-radius:0!important;transform:none!important;box-shadow:none!important;background:#fff!important;border:1px solid var(--g3)!important;color:var(--g3)!important;font:700 11px/1 "Avenir Next",Avenir,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;padding:12px 16px!important}
+#dlg .dch button:hover{background:var(--g3)!important;color:#fff!important}
+#select .card[data-i="6"] img{height:min(31vh,255px)!important}
+#dA{filter:drop-shadow(0 10px 18px rgba(10,61,42,.25))}
 </style>
 </head>
 <body>
@@ -401,7 +411,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   <canvas id="tsnow"></canvas><div class="tshade"></div>
   <div class="tmarq" aria-hidden="true"><div><span>NUIT&nbsp;·&nbsp;SHIFT&nbsp;·&nbsp;RÉVEILLON&nbsp;·&nbsp;CAUTERETS&nbsp;·&nbsp;</span><span>NUIT&nbsp;·&nbsp;SHIFT&nbsp;·&nbsp;RÉVEILLON&nbsp;·&nbsp;CAUTERETS&nbsp;·&nbsp;</span></div></div>
   <svg class="tbrush" viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true"><path class="b1" d="M-80,700 C300,520 700,760 1100,420 S1500,180 1700,120"/><path class="b2" d="M-80,760 C320,600 760,820 1150,500 S1520,260 1700,210"/></svg>
-  <div class="troster" aria-hidden="true"><img src="m/pose_alba.png" alt=""><img src="m/pose_rico.png" alt=""><img src="m/pose_nox.png" alt=""><img src="m/pose_mila.png" alt=""><img src="m/pose_teo.png" alt=""></div>
+  <div class="troster" aria-hidden="true"><img src="m/r-alba-pied.png" alt=""><img src="m/r-rico-pied.png" alt=""><img src="m/r-nox-pied.png" alt=""><img src="m/r-perrine-pied.png" alt=""><img src="m/r-mila-pied.png" alt=""><img src="m/r-teo-pied.png" alt=""></div>
   <nav class="tmenu"><button data-a="new"><i></i>Prendre son service</button><button data-a="cont" class="hidden" id="tCont"><i></i>Continuer</button><button data-a="team"><i></i>Équipiers</button></nav>
   <div class="tver">GC—SHIFT <b>//</b> BUILD 12.02 <b>//</b> 05:00 <b>//</b> −6 °C</div><div class="tflash"></div>
   
@@ -448,16 +458,16 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 /* ---------- DATA ---------- */
 const CH=[
- {id:'nox',voice:190,say:['Ronde de 2 h faite. Rien à signaler.','Tu as croisé le chat du jardin ?','Il neige sur le Cabaliros, regarde.'],n:'Nox',r:'Veilleur des Ombres',hair:'#141414',uni:'#3f5a45',art:'m/pose_nox.png',bust:'m/bust_nox.png',hs:'curly',acc:['radio'],pants:'#2e4636',sash:'#c9b48a',boots:'#c9b48a',skin:'#f0d2b4',radio:1,start:'3,2',base:{vit:4,cha:3,end:6}},
- {id:'alba',voice:330,say:['Le 7 a demandé un réveil à 6 h.','Pense aux arrivées tardives !','Le registre est à jour, chef.'],n:'Alba',r:'Gardienne du Seuil',hs:'short',acc:[],art:'m/pose_alba.png',bust:'m/bust_alba.png',hair:'#b8582a',uni:'#4f5a3a',pants:'#59613f',sash:'#4f5a3a',boots:'#3d3229',skin:'#e2b48c',start:'1,1',base:{vit:3,cha:6,end:4}},
- {id:'mila',voice:380,say:['Encore une chaussette orpheline…','La 12 est nickel, enfin !','Tu as vu mon chariot ?'],n:'Mila',r:'Fée des Étages',hs:'bob',acc:['apron'],art:'m/pose_mila.png',bust:'m/bust_mila.png',hair:'#1d1a18',uni:'#6b7350',pants:'#5a6342',sash:'#d8c7a3',boots:'#3d3229',skin:'#e6bf98',start:'5,1',base:{vit:6,cha:4,end:4}},
- {id:'rico',voice:160,say:['Un génépi pour la route ?','Le shaker, tout est dans le poignet.','Ce soir, spritz myrtille.'],n:'Rico',r:'Alchimiste du Bar',hs:'curly',acc:['apronL'],art:'m/pose_rico.png',bust:'m/bust_rico.png',hair:'#1d1a18',uni:'#e8dcc0',pants:'#5d6545',sash:'#3e3631',boots:'#3d3229',skin:'#c99167',start:'1,3',base:{vit:4,cha:5,end:4}},
- {id:'teo',voice:210,say:['Si ça clignote, c’est normal… je crois.','La chaudière ronronne, bon signe.','Qui a encore branché une bouilloire ?'],n:'Téo',r:'Mage des Machines',hs:'short',acc:['tools'],art:'m/pose_teo.png',bust:'m/bust_teo.png',hair:'#1d1a18',uni:'#5a6342',pants:'#59613f',sash:'#3e3631',boots:'#3d3229',skin:'#d9a57c',start:'5,3',base:{vit:4,cha:3,end:6}},
- {id:'perrine',mdl:'cx-perrine',voice:340,say:['Le hammam est à 45 degrés, comme mon humeur.','Respirez. Non, pas comme ça.','Les serviettes chaudes sont prêtes. Les clients, moins.'],n:'Perrine',r:'Sylphide des Sources',art:'m/card-perrine.png',bust:'m/card-perrine.png',start:'0,0',base:{vit:4,cha:6,end:5}},
+ {id:'nox',voice:190,say:['Ronde de 2 h faite. Rien à signaler.','Tu as croisé le chat du jardin ?','Il neige sur le Cabaliros, regarde.'],n:'Nox',r:'Veilleur des Ombres',hair:'#141414',uni:'#3f5a45',art:'m/r-nox-pied.png',bust:'m/r-nox-buste.png',hs:'curly',acc:['radio'],pants:'#2e4636',sash:'#c9b48a',boots:'#c9b48a',skin:'#f0d2b4',radio:1,start:'3,2',base:{vit:4,cha:3,end:6}},
+ {id:'alba',voice:330,say:['Le 7 a demandé un réveil à 6 h.','Pense aux arrivées tardives !','Le registre est à jour, chef.'],n:'Alba',r:'Gardienne du Seuil',hs:'short',acc:[],art:'m/r-alba-pied.png',bust:'m/r-alba-buste.png',hair:'#b8582a',uni:'#4f5a3a',pants:'#59613f',sash:'#4f5a3a',boots:'#3d3229',skin:'#e2b48c',start:'1,1',base:{vit:3,cha:6,end:4}},
+ {id:'mila',voice:380,say:['Encore une chaussette orpheline…','La 12 est nickel, enfin !','Tu as vu mon chariot ?'],n:'Mila',r:'Fée des Étages',hs:'bob',acc:['apron'],art:'m/r-mila-pied.png',bust:'m/r-mila-buste.png',hair:'#1d1a18',uni:'#6b7350',pants:'#5a6342',sash:'#d8c7a3',boots:'#3d3229',skin:'#e6bf98',start:'5,1',base:{vit:6,cha:4,end:4}},
+ {id:'rico',voice:160,say:['Un génépi pour la route ?','Le shaker, tout est dans le poignet.','Ce soir, spritz myrtille.'],n:'Rico',r:'Alchimiste du Bar',hs:'curly',acc:['apronL'],art:'m/r-rico-pied.png',bust:'m/r-rico-buste.png',hair:'#1d1a18',uni:'#e8dcc0',pants:'#5d6545',sash:'#3e3631',boots:'#3d3229',skin:'#c99167',start:'1,3',base:{vit:4,cha:5,end:4}},
+ {id:'teo',voice:210,say:['Si ça clignote, c’est normal… je crois.','La chaudière ronronne, bon signe.','Qui a encore branché une bouilloire ?'],n:'Téo',r:'Mage des Machines',hs:'short',acc:['tools'],art:'m/r-teo-pied.png',bust:'m/r-teo-buste.png',hair:'#1d1a18',uni:'#5a6342',pants:'#59613f',sash:'#3e3631',boots:'#3d3229',skin:'#d9a57c',start:'5,3',base:{vit:4,cha:3,end:6}},
+ {id:'perrine',mdl:'cx-perrine',voice:340,say:['Le hammam est à 45 degrés, comme mon humeur.','Respirez. Non, pas comme ça.','Les serviettes chaudes sont prêtes. Les clients, moins.'],n:'Perrine',r:'Sylphide des Sources',art:'m/r-perrine-pied.png',bust:'m/r-perrine-buste.png',start:'0,0',base:{vit:4,cha:6,end:5}},
  {id:'noam',mdl:'cx-noam',voice:200,say:['J’ai rangé la réserve. Elle s’est dérangée toute seule.','Trois palettes, zéro bon de livraison. Classique.','Si quelqu’un cherche les rallonges, elles sont dans le sapin.'],n:'Noam',r:'Passeur des Réserves',art:'m/card-noam.png',bust:'m/card-noam.png',start:'6,2',base:{vit:5,cha:3,end:6}},
- {id:'saia',mdl:'alba',lock:['shift',1,'Terminer un shift'],voice:250,say:['La garbure attend depuis 18 h, elle aussi.','Qui a touché à mon poivrier ?'],n:'Saïa',r:'Cheffe des Fourneaux',art:'m/staff-saia.png',bust:'m/staff-saia.png',start:'0,2',base:{vit:3,cha:4,end:7}},
- {id:'elio',mdl:'rico',lock:['sph',50,'Retrouver 50 sphères'],voice:200,say:['Table 4 veut du pain. Encore.','Je porte, donc je suis.'],n:'Élio',r:'Funambule de Salle',art:'m/staff-elio.png',bust:'m/staff-elio.png',start:'3,4',base:{vit:6,cha:5,end:3}},
- {id:'seve',mdl:'mila',lock:['shift',3,'Terminer trois shifts'],voice:300,say:['Le planning est fait. Il est faux, mais il est fait.','On garde le sourire, c’est dans le contrat.'],n:'Sève',r:'Stratège des Plannings',art:'m/staff-seve.png',bust:'m/staff-seve.png',start:'3,0',base:{vit:4,cha:7,end:4}}
+ {id:'saia',mdl:'alba',lock:['shift',1,'Terminer un shift'],voice:250,say:['La garbure attend depuis 18 h, elle aussi.','Qui a touché à mon poivrier ?'],n:'Saïa',r:'Cheffe des Fourneaux',art:'m/r-saia-pied.png',bust:'m/r-saia-buste.png',start:'0,2',base:{vit:3,cha:4,end:7}},
+ {id:'elio',mdl:'rico',lock:['sph',50,'Retrouver 50 sphères'],voice:200,say:['Table 4 veut du pain. Encore.','Je porte, donc je suis.'],n:'Élio',r:'Funambule de Salle',art:'m/r-elio-pied.png',bust:'m/r-elio-buste.png',start:'3,4',base:{vit:6,cha:5,end:3}},
+ {id:'seve',mdl:'mila',lock:['shift',3,'Terminer trois shifts'],voice:300,say:['Le planning est fait. Il est faux, mais il est fait.','On garde le sourire, c’est dans le contrat.'],n:'Sève',r:'Stratège des Plannings',art:'m/r-seve-pied.png',bust:'m/r-seve-buste.png',start:'3,0',base:{vit:4,cha:7,end:4}}
 ];
 function lsN(k,d){try{return JSON.parse(localStorage.getItem(k)||d)}catch(e){return JSON.parse(d)}}
 function unlocked(c){if(!c.lock)return true;const [t,n]=c.lock;return t=='shift'?lsN('gcdone','[]').length>=n:lsN('gcsph','0')>=n}
@@ -946,7 +956,7 @@ function dialog(lines,cb){dOpen=true;S.paused=true;dQ=lines.slice();dCb=cb;$('dl
 let CHO=null;function choose(sp,txt,opts,cb){dOpen=true;S.paused=true;CHO=cb;$('dlg').classList.remove('hidden');$('dS').textContent=sp;$('dT').textContent=txt;{const a=$('dA'),pt=ptFor(sp);a.classList.remove('pt');if(pt){a.src=pt;a.classList.add('pt');a.style.display=''}else a.style.display='none'}document.querySelector('#dlg .nx').style.display='none';$('dC').innerHTML=opts.map((o,i)=>`<button data-i="${i}">${esc(o)}</button>`).join('')}
 $('dC').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();const cb=CHO;CHO=null;$('dC').innerHTML='';document.querySelector('#dlg .nx').style.display='';dOpen=false;S.paused=false;$('dlg').classList.add('hidden');cb(+b.dataset.i)});
 function nextDlg(){if(CHO)return;if(!dQ.length){dOpen=false;S.paused=false;$('dlg').classList.add('hidden');const c=dCb;dCb=null;c&&c();return}
- const [s,t]=dQ.shift();$('dS').textContent=s=='{me}'?S.ch.n:s;$('dT').textContent=t;const a=$('dA');a.classList.remove('pt');const pt=ptFor(s);if(s=='{me}'&&S.ch.bust){a.src='m/pose_'+S.ch.id+'.png';a.style.display=''}else if(pt){a.src=pt;a.classList.add('pt');a.style.display=''}else a.style.display='none'}
+ const [s,t]=dQ.shift();$('dS').textContent=s=='{me}'?S.ch.n:s;$('dT').textContent=t;const a=$('dA');a.classList.remove('pt');const pt=ptFor(s);if(s=='{me}'&&S.ch.bust){a.src=S.ch.bust;a.style.display=''}else if(pt){a.src=pt;a.classList.add('pt');a.style.display=''}else a.style.display='none'}
 $('dlg').addEventListener('click',nextDlg);
 function finish(id){S.done.add(id);energy(30);sfx('quete-validee');if(id=='bar')setTimeout(()=>sfx('verre-rempli'),300);burst(pos.x,pos.z);const g=3+(has('memoire')?1:0);S.sp+=g;splash('Mission accomplie');setTimeout(()=>toast('+'+g+' points de compétence'),900);hud();
  if(S.done.size==QUESTS.length)setTimeout(()=>dialog([['Direction','Service impeccable. Tout l’hôtel dort tranquille ce soir.']],endShift),1900)}
