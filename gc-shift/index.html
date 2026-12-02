@@ -959,8 +959,8 @@ const NPCS=[
 const STORIES=window.GCStories({S,CH,NPCS,THREE,scene,COL,makeChar,esc,
  player:()=>P,position:()=>pos,hud:()=>hud(),toast:(...a)=>toast(...a),energy:n=>energy(n),sfx:n=>sfx(n),
  dialog:(...a)=>dialog(...a),choose:(...a)=>choose(...a),animate:n=>charAnim(P,n,true)});
-/* Marouwa, réceptionniste — essai 2.5D (artwork Codex en silhouette face caméra), à valider avant déclinaison */
-{const mar=makeSprite({n:'Marouwa',art:'m/marouwa-pied.png'});mar.position.set(22.9,0,11.9);COL.push({x1:22.55,x2:23.25,z1:11.55,z2:12.25});
+/* Marouwa, réceptionniste — modèle Codex recoloré d'après son artwork (foulard olive, tunique ivoire, pantalon charbon) */
+{const mar=makeSprite({id:'marouwa',mdl:'cx-marouwa',n:'Marouwa',art:'m/marouwa-pied.png'});mar.rotation.y=-Math.PI/2;mar.position.set(22.9,0,11.9);COL.push({x1:22.55,x2:23.25,z1:11.55,z2:12.25});
  NPCS.push({o:mar,talkId:'marouwa',n:'Marouwa',cls:'Réceptionniste',org:'Cauterets',m:80,voice:230,say:['Bonsoir. Si un client demande le wifi, le code est sur la clé. Si un client demande le sens de la vie, c’est aussi sur la clé.','Le réveillon commence à 20 h. La panique, elle, a commencé hier.','Trois arrivées tardives, deux réveils à 6 h, une demande de licorne. Je note.']});}
 
 /* ---------- HUMEURS (pictogrammes minimalistes) ---------- */
