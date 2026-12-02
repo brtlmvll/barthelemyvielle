@@ -3,7 +3,7 @@ window.GCStories=function(api){
  const {S,CH,NPCS,THREE,scene,COL,makeChar,esc}=api;
  S.side={};let talkingActor=null;
  const emotions={neutral:0,happy:1,smile:1,surprised:2,worried:3,angry:4,tired:5,relieved:5};
- const rows={nox:28,alba:166,mila:304,rico:442,teo:580,perrine:718,noam:856};
+ const rows={nox:[80,220],alba:[310,210],mila:[535,215],rico:[765,205],teo:[985,205],perrine:[1195,205],noam:[1420,220]};
  const quests=[
   {id:'perrine-linge',giver:'perrine',name:'Le calme avant les bains',reward:3,
    offer:'Il ne manque que le linge propre pour ouvrir les bains. Tu peux prendre un lot au chariot, puis le déposer sur le banc près du bassin ?',
@@ -50,7 +50,7 @@ window.GCStories=function(api){
   if(speaker==='Marouwa'){const me=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:2})[emotion]??0;return{src:'m/marouwa-expressions.png',width:768,height:512,frame:[me%3*256,Math.floor(me/3)*256,256,256],label:'Marouwa'};}
   if(id==='gonzalo'){const ge=({neutral:0,happy:1,smile:1,worried:2,angry:3,surprised:4,relieved:5,tired:3})[emotion]??0;return{src:'m/gonzalo-expressions.png',width:1536,height:1024,frame:[ge%3*512,Math.floor(ge/3)*512,512,512],label:'Gonzalo'};}
   const PV={nox:[0,0],alba:[1,0],mila:[2,0],rico:[0,1],teo:[1,1],perrine:[2,1],noam:[0,2]};
-  if(id&&PV[id])return{src:'m/portraits-v04-alpha.png',width:1254,height:1254,frame:[PV[id][0]*418,PV[id][1]*418,418,418],label:c.n};
+  if(id&&rows[id]){const[y,h]=rows[id];return{src:'m/expressions-equipe-alpha.png?v=20261202c',width:948,height:1659,frame:[e*158,y,158,h],label:c.n};}
   if(c)return{src:c.bust||c.art,label:c.n};
   const found=talkingActor&&talkingActor.n===speaker?talkingActor:NPCS.find(n=>n.n===speaker);const nid=found&&actorId(found);
   const clients={'client-valise':[20,45,280,420],'rando-elle':[330,65,280,420],'rando-lui':[640,40,290,440],'chambre-07':[940,30,290,440],renard:[1200,80,280,420],hermine:[1470,110,280,420]};
