@@ -638,7 +638,7 @@ function gtex(S,draw){const c=document.createElement('canvas');c.width=c.height=
 const planks=(a,b)=>(g,S)=>{g.fillStyle=a;g.fillRect(0,0,S,S);for(let i=0;i<4;i++){const y=i*S/4;g.fillStyle=i%2?b:a;g.fillRect(0,y,S,S/4);g.fillStyle='rgba(40,30,20,.35)';g.fillRect(0,y,S,3);g.fillRect(((i*37)%4+.5)*S/4,y,3,S/4)}};
 const tiles=(a,j)=>(g,S)=>{g.fillStyle=a;g.fillRect(0,0,S,S);g.fillStyle=j;g.fillRect(0,0,S,5);g.fillRect(0,0,5,S)};
 const check=(a,b)=>(g,S)=>{g.fillStyle=a;g.fillRect(0,0,S,S);g.fillStyle=b;g.fillRect(0,0,S/2,S/2);g.fillRect(S/2,S/2,S/2,S/2)};
-const snowT=(g,S)=>{g.fillStyle='#dfe8ee';g.fillRect(0,0,S,S);let r=7;const R2=()=>(r=(r*16807)%2147483647)/2147483647;for(let i=0;i<14;i++){const x=R2()*S,y=R2()*S,rr=40+R2()*90;const gr=g.createRadialGradient(x,y,0,x,y,rr);gr.addColorStop(0,'rgba(170,196,214,.35)');gr.addColorStop(1,'rgba(170,196,214,0)');g.fillStyle=gr;g.fillRect(0,0,S,S)}};
+const snowT=(g,S)=>{g.fillStyle='#dde6ec';g.fillRect(0,0,S,S);let r=7;const R2=()=>(r=(r*16807)%2147483647)/2147483647;for(let i=0;i<14;i++){const x=R2()*S,y=R2()*S,rr=40+R2()*90;const gr=g.createRadialGradient(x,y,0,x,y,rr);gr.addColorStop(0,'rgba(170,196,214,.35)');gr.addColorStop(1,'rgba(170,196,214,0)');g.fillStyle=gr;g.fillRect(0,0,S,S)}};
 const FLS={'#efe6d4':[planks('#c9a57c','#c19c72'),2.4],'#e2c9a2':[planks('#8f6c4e','#87654a'),2.4],'#2f5d46':[null,0,'#2f5d46'],
  '#dfe7e6':[tiles('#bfe0d9','#f4fbf9'),1],'#cfd8d2':[tiles('#7f8984','#5f6964'),1.2],'#e9e3d3':[check('#f2f1ea','#2f5d46'),2],
  '#d9d2c3':[tiles('#b7bcb3','#8e948b'),.7],'#55606a':[null,0,'#4f5752'],'#a9c48a':[null,0,'#a9bf93'],'#ffffff':[snowT,14]};
@@ -680,7 +680,7 @@ const DOORS={};
 DOORS.outil=box(16,0,-13,2,WH-.2,.25,'#1b5e45',{solid:true});
 DOORS.passe=box(-15,0,14,.25,WH-.2,2,'#2fa36b',{solid:true});
 /* galerie couverte : colonnes + avant-toit */
-[-2.6,7,10.6,19.4,23.6].forEach(x=>box(x,0,22.7,.35,3.2,.35,'#f6f7f4',{solid:true}));{const rf=box(10.5,3.2,20.5,27.5,.18,5,'#2f5d46');const sc=new THREE.Mesh(new THREE.BoxGeometry(27.2,.14,4.6),SNM);sc.position.y=.15;rf.add(sc);WALLS.push({m:rf,x:10.5,z:22.9,b:1,k:1,wide:1});}
+[-2.6,7,10.6,19.4,23.6].forEach(x=>box(x,0,22.7,.35,3.2,.35,'#f6f7f4',{solid:true}));{const rf=box(10.5,3.2,20.5,27.5,.18,5,'#2f5d46');WALLS.push({m:rf,x:10.5,z:22.9,b:1,k:1,wide:1});}
 /* clôture du jardin */
 [[-24,23,-24,36],[24,23,24,36],[-24,36,12.5,36],[17.5,36,24,36]].forEach(([a,b,c,d])=>{const x=(a+c)/2,z=(b+d)/2,w=Math.abs(c-a)||.2,dd=Math.abs(d-b)||.2;box(x,0,z,w,.9,dd,'#0a3d2a',{solid:true});const cap=box(x,.9,z,w+.14,.16,dd+.14,'#f7f8f5',{edges:false});cap.material=SNM});
 /* enseigne GC sur la façade (côté galerie) */
@@ -1117,7 +1117,7 @@ function hideSeg(xa,xb,z){const w=WALLS.find(w=>Math.abs(w.z-z)<.05&&Math.abs(w.
  scene.children.forEach(o=>{if(o.isMesh&&o!==w.m&&Math.abs(o.position.x-w.x)<.05&&Math.abs(o.position.z-w.z)<.05&&o.position.y<.5)o.visible=false})}
 function zoneGLB(f,cb){if(!PGL)return;PGL.load('m/'+f+'.gltf.json',g=>{const m=g.scene;m.userData.cx=1;m.updateMatrixWorld(true);const bb=new THREE.Box3();
  m.traverse(o=>{if(!o.isMesh)return;if(/^COL_/.test(o.name)){bb.setFromObject(o);COL.push({x1:bb.min.x,x2:bb.max.x,z1:bb.min.z,z2:bb.max.z});o.visible=false;return}
-  const om=o.material;if(om){const sf=/Moquette/i.test(o.name+om.name)?PAL.vert:/Pierre|Parvis|Pav/i.test(o.name+om.name)?'#d6d8d1':null;const nm=new THREE.MeshToonMaterial({color:qc(sf||om.color||0xffffff),map:null,gradientMap:gm,emissive:om.emissive||0,emissiveMap:om.emissiveMap||null,vertexColors:!!o.geometry.attributes.color,transparent:om.transparent,opacity:om.opacity});if(nm.map)nm.map.encoding=THREE.LinearEncoding;o.material=nm}});
+  const om=o.material;if(om){const sf=/Moquette/i.test(o.name+om.name)?PAL.vert:/Pierre|Parvis|Pav/i.test(o.name+om.name)?'#d6d8d1':null;let qq=qc(sf||om.color||0xffffff);if(f==='cx-jardin'&&qq.r>.9&&qq.g>.9)qq=new THREE.Color('#dde6ec');const nm=new THREE.MeshToonMaterial({color:qq,map:null,gradientMap:gm,emissive:om.emissive||0,emissiveMap:om.emissiveMap||null,vertexColors:!!o.geometry.attributes.color,transparent:om.transparent,opacity:om.opacity});if(nm.map)nm.map.encoding=THREE.LinearEncoding;o.material=nm}});
  inkify(m);m.traverse(o=>{if(o.isMesh&&/^COL_/.test((o.parent&&o.parent.name)||''))o.visible=false});scene.add(m);cb&&cb(m)},undefined,()=>{})}
 setTimeout(()=>{
  zoneGLB('cx-hall',()=>{hideRegion(-.8,6.8,6.4,14.2);hideSeg(5.5,12.5,18);hideSeg(17.5,24,18);hideSeg(-3,2,3);hideSeg(4,8,3);seg(5.5,18,8,18)});
