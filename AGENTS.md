@@ -17,7 +17,7 @@ Ce fichier est lu automatiquement par Codex. Claude le suit aussi. Il fixe les r
 4. **Ne retirer ni ajouter un projet au portfolio sans l'accord de Bart.** Certains travaux ne sont pas les siens (ex. TOWN / Paraltar) et ont été retirés exprès.
 5. **Pas de secrets ni de données personnelles nouvelles dans le dépôt.** Tout fichier à la racine est publié sur le site.
 6. **Mobile d'abord.** Le site et le jeu doivent rester fluides sur téléphone ; vérifier à 390 × 844 au minimum.
-7. **Fichiers internes.** Les fichiers de travail (`AGENTS.md`, `docs/`) sont redirigés hors du site public par `_redirects`. Tout nouveau dossier interne doit y être ajouté.
+7. **Fichiers internes.** Les fichiers de travail (`AGENTS.md`, `docs/`, `PROJECTS-HANDOFF.md`) sont redirigés hors du site public par `_redirects`. Tout nouveau dossier interne doit y être ajouté.
 
 ## Feuille de route
 
