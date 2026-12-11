@@ -192,3 +192,18 @@ html{font-variant-emoji:text}
   #home .hb-top .home-featured{margin-bottom:10px}
   #home .hb .ft{justify-content:flex-start}
 }
+
+/* ===== CRITIQUE 2026-12-11 : une seule voix typo, en-têtes alignés ===== */
+/* Information : plus de Cinzel, même grotesque étendue que le reste. */
+.sheet .shead .ti,.about .big,.about .svc b,.ghead,.hs .hlab,.wmeta .wn,.sub .it .t,.pctitle{font-family:var(--display)!important;font-stretch:125%;letter-spacing:-.015em!important}
+.about .big{font-weight:850;letter-spacing:-.03em!important;line-height:.92}
+.about .svc b{font-weight:700;text-transform:none;font-size:clamp(17px,1.5vw,20px)}
+/* Work et Studies : même graisse de titre de section. */
+.index-intro h1{font-weight:850!important;letter-spacing:-.03em!important}
+/* Mobile : le réglage Motion remonte sur la ligne du nom au lieu de flotter seul. */
+@media(max-width:620px){
+  .sitebar{display:flex!important;flex-wrap:wrap;align-items:center}
+  .sitebar .signature{order:0;flex:1 1 auto}
+  .sitebar .motion-control{order:1;width:auto!important;margin-left:auto}
+  .sitebar nav{order:2;flex:1 1 100%;margin-left:0!important}
+}
