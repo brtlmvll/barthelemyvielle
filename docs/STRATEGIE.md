@@ -1,0 +1,46 @@
+# Stratégie réseau et revenus — V1 (11 décembre 2026)
+
+Objectif de Bart : le site sert d'abord le réseau, puis l'argent. Document de référence complet (avec les cibles et les questions ouvertes) : document Claude « Stratégie réseau et revenus — V1 », à demander à Bart. Ce fichier en garde l'essentiel pour les agents.
+
+## Positionnement
+
+Trois choses que presque personne n'a ensemble : des identités tirées de la matière (scans de lichen, mousse, roche), un ancrage montagne et hôtellerie dans les Pyrénées, et un jeu 3D jouable dans le navigateur (GC Shift) construit par un directeur artistique avec deux IA.
+
+## Les paris
+
+0. **Poste de DA chez Garden & City** (prioritaire) : Codex prépare le dossier de décision (réalisations réelles, concepts séparés des réalisations déployées). Les autres paris deviennent des compléments. À régler avant : droits de réutilisation de GC Shift hors de l'hôtellerie concurrente, clause d'activité indépendante hors secteur, accord pour diffuser publiquement le travail Garden & City.
+1. **Le jeu de l'hôtel** (dépend du pari 0) : GC Shift devient un format vendable, un jeu d'accueil pour les saisonniers des hôtels et stations de montagne.
+2. **Bibliothèque de matières** : licence des scans pour le textile et les surfaces, packs de textures en vente, Stonefield comme vitrine.
+3. **Construire en public avec deux IA** : journal de bord public, ateliers « DA + agents IA » pour agences et écoles.
+4. **Le mot de passe devient une invitation** : un code par prospect, page d'accueil adaptée, mesure de qui est venu.
+5. **Pochette en abonnement** pour les labels indépendants (99 Cts Records, Smthg Smthg Rcrds…).
+
+## Chantiers techniques
+
+Statut : `à faire` tant que Bart n'a pas validé le chantier. Les décisions ouvertes bloquent les chantiers marqués (D).
+
+| N° | Chantier | Pari | Statut |
+| --- | --- | --- | --- |
+| T1 | `robots.txt` et `sitemap.xml` (pages publiques seulement, jeu exclu tant qu'il est noindex) | base | fait (PR 22, mergée le 11/12) |
+| T2 | Images de partage 1200 × 630 avec dimensions sur l'accueil, `stonefield.html` et le jeu ; canonical sur `main.html` | base | fait (PR 22) |
+| T3 | Mesure d'audience sans cookies (Plausible ou équivalent) | base | en attente : GoatCounter branché, inactif tant que le nom de compte n'est pas renseigné (PR 22) |
+| T4 | Accueil public ; la porte à mot de passe ne garde que les pages ciblées | 4 | à faire (D : public ou privé) |
+| T5 | Codes d'invitation `?pour=<code>` : page d'accueil adaptée (3 projets choisis, message), code transmis à la mesure d'audience | 4 | à faire |
+| T6 | Page « Shift » : le jeu, une bande-annonce, comment il a été fait | 1, 3 | à faire (D : accord Garden & City) |
+| T7 | Page d'offre « Le jeu de votre hôtel » avec un exemple jouable | 1 | à faire |
+| T8 | Page « Shift log » : journal de bord à partir des `LIVRAISON.md` | 3 | à faire |
+| T9 | Stonefield en vitrine de la bibliothèque de matières (lien vers la vente) | 2 | à faire |
+| T10 | Inscription à la lettre « Field note » | partage | à faire (D : outil d'envoi) |
+
+## Point d'avancement (11 décembre 2026, 18 h)
+
+- Mergé : PR 22 (T1, T2, T3 en attente du compte GoatCounter), PR 23 (composition de l'accueil, horloge retirée), PR 24 (une seule typographie, site en anglais, page Information avec une ligne de disponibilité et sans téléphone, rôles sur les pages projets).
+- Manque encore : lien LinkedIn, années des projets, nom de compte GoatCounter.
+- Ouvert : PR 21 (ce fichier et `AGENTS.md`).
+- Dossier de décision « poste de DA Garden & City » : préparé par Codex hors du repo (dossier GC Présentations sur le Mac de Bart). Statut à confirmer par Codex.
+
+## Décisions ouvertes (à Bart)
+
+- Garden & City (employeur) : le jeu peut-il être montré publiquement sous ce nom ? Qui détient les droits de GC Shift ?
+- Le site devient-il public ?
+- Quel revenu visé, et à quelle échéance ?
