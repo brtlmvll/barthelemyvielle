@@ -21,9 +21,9 @@ Statut : `à faire` tant que Bart n'a pas validé le chantier. Les décisions ou
 
 | N° | Chantier | Pari | Statut |
 | --- | --- | --- | --- |
-| T1 | `robots.txt` et `sitemap.xml` (pages publiques seulement, jeu exclu tant qu'il est noindex) | base | à faire |
-| T2 | Images de partage 1200 × 630 avec dimensions sur l'accueil, `stonefield.html` et le jeu ; canonical sur `main.html` | base | à faire |
-| T3 | Mesure d'audience sans cookies (Plausible ou équivalent) | base | à faire (D : choix de l'outil) |
+| T1 | `robots.txt` et `sitemap.xml` (pages publiques seulement, jeu exclu tant qu'il est noindex) | base | fait (PR 22, mergée le 11/12) |
+| T2 | Images de partage 1200 × 630 avec dimensions sur l'accueil, `stonefield.html` et le jeu ; canonical sur `main.html` | base | fait (PR 22) |
+| T3 | Mesure d'audience sans cookies (Plausible ou équivalent) | base | en attente : GoatCounter branché, inactif tant que le nom de compte n'est pas renseigné (PR 22) |
 | T4 | Accueil public ; la porte à mot de passe ne garde que les pages ciblées | 4 | à faire (D : public ou privé) |
 | T5 | Codes d'invitation `?pour=<code>` : page d'accueil adaptée (3 projets choisis, message), code transmis à la mesure d'audience | 4 | à faire |
 | T6 | Page « Shift » : le jeu, une bande-annonce, comment il a été fait | 1, 3 | à faire (D : accord Garden & City) |
@@ -31,6 +31,13 @@ Statut : `à faire` tant que Bart n'a pas validé le chantier. Les décisions ou
 | T8 | Page « Shift log » : journal de bord à partir des `LIVRAISON.md` | 3 | à faire |
 | T9 | Stonefield en vitrine de la bibliothèque de matières (lien vers la vente) | 2 | à faire |
 | T10 | Inscription à la lettre « Field note » | partage | à faire (D : outil d'envoi) |
+
+## Point d'avancement (11 décembre 2026, 18 h)
+
+- Mergé : PR 22 (T1, T2, T3 en attente du compte GoatCounter), PR 23 (composition de l'accueil, horloge retirée), PR 24 (une seule typographie, site en anglais, page Information avec une ligne de disponibilité et sans téléphone, rôles sur les pages projets).
+- Manque encore : lien LinkedIn, années des projets, nom de compte GoatCounter.
+- Ouvert : PR 21 (ce fichier et `AGENTS.md`).
+- Dossier de décision « poste de DA Garden & City » : préparé par Codex hors du repo (dossier GC Présentations sur le Mac de Bart). Statut à confirmer par Codex.
 
 ## Décisions ouvertes (à Bart)
 
