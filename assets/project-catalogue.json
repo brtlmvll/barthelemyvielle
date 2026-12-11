@@ -341,7 +341,7 @@
   {
     "slug": "fathaer",
     "name": "Fathaer",
-    "description": "Une recherche d’identité pour un système domotique, présentée à travers l’affiche Fathaer et les deux propositions d’interface Haello et Tribe.",
+    "description": "An identity study for a home-automation system, shown through the Fathaer poster and two interface proposals, Haello and Tribe.",
     "category": "Studies",
     "kind": "study",
     "images": [
@@ -404,7 +404,7 @@
     "name": "Ridgeworks",
     "slug": "ridgeworks",
     "category": "Studies",
-    "description": "Deux affiches pour Ridgeworks, marque fictive : photographie minérale, bloc de roche suspendu et typographie massive.",
+    "description": "Two posters for Ridgeworks, a fictional brand: mineral photography, a suspended rock block and heavy type.",
     "images": [
       "assets/studies-archives/ridgeworks-5.webp",
       "assets/studies-archives/ridgeworks-15.webp"
@@ -418,7 +418,7 @@
     "name": "Hshtgs",
     "slug": "hshtgs",
     "category": "Studies",
-    "description": "Mue de serpent scannée, texture irisée et typographie arabe : composition, volume et détail de surface.",
+    "description": "Scanned snake moult, iridescent texture and Arabic type: composition, volume and surface detail.",
     "images": [
       "assets/archive/hshtgs/01.svg",
       "assets/stonefield/screens/hshtgs-change.jpg",
@@ -435,7 +435,7 @@
     "name": "Manifestes CLVSTR",
     "slug": "manifestes-clvstr",
     "category": "Studies",
-    "description": "Trois compositions des archives CLVSTR : assemblages de matière, figures et motifs techniques.",
+    "description": "Three compositions from the CLVSTR archive: assemblages of matter, figures and technical patterns.",
     "images": [
       "assets/studies-archives/manifestes-clvstr-67.webp",
       "assets/studies-archives/manifestes-clvstr-69.webp",
@@ -506,7 +506,7 @@
     "name": "Astersea",
     "category": "Studies",
     "kind": "study",
-    "description": "Deux compositions : un volume clair, des faisceaux rouges et un fond noir.",
+    "description": "Two compositions: a pale volume, red beams and a black ground.",
     "images": [
       "assets/stonefield/screens/astersea-1.jpg",
       "assets/stonefield/screens/astersea-2.jpg"
@@ -521,7 +521,7 @@
     "name": "MOSS",
     "category": "Studies",
     "kind": "study",
-    "description": "Trois scans de mousse : densités végétales, filaments et fragments sur fond noir.",
+    "description": "Three moss scans: plant density, filaments and fragments on black.",
     "images": [
       "assets/stonefield/screens/moss-3.jpg",
       "assets/stonefield/screens/moss-1.jpg",
@@ -538,7 +538,7 @@
     "name": "Factions",
     "category": "Studies",
     "kind": "study",
-    "description": "Titre et écrans pour un univers de jeu : Arenas, Continent et Frontera.",
+    "description": "Title and screens for a game world: Arenas, Continent and Frontera.",
     "images": [
       "assets/archive/factions/01.jpg",
       "assets/stonefield/screens/factions-arenas.jpg",
@@ -556,7 +556,7 @@
     "name": "Dead Cat Bounce",
     "category": "Studies",
     "kind": "study",
-    "description": "Second Chance : composition de titre, volumes sombres et lumière cyan.",
+    "description": "Second Chance: title composition, dark volumes and cyan light.",
     "images": [
       "assets/stonefield/screens/dcb-second-chance.jpg"
     ],
