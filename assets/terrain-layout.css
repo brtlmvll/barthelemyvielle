@@ -167,3 +167,51 @@ html{font-variant-emoji:text}
 
 /* Small phones: the menu takes its own row and spreads evenly instead of running off the right edge */
 @media(max-width:420px){.sitebar{flex-wrap:wrap}.sitebar nav{flex:1 1 100%;order:3;margin-left:0;justify-content:space-between;gap:0 8px;flex-wrap:wrap;letter-spacing:.04em}.sitebar nav a{min-height:40px}}
+
+/* ===== HOME COMPO 2026-12-11 =====
+   Grille unique : barre / scène / pied. Le manifeste occupe le vide haut-droite
+   (desktop) ou passe sous la nav (mobile). Plus d'horloge. Rien ne se chevauche. */
+#home{display:grid!important;grid-template-columns:1fr auto;grid-template-rows:auto minmax(0,1fr) auto;
+  grid-template-areas:"bar bar" "stage stage" "feat ft";column-gap:40px;
+  padding-bottom:max(22px,env(safe-area-inset-bottom,0px))}
+#home #bar{grid-area:bar}
+#home .stagec{grid-area:stage;min-height:0;align-items:center}
+#home .hb,#home .hb-top{display:contents}
+#home .masses{width:min(1140px,100%,calc((100svh - 220px) * 1.85));padding:28px 0 26px}
+#home .hb .tag{grid-area:stage;justify-self:end;align-self:start;z-index:2;margin:clamp(28px,6vh,64px) 0 0!important;
+  max-width:min(34ch,46%);text-align:right;font-size:clamp(20px,2vw,32px);line-height:1.02;pointer-events:none}
+#home .hb .tag span{margin-top:.25em;font-size:.62em;line-height:1.2;letter-spacing:-.01em}
+#home .hb-top .home-featured{grid-area:feat;justify-self:start;align-self:end;justify-content:flex-start;padding:0}
+#home .hb .ft{grid-area:ft;align-self:end;justify-content:flex-end;padding-bottom:2px}
+@media(max-width:700px){
+  #home{grid-template-columns:1fr;grid-template-rows:auto auto minmax(0,1fr) auto auto;
+    grid-template-areas:"bar" "tag" "stage" "feat" "ft";column-gap:0}
+  #home .masses{width:100%;padding:8px 0 12px!important}
+  #home .hb .tag{grid-area:tag;justify-self:start;text-align:left;max-width:none;margin:22px 0 0!important;font-size:clamp(17px,5vw,22px)}
+  #home .hb .tag span{font-size:.72em}
+  #home .hb-top .home-featured{margin-bottom:10px}
+  #home .hb .ft{justify-content:flex-start}
+}
+
+/* ===== CRITIQUE 2026-12-11 : une seule voix typo, en-têtes alignés ===== */
+/* Information : plus de Cinzel, même grotesque étendue que le reste. */
+.sheet .shead .ti,.about .big,.about .svc b,.ghead,.hs .hlab,.wmeta .wn,.sub .it .t,.pctitle{font-family:var(--display)!important;font-stretch:125%;letter-spacing:-.015em!important}
+.about .big{font-weight:850;letter-spacing:-.03em!important;line-height:.92}
+.about .svc b{font-weight:700;text-transform:none;font-size:clamp(17px,1.5vw,20px)}
+/* Work et Studies : même graisse de titre de section. */
+.index-intro h1{font-weight:850!important;letter-spacing:-.03em!important}
+/* Mobile : le réglage Motion remonte sur la ligne du nom au lieu de flotter seul. */
+@media(max-width:620px){
+  .sitebar{display:flex!important;flex-wrap:wrap;align-items:center}
+  .sitebar .signature{order:0;flex:1 1 auto}
+  .sitebar .motion-control{order:1;width:auto!important;margin-left:auto}
+  .sitebar nav{order:2;flex:1 1 100%;margin-left:0!important}
+}
+/* Information : ligne de disponibilité */
+.about .avail{display:flex;align-items:center;gap:.7em;margin:2.2rem 0 .9rem;font-family:var(--mono,ui-monospace,monospace);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--light)}
+.about .avail i{width:8px;height:8px;border-radius:50%;background:#9fd18b;box-shadow:0 0 0 3px rgba(159,209,139,.18);animation:bvFlick 5s steps(1) infinite}
+.about .row a{color:inherit}
+/* Accueil mobile : 4 entrées de nav sans débordement */
+@media(max-width:700px){#home{grid-template-columns:minmax(0,1fr)!important}
+  #home #topnav{gap:8px!important;letter-spacing:.02em!important;justify-content:space-between}
+  #home #topnav a,#home #topnav button{font-size:10px!important;letter-spacing:.02em!important}}
