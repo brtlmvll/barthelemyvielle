@@ -2,6 +2,22 @@
 const path=location.pathname,isIndex=/\/projects\/(?:index(?:\.html)?)?$/.test(path),isStudies=/\/studies(?:\.html)?$/.test(path),filter=new URLSearchParams(location.search).get('filter'),isResearch=/\/(manifestes-clvstr|marques-fictives|field-notes|ridgeworks|estaing-isaby|garden-and-city|hshtgs|contour-counterform|spatial-scores|directional-grammar|night-signals)(?:\.html)?$/.test(path),groups=['Identity','Print & Surface','Artwork & Print','Treatments','3D & Motion','Photography'];
 const depth=!path.includes('/projects/')?0:isIndex?(filter&&filter!=='All'?2:1):isStudies?1:isResearch?2:3;document.documentElement.dataset.depth=depth;
 for(const a of document.querySelectorAll('.sitebar nav a')){const current=isStudies||isResearch?a.textContent==='Studies':a.textContent==='Work';if(current)a.setAttribute('aria-current','page');}
+// Work is rendered in the source HTML. Filtering never replaces image nodes.
+if(isIndex&&document.body.classList.contains('work-focus')){
+ document.documentElement.dataset.depth=1;
+ const rows=[...document.querySelectorAll('.work-row')],links=[...document.querySelectorAll('[data-work-filter]')],featured=document.querySelector('.work-featured'),title=document.querySelector('#work-index-title'),count=document.querySelector('.work-index-count');
+ const valid=new Set(links.map(a=>a.dataset.workFilter));
+ function apply(){
+  const requested=new URLSearchParams(location.search).get('filter'),chosen=valid.has(requested)?requested:'All';
+  featured.hidden=chosen!=='All';
+  let visible=0;for(const row of rows){row.hidden=chosen==='All'?row.dataset.selected==='true':row.dataset.category!==chosen;if(!row.hidden)visible++;}
+  title.textContent=chosen==='All'?'Further work':chosen;
+  count.textContent=visible+(visible===1?' project':' projects');
+  for(const a of links){if(a.dataset.workFilter===chosen)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+ }
+ for(const a of links)a.addEventListener('click',event=>{if(event.button||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();history.pushState(null,'',a.href);apply();title.scrollIntoView({block:'start'});});
+ window.addEventListener('popstate',apply);apply();return;
+}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 if(!isIndex&&!isStudies){if(depth===3)fetch('../assets/project-catalogue.json').then(r=>r.json()).then(items=>{const slug=path.split('/').pop().replace(/\.html$/,''),p=items.find(p=>p.slug===slug),back=document.querySelector('.project-top .back');if(p&&back){back.href='index.html?filter='+encodeURIComponent(p.category);back.textContent='← '+p.category;}}).catch(()=>{});return;}
 const grid=document.querySelector('.project-grid');if(!grid)return;
@@ -25,6 +41,7 @@ Promise.all([fetch('../assets/project-catalogue.json').then(r=>r.json()),fetch('
  document.documentElement.classList.remove('collection-loading');document.dispatchEvent(new Event('catalogue-ready'));
 }).catch(()=>document.documentElement.classList.remove('collection-loading'));
 })();
+
 
 
 
