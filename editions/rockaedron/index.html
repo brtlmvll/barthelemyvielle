@@ -8,10 +8,29 @@
   <meta name="theme-color" content="#f1f0eb">
   <title>Rockaedron — Images & objets · Aperçu</title>
   <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="rockaedron.css">
+  <link rel="stylesheet" href="rockaedron.css?v=20261218-capsule">
+  <link rel="stylesheet" href="rockaedron-gate.css?v=20261218-access">
+  <script>try{if(sessionStorage.getItem("rockaedron-access")==="1")document.documentElement.classList.add("rock-unlocked")}catch(e){}</script>
+  <script src="rockaedron-gate.js?v=20261218-access" defer></script>
   <script src="rockaedron.js" defer></script>
 </head>
 <body>
+  <section class="rock-gate" aria-label="Accès à Rockaedron">
+    <header class="rock-gate-header"><span>ÉDITIONS / ROCKAEDRON</span><a href="/">Portfolio ↗</a></header>
+    <main class="rock-gate-main">
+      <h1>ROCKAEDRON</h1><p class="rock-gate-lede">Images / Objets / Motifs</p>
+      <form class="rock-gate-form" data-rock-gate>
+        <label for="rock-password">Mot de passe</label>
+        <input id="rock-password" name="password" type="password" required autocomplete="current-password" aria-describedby="rock-error">
+        <button type="submit">Entrer <span aria-hidden="true">↗</span></button>
+        <p id="rock-error" class="rock-gate-error" role="status" aria-live="polite"></p>
+      </form>
+      <noscript><p>Activez JavaScript pour ouvrir cet aperçu.</p></noscript>
+    </main>
+    <footer class="rock-gate-footer">Aperçu de collection · Collaborations</footer>
+  </section>
+  <div data-rock-app hidden inert>
+
   <a class="skip-link" href="#collection">Aller à la collection</a>
   <header class="site-header">
     <a class="signature" href="#top" aria-label="Rockaedron, accueil">ROCKAEDRON</a>
@@ -43,6 +62,11 @@
 
     <section class="collaborations section-pad" id="collaborations" aria-labelledby="collaborations-title">
       <div class="collaboration-intro"><div><p class="eyebrow">Prints / Collaborations</p><h2 id="collaborations-title">Le motif change<br>de support.</h2></div><p>Une pratique du print textile prolongée vers la glisse et l’objet. Des images pensées pour leur surface, leur échelle et leur usage.</p></div>
+      <figure class="capsule-projection">
+        <img src="assets/capsule-snow-wear.jpg" alt="Projection Rockaedron : snowboard Cliff, tee-shirt Burst de face et hoodie Burst de dos, noirs à motifs minéraux monochromes." width="1536" height="1024" loading="lazy" decoding="async">
+        <figcaption>Étude de collaboration — projection IA à partir des prints Rockaedron existants. Produits non fabriqués.</figcaption>
+      </figure>
+      <div class="capsule-copy"><div><h3>Du print à la glisse.</h3><p>Cliff sur la planche. Burst sur le vêtement. Une même matière, des compositions propres à chaque support.</p></div><div><a class="text-link" href="/projects/rockaedron.html">Voir les prints d’origine ↗</a><a class="explore-link" href="mailto:barthelemy.vielle@gmail.com?subject=Rockaedron%20%E2%80%94%20imaginer%20une%20capsule">Imaginer une capsule ↗</a></div></div>
       <div class="collaboration-formats">
         <article><p class="eyebrow">01 / Textile</p><h3>À porter.</h3><p>Motifs placés, all-over et jeux de panneaux. Une écriture à construire avec une marque, du vêtement aux accessoires.</p></article>
         <article><p class="eyebrow">02 / Ski & snow</p><h3>À rider.</h3><p>Graphismes pour skis et snowboards. Une composition pensée pour la paire ou la planche, à développer avec le fabricant.</p></article>
@@ -83,5 +107,6 @@
     {"id":"la-traversee","name":"La traversée","category":"cadres","label":"Image encadrée","price":180,"crop":[680,958,312,226],"alt":"Paysage avec un arbre orange, un lac et des montagnes, dans un cadre noir, bleu et rouge.","description":"Un arbre, l’eau et le ciel. Le paysage et son cadre géométrique composent une même pièce.","priceStatus":"etude"}
   ]
   </script>
+  </div>
 </body>
 </html>

@@ -1,0 +1,96 @@
+/* Work and Studies: same vocabulary, two distinct collections. */
+.work-focus [hidden],.work-focus .work-featured.terrain-cluster[hidden]{display:none!important}
+.work-focus .index-intro,.studies-focus .study-intro{align-items:end;gap:40px;padding-block:32px 28px}
+.work-focus .index-intro{grid-template-columns:1fr 1fr}
+.work-focus .index-intro h1,.studies-focus .study-intro h1{font-size:clamp(48px,6.2vw,88px)!important;line-height:1!important;margin:0!important}
+.work-focus .index-intro .eyebrow,.studies-focus .study-kicker{margin:0 0 15px;font-size:10px}
+.work-focus .index-intro>div:last-child,.studies-focus .study-intro>div:last-child{width:100%;max-width:36ch;justify-self:end}
+.work-focus .index-count,.studies-focus .study-count{font-size:10px;margin-top:12px;letter-spacing:.1em;text-transform:uppercase}
+.work-focus .work-featured.terrain-cluster{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:54px 4vw!important;padding:16px var(--gutter) 64px!important;min-height:0;border-top:0}
+.work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(n){grid-column:span 6!important;padding:0!important;width:100%!important}
+.work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(even){padding-top:48px!important}
+.work-focus .work-featured .card-image{aspect-ratio:var(--preview-ratio,1.25)!important;max-height:520px}
+.work-focus .work-featured .card-caption{margin-top:16px;display:flex;align-items:baseline;gap:12px}
+.work-focus .work-featured .card-caption>span:first-child{font-size:clamp(20px,2.1vw,30px)!important;font-weight:700!important}
+.work-focus .work-featured .card-caption>span:last-child{font-size:9px;white-space:normal;max-width:16ch}
+.work-index{margin:0 var(--gutter) 60px;border-top:1px solid var(--terrain-rule)}
+.work-index-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:24px 0 18px}
+.work-index h2{font-family:var(--display);font-stretch:125%;font-size:clamp(24px,3vw,38px);font-weight:750;line-height:1.2;letter-spacing:-.03em;margin:0}
+.work-index-count{color:var(--terrain-muted);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.work-filters{display:flex;flex-wrap:wrap;gap:0 25px;border-bottom:1px solid var(--terrain-rule);padding:0 0 12px;font-size:10px;letter-spacing:.04em;text-transform:uppercase}
+.work-filters a{display:inline-flex;align-items:center;min-height:44px;color:var(--terrain-muted)}
+.work-filters a[aria-current=page]{color:inherit;text-decoration:underline;text-underline-offset:6px}
+.work-row{display:grid;grid-template-columns:40px minmax(0,1fr) minmax(130px,25%) 24px;align-items:center;min-height:72px;gap:16px;border-bottom:1px solid var(--terrain-rule);padding:12px 0}
+.work-row-number,.work-row-category{font-size:10px;color:var(--terrain-muted)}
+.work-row-name{font-family:var(--display);font-stretch:125%;font-size:clamp(17px,1.8vw,25px);font-weight:650;line-height:1.3}
+.work-row-arrow{justify-self:end;transition:transform 160ms ease}
+.work-row:hover .work-row-name{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.work-row:hover .work-row-arrow{transform:translate(2px,-2px)}
+.work-row:focus-visible{outline:1px solid currentColor;outline-offset:5px}
+#work-index-title{scroll-margin-top:160px}
+.studies-focus header nav a{font-weight:500;letter-spacing:.1em}
+.studies-focus header nav a.on{border-bottom:0;text-decoration:underline;text-underline-offset:7px}
+.studies-focus .study-intro{display:grid;grid-template-columns:1fr 1fr}
+.studies-focus .studies-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:52px 4vw!important;padding-block:30px 60px}
+.studies-focus .study-card:nth-child(n){grid-column:span 6!important;padding:0!important;width:100%!important;justify-self:stretch}
+.studies-focus .study-card:nth-child(even){padding-top:48px!important}
+.studies-focus .study-window{max-height:520px;aspect-ratio:var(--ratio,1.15);clip-path:none!important;isolation:auto;border-radius:0!important;background:transparent;overflow:visible}
+.studies-focus .study-window>img,.studies-focus .study-window>svg:not(.study-definitions){position:absolute;inset:0;z-index:1}
+.studies-focus .study-label{margin-top:16px}
+.studies-focus .study-label h2{font-size:clamp(20px,2.1vw,30px)!important;line-height:1.2}
+.studies-focus .study-kind{font-size:9px!important;letter-spacing:.08em;margin-top:8px}
+/* T19: smaller desktop previews, original silhouettes and crops. */
+@media(min-width:701px){
+ .work-focus .index-intro,.studies-focus .study-intro{padding-block:26px 24px;gap:32px}
+ .work-focus .index-intro h1,.studies-focus .study-intro h1{font-size:clamp(48px,4.6vw,64px)!important}
+ .work-focus .work-featured.terrain-cluster,.studies-focus .studies-grid{gap:38px 3.8vw!important;padding-top:20px!important;padding-bottom:48px!important;align-items:start}
+ .work-focus .work-featured .card-caption>span:first-child,.studies-focus .study-label h2{font-size:clamp(19px,1.65vw,24px)!important}
+ .work-focus .work-featured .card-caption,.studies-focus .study-label{margin-top:12px}
+ .studies-focus .study-kind{margin-top:6px}
+}
+@media(min-width:1100px){
+ .work-focus .work-featured.terrain-cluster,.studies-focus .studies-grid{column-gap:4.2vw!important}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(n),.studies-focus .study-card:nth-child(n){grid-column:span 4!important;padding:0!important;max-width:380px;justify-self:center}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(3n+2),.studies-focus .study-card:nth-child(3n+2){padding-top:26px!important}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(3n),.studies-focus .study-card:nth-child(3n){padding-top:10px!important}
+ .work-focus .work-featured .card-image,.studies-focus .study-window{max-width:380px;max-height:none}
+}
+/* Scale the existing compositor-only response to these smaller previews.
+   No JS loop, mask repaint or new layout measurement. Pause/OS reduction still win. */
+@media(prefers-reduced-motion:no-preference){
+ html:not(.motion-paused) .work-focus .work-featured .card-image.v1-responsive-window.has-offset,
+ html:not(.motion-paused) .studies-focus .studies-grid .study-window.v1-responsive-window.has-offset{
+  transform:translate3d(calc(var(--v1-x,0px)*.6),calc(var(--v1-y,0px)*.6),0) rotate(calc(var(--v1-angle,0deg)*.6)) scale(calc(1 + (var(--v1-scale,1) - 1)*.6))!important;
+  transition-duration:380ms!important
+ }
+ html:not(.motion-paused) .work-focus .work-featured .card-image.v1-responsive-window.is-hovered,
+ html:not(.motion-paused) .studies-focus .studies-grid .study-window.v1-responsive-window.is-hovered{transition-duration:220ms!important}
+}
+@media(max-width:700px){
+ .work-focus .index-intro,.studies-focus .study-intro{grid-template-columns:1fr;gap:18px;padding-block:26px 24px}
+ .work-focus .index-intro h1,.studies-focus .study-intro h1{font-size:52px!important}
+ .work-focus .index-intro>div:last-child,.studies-focus .study-intro>div:last-child{justify-self:start;max-width:34ch}
+ .studies-focus .study-intro p{margin:0;font-size:14px}
+ .work-focus .work-featured.terrain-cluster,.studies-focus .studies-grid{grid-template-columns:minmax(0,1fr)!important;gap:34px!important;padding-top:8px!important;padding-bottom:42px!important}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(n),.studies-focus .study-card:nth-child(n){grid-column:1!important;padding:0!important;width:100%!important}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(even),.studies-focus .study-card:nth-child(even){width:90%!important;justify-self:end}
+ .work-focus .work-featured .card-image,.studies-focus .study-window{max-height:400px}
+ .work-focus .work-featured .card-caption>span:first-child,.studies-focus .study-label h2{font-size:21px!important}
+ .work-focus .work-featured .card-caption>span:last-child{font-size:8px;text-align:right;margin:0}
+ .work-index{margin-bottom:36px}.work-index-head{padding-top:22px}.work-filters{gap:0 20px;font-size:9px}
+ .work-row{grid-template-columns:24px minmax(0,1fr) 18px;gap:10px;min-height:72px;padding-block:14px}
+ .work-row-name{font-size:18px}.work-row-category{grid-column:2;grid-row:2;font-size:9px}.work-row-arrow{grid-column:3;grid-row:1/3}
+ .work-row-number{grid-row:1/3;align-self:start;padding-top:4px;font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.work-row-arrow{transition:none}}
+
+/* Original Studies draw(0) paths; an image-local mask preserves the source crop. */
+.studies-focus .study-card:nth-child(1){--v1-study-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M2.815%2015.555%20Q3.0%2012.0%207.863%2010.043%20L20.240%205.060%20Q25.10307482995803%203.1030748299580306%2034.135%202.895%20L57.126%202.366%20Q66.15767195679815%202.1576719567981537%2072.093%204.133%20L87.202%209.162%20Q93.13811349866381%2011.13811349866382%2094.440%2016.620%20L97.752%2030.572%20Q99.05359810402494%2036.05359810402494%2098.589%2044.169%20L97.408%2064.828%20Q96.94387468356966%2072.94387468356966%2094.506%2077.546%20L88.299%2089.259%20Q85.86054787641383%2093.86054787641383%2079.697%2094.957%20L64.007%2097.747%20Q57.842807581980104%2098.84280758198011%2049.935%2097.755%20L29.807%2094.987%20Q21.89899733794043%2093.89899733794043%2017.742%2091.282%20L7.160%2084.620%20Q3.002690224077496%2082.0026902240775%202.585%2074.765%20L1.523%2056.343%20Q1.1051178557950063%2049.10511785579501%201.337%2044.497%20L1.926%2032.766%20Q2.1581069174203202%2028.15810691742032%202.343%2024.603%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.studies-focus .study-card:nth-child(2){--v1-study-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M5.468%209.768%20Q6.134635357569263%207.134635357569263%2012.520%205.820%20L28.773%202.473%20Q35.158666369672396%201.158666369672395%2042.848%201.808%20L62.419%203.459%20Q70.10807410888819%204.108074108888184%2075.366%206.506%20L88.749%2012.609%20Q94.00665290598933%2015.006652905989327%2095.084%2022.024%20L97.825%2039.885%20Q98.90210273744917%2046.90210273744916%2097.789%2054.369%20L94.956%2073.376%20Q93.84359518117358%2080.84359518117358%2090.767%2084.367%20L82.935%2093.335%20Q79.85864725508478%2096.85864725508478%2072.837%2097.097%20L54.962%2097.702%20Q47.94017973362716%2097.94017973362716%2041.144%2097.084%20L23.846%2094.906%20Q17.04984661816214%2094.04984661816214%2013.769%2089.669%20L5.417%2078.517%20Q2.1360698593005703%2074.13606985930058%201.921%2066.881%20L1.373%2048.413%20Q1.158297319459741%2041.15829731945974%201.587%2036.307%20L2.678%2023.958%20Q3.1060750768131493%2019.10607507681315%203.772%2016.472%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.studies-focus .study-card:nth-child(3){--v1-study-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M2.884%2018.064%20Q3.145487588292109%2014.14548758829211%208.629%2011.929%20L22.585%206.285%20Q28.068380780837412%204.068380780837413%2035.744%203.384%20L55.283%201.643%20Q62.95911342367571%200.959113423675707%2069.099%202.259%20L84.729%205.569%20Q90.86907566222969%206.869075662229695%2092.403%2011.923%20L96.307%2024.787%20Q97.84061366258626%2029.840613662586264%2098.071%2037.991%20L98.657%2058.737%20Q98.88711354790874%2066.88711354790874%2097.149%2072.409%20L92.725%2086.465%20Q90.9867056955492%2091.9867056955492%2084.410%2093.330%20L67.669%2096.749%20Q61.09255036230211%2098.0925503623021%2053.186%2097.886%20L33.061%2097.361%20Q25.15486714752504%2097.15486714752504%2020.533%2094.733%20L8.767%2088.567%20Q4.144347493401007%2086.144347493401%203.467%2079.967%20L1.743%2064.243%20Q1.065938957638681%2058.06593895763868%201.262%2052.322%20L1.761%2037.701%20Q1.9565182997742492%2031.95651829977425%202.218%2028.038%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.studies-focus .study-card:nth-child(4){--v1-study-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M2.764%2015.504%20Q3.0225792012895787%2012.02257920128958%207.839%2010.019%20L20.099%204.919%20Q24.91522621745464%202.915226217454641%2033.920%202.680%20L56.843%202.083%20Q65.84774366817767%201.8477436681776773%2071.789%203.829%20L86.911%208.871%20Q92.85186965082757%2010.851869650827563%2094.188%2016.368%20L97.589%2030.409%20Q98.9256636512938%2035.925663651293796%2098.510%2044.090%20L97.450%2064.870%20Q97.03441919809406%2073.03441919809406%2094.635%2077.675%20L88.527%2089.487%20Q86.12698685821586%2094.12698685821586%2079.974%2095.234%20L64.313%2098.053%20Q58.159830614694364%2099.15983061469436%2050.231%2098.051%20L30.047%2095.227%20Q22.117503535659857%2094.11750353565986%2017.916%2091.456%20L7.221%2084.681%20Q3.01991270776113%2082.01991270776114%202.556%2074.736%20L1.376%2056.196%20Q0.9129566222577008%2048.9129566222577%201.118%2044.278%20L1.641%2032.481%20Q1.84693839739677%2027.84693839739677%202.106%2024.366%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.studies-focus .study-card:nth-child(5){--v1-study-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M5.219%209.519%20Q5.878911600750731%206.878911600750731%2012.250%205.550%20L28.469%202.169%20Q34.84001227878974%200.8400122787897438%2042.548%201.508%20L62.168%203.208%20Q69.87635768199104%203.876357681991042%2075.177%206.317%20L88.670%2012.530%20Q93.97085399931646%2014.970853999316464%2095.095%2022.035%20L97.955%2040.015%20Q99.07905813618218%2047.07905813618218%2097.995%2054.575%20L95.234%2073.654%20Q94.15007999628396%2081.15007999628396%2091.070%2084.670%20L83.230%2093.630%20Q80.15051688906877%2097.15051688906877%2073.095%2097.355%20L55.136%2097.876%20Q48.08016333703326%2098.08016333703326%2041.236%2097.176%20L23.816%2094.876%20Q16.972107715004324%2093.97210771500433%2013.651%2089.551%20L5.198%2078.298%20Q1.8771702704378268%2073.87717027043783%201.649%2066.609%20L1.068%2048.108%20Q0.8400015669518874%2040.84000156695189%201.288%2036.008%20L2.430%2023.710%20Q2.8780826265729544%2018.878082626572954%203.538%2016.238%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.studies-focus .study-card:nth-child(6){--v1-study-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M2.665%2017.845%20Q2.8465721160538977%2013.846572116053897%208.361%2011.661%20L22.398%206.098%20Q27.91189031318438%203.911890313184378%2035.635%203.275%20L55.295%201.655%20Q63.01864787277608%201.018647872776079%2069.200%202.360%20L84.935%205.775%20Q91.11663504642014%207.11663504642014%2092.666%2012.186%20L96.610%2025.090%20Q98.15976693525994%2030.15976693525994%2098.373%2038.293%20L98.915%2058.995%20Q99.12775793801976%2067.12775793801976%2097.347%2072.607%20L92.816%2086.556%20Q91.03566238625604%2092.03566238625604%2084.412%2093.332%20L67.551%2096.631%20Q60.92679425699595%2097.92679425699595%2052.990%2097.690%20L32.789%2097.089%20Q24.85235593254195%2096.85235593254195%2020.231%2094.431%20L8.468%2088.268%20Q3.847356920015666%2085.84735692001567%203.202%2079.702%20L1.559%2064.059%20Q0.9141483331199304%2057.91414833311993%201.158%2052.218%20L1.778%2037.718%20Q2.0213171266271908%2032.02131712662719%202.203%2028.023%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.studies-focus .study-card:nth-child(7){--v1-study-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M2.777%2015.517%20Q2.955293520288172%2011.955293520288173%207.819%209.999%20L20.201%205.021%20Q25.064775987298656%203.0647759872986557%2034.102%202.862%20L57.106%202.346%20Q66.14379329532986%202.14379329532986%2072.086%204.126%20L87.213%209.173%20Q93.15518236973521%2011.155182369735213%2094.462%2016.642%20L97.787%2030.607%20Q99.09358675086268%2036.093586750862684%2098.630%2044.210%20L97.451%2064.871%20Q96.9879758207261%2072.9879758207261%2094.546%2077.586%20L88.330%2089.290%20Q85.88802004998503%2093.88802004998503%2079.718%2094.978%20L64.011%2097.751%20Q57.84073019947098%2098.84073019947098%2049.927%2097.747%20L29.782%2094.962%20Q21.868347424805005%2093.86834742480501%2017.708%2091.248%20L7.118%2084.578%20Q2.957882913381472%2081.95788291338147%202.542%2074.722%20L1.483%2056.303%20Q1.0672267258922625%2049.06722672589226%201.304%2044.464%20L1.908%2032.748%20Q2.144952758769354%2028.144952758769353%202.323%2024.583%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.studies-focus .study-card:nth-child(8){--v1-study-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M5.452%209.752%20Q6.105117855795006%207.105117855795006%2012.497%205.797%20L28.766%202.466%20Q35.15810691742032%201.15810691742032%2042.853%201.813%20L62.441%203.481%20Q70.13673582529412%204.136735825294125%2075.398%206.538%20L88.790%2012.650%20Q94.0510557379759%2015.051055737975897%2095.127%2022.067%20L97.865%2039.925%20Q98.9413633393197%2046.94136333931969%2097.823%2054.403%20L94.977%2073.397%20Q93.85924867840453%2080.85924867840453%2090.776%2084.376%20L82.927%2093.327%20Q79.8433315633358%2096.8433315633358%2072.816%2097.076%20L54.928%2097.668%20Q47.901098062042074%2097.90109806204208%2041.104%2097.044%20L23.802%2094.862%20Q17.005379687555383%2094.00537968755538%2013.728%2089.628%20L5.385%2078.485%20Q2.1071311619514566%2074.10713116195146%201.898%2066.858%20L1.367%2048.407%20Q1.1584971769111791%2041.158497176911176%201.593%2036.313%20L2.700%2023.980%20Q3.1353194929828696%2019.13531949298287%203.789%2016.489%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.studies-focus .study-window>img,.studies-focus .study-window>svg:not(.study-definitions){background:var(--frame-ground,#11120f);-webkit-mask-image:var(--v1-study-shape);mask-image:var(--v1-study-shape);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}

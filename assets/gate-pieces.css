@@ -1,0 +1,55 @@
+@font-face{font-family:"Archivo X";src:url("fonts/archivo-var.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:block}
+:root{color-scheme:light;--paper:#f1f0eb;--ink:#191a18;--display:"Archivo X","Helvetica Neue",Arial,sans-serif;--edge:clamp(20px,3vw,38px)}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;min-height:100svh;padding:max(var(--edge),env(safe-area-inset-top)) max(var(--edge),env(safe-area-inset-right)) max(var(--edge),env(safe-area-inset-bottom)) max(var(--edge),env(safe-area-inset-left));display:grid;grid-template-rows:auto 1fr auto;gap:20px;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+.gate-header{display:flex;align-items:baseline;gap:9px 16px;flex-wrap:wrap;font-size:12px}
+.gate-header strong{font-family:var(--display);font-stretch:125%;font-weight:800;letter-spacing:-.01em}
+.gate-header span{font-size:10px;letter-spacing:.1em}
+.gate-header p{flex-basis:100%;margin:0;font:10px/1.5 ui-monospace,monospace;letter-spacing:.1em}
+.gate-layout{width:min(720px,100%);align-self:center;justify-self:center;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:center;gap:30px 22px;padding:8px 0}
+.gate-piece{--turn:0deg;--lift:0px;min-width:0;background:transparent;color:var(--paper);overflow:visible;transform:translateY(var(--lift)) rotate(var(--turn));transition:transform 320ms cubic-bezier(.22,.75,.22,1);animation:gate-arrive 620ms cubic-bezier(.22,.75,.22,1) backwards}
+.gate-matter{--turn:-2deg;grid-column:1/6;aspect-ratio:1.2;}
+.gate-matter img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.gate-brand{--turn:1deg;grid-column:6/-1;aspect-ratio:1.55;display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,4vw,48px) 13%;gap:12px;animation-delay:70ms}
+.gate-brand h1{font-family:var(--display);font-stretch:125%;font-weight:800;font-size:clamp(22px,3vw,34px);line-height:1.03;letter-spacing:-.035em;margin:0}
+.gate-brand span{font-size:12px;letter-spacing:.13em}
+.gate-form{grid-column:3/12;padding:26px 17%;display:grid;gap:10px;min-height:220px;align-content:center;animation-delay:140ms}
+.gate-form label{font-family:var(--display);font-stretch:125%;font-weight:750;font-size:14px;letter-spacing:-.015em;text-transform:uppercase}
+.gate-form input{appearance:none;border-radius:0;min-width:0;width:100%;height:44px;background:transparent;border:1px solid currentColor;color:inherit;padding:8px 12px;font:18px Arial,Helvetica,sans-serif;letter-spacing:.12em}
+.gate-form input:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.gate-form input[aria-invalid=true]{border-style:dashed}
+.gate-form button{justify-self:start;min-height:48px;display:block;padding:0;border:0;background:transparent;color:inherit;font-family:var(--display);font-stretch:125%;font-weight:850;font-size:clamp(35px,5vw,52px);line-height:1.1;letter-spacing:-.035em;text-align:left;cursor:pointer}
+.gate-form button:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.gate-form button:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+.gate-form:focus-within{--lift:-2px}
+.err{min-height:14px;margin:0;font:10px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em}
+.gate-footer{font:9px/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+@keyframes gate-arrive{from{opacity:0;transform:translateY(9px) rotate(calc(var(--turn) - 1deg)) scale(.985)}to{opacity:1;transform:translateY(var(--lift)) rotate(var(--turn)) scale(1)}}
+@media(hover:hover) and (pointer:fine){.gate-matter:hover,.gate-brand:hover{--lift:-4px}.gate-form:hover{--lift:-2px}}
+@media(max-height:740px) and (min-width:521px){body{--edge:24px;gap:16px}.gate-layout{width:min(650px,100%);gap:24px 20px}.gate-brand{aspect-ratio:1.65;padding-block:30px}.gate-brand h1{font-size:30px}.gate-form{min-height:210px;padding-block:23px}.gate-form button{font-size:46px}}
+@media(max-width:520px){body{--edge:20px;gap:18px}.gate-header{gap:7px 12px}.gate-header strong{font-size:11px}.gate-layout{gap:28px 14px;padding-block:6px}.gate-matter{aspect-ratio:.96}.gate-brand{aspect-ratio:1.04;padding:26px 12%;gap:10px}.gate-brand h1{font-size:clamp(15px,4.3vw,22px);line-height:1.06}.gate-brand span{font-size:9px}.gate-form{grid-column:1/-1;min-height:238px;padding:30px 15%;gap:12px}.gate-form button{font-size:44px}.gate-form label{font-size:12px}}
+@media(max-width:360px){body{--edge:16px;gap:14px}.gate-layout{gap:24px 12px}.gate-brand{padding-block:22px}.gate-form{min-height:220px;padding-block:25px}}
+/* T19: a quieter desktop composition; mobile form dimensions retained. */
+@media(min-width:521px) and (min-height:481px){
+ .gate-layout{width:min(600px,100%);gap:32px 24px}
+ .gate-brand{padding-block:28px;gap:10px}
+ .gate-brand h1{font-size:28px}
+ .gate-brand span{font-size:10px}
+ .gate-form{min-height:202px;padding-block:22px;gap:9px}
+ .gate-form label{font-size:12px}
+ .gate-form button{font-size:42px}
+}
+@media(hover:hover) and (pointer:fine){.gate-matter:hover,.gate-brand:hover{--lift:-3px}}
+/* Low landscape screens keep the complete access form beside the two pieces. */
+@media(max-height:480px) and (min-width:540px){body{--edge:14px;gap:10px}.gate-header{gap:12px;font-size:11px}.gate-header p{flex-basis:auto;margin-left:auto;font-size:9px}.gate-layout{width:min(760px,100%);grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto auto;gap:14px 30px;padding:4px 0}.gate-brand{grid-column:1;grid-row:1;aspect-ratio:auto;min-height:92px;padding:17px 13%;gap:7px}.gate-brand h1{font-size:22px}.gate-brand span{font-size:9px}.gate-matter{grid-column:1;grid-row:2;aspect-ratio:auto;height:72px;margin-inline:10px}.gate-form{grid-column:2;grid-row:1/3;min-height:210px;padding:22px 15%;gap:8px}.gate-form label{font-size:12px}.gate-form button{font-size:40px;min-height:44px}.gate-form input{height:42px}.gate-footer{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.gate-piece{animation:none;transition:none;transform:none}.gate-form:focus-within{--lift:0px}}
+
+
+/* Exact outlines from the initial Les pièces preview. Geometry is unchanged.
+   Backgrounds and image-local alpha masks avoid SVG clip IDs on moving wrappers. */
+.gate-piece{border-radius:0;background-image:var(--v1-shape);background-size:100% 100%;background-position:center;background-repeat:no-repeat}
+.gate-matter{--v1-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M0.02850%200.11850%20Q0.03000%200.09000%200.06450%200.07950%20L0.22550%200.03050%20Q0.26000%200.02000%200.31700%200.02150%20L0.58300%200.02850%20Q0.64000%200.03000%200.68350%200.03900%20L0.88650%200.08100%20Q0.93000%200.09000%200.93900%200.12600%20L0.98100%200.29400%20Q0.99000%200.33000%200.98700%200.38700%20L0.97300%200.65300%20Q0.97000%200.71000%200.95950%200.74450%20L0.91050%200.90550%20Q0.90000%200.94000%200.85800%200.94750%20L0.66200%200.98250%20Q0.62000%200.99000%200.56150%200.98550%20L0.28850%200.96450%20Q0.23000%200.96000%200.20000%200.94650%20L0.06000%200.88350%20Q0.03000%200.87000%200.02700%200.82200%20L0.01300%200.59800%20Q0.01000%200.55000%200.01150%200.50950%20L0.01850%200.32050%20Q0.02000%200.28000%200.02150%200.25150%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.gate-brand{--v1-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M0.07400%200.05250%20Q0.08000%200.03000%200.12050%200.02700%20L0.30950%200.01300%20Q0.35000%200.01000%200.40550%200.01450%20L0.66450%200.03550%20Q0.72000%200.04000%200.75600%200.05500%20L0.92400%200.12500%20Q0.96000%200.14000%200.96300%200.18800%20L0.97700%200.41200%20Q0.98000%200.46000%200.97550%200.50950%20L0.95450%200.74050%20Q0.95000%200.79000%200.93050%200.81700%20L0.83950%200.94300%20Q0.82000%200.97000%200.77350%200.97300%20L0.55650%200.98700%20Q0.51000%200.99000%200.45750%200.98250%20L0.21250%200.94750%20Q0.16000%200.94000%200.13900%200.91300%20L0.04100%200.78700%20Q0.02000%200.76000%200.01850%200.71050%20L0.01150%200.47950%20Q0.01000%200.43000%200.01450%200.39250%20L0.03550%200.21750%20Q0.04000%200.18000%200.04600%200.15750%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.gate-form{--v1-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23191a18%22%20d%3D%22M0.04550%200.15700%20Q0.05000%200.13000%200.08600%200.11500%20L0.25400%200.04500%20Q0.29000%200.03000%200.33800%200.02700%20L0.56200%200.01300%20Q0.61000%200.01000%200.65350%200.01600%20L0.85650%200.04400%20Q0.90000%200.05000%200.91200%200.08600%20L0.96800%200.25400%20Q0.98000%200.29000%200.98150%200.34550%20L0.98850%200.60450%20Q0.99000%200.66000%200.97950%200.69750%20L0.93050%200.87250%20Q0.92000%200.91000%200.87800%200.92050%20L0.68200%200.96950%20Q0.64000%200.98000%200.58450%200.98150%20L0.32550%200.98850%20Q0.27000%200.99000%200.23700%200.97200%20L0.08300%200.88800%20Q0.05000%200.87000%200.04400%200.82500%20L0.01600%200.61500%20Q0.01000%200.57000%200.01150%200.53100%20L0.01850%200.34900%20Q0.02000%200.31000%200.02450%200.28300%20Z%22%2F%3E%3C%2Fsvg%3E")}
+.gate-matter{background-image:none}.gate-matter img{-webkit-mask-image:var(--v1-shape);mask-image:var(--v1-shape);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}

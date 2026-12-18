@@ -14,3 +14,8 @@ Avant toute conclusion de couverture :
 Séparer dans le bilan : tests automatiques / lecture des sources / examen visuel / limites. Ne jamais étendre un contrôle accueil/Work à Studies ou Stonefield par déduction.
 
 Skills consultés : bart-auditer-demandes, bart-relecture-visuelle ; inventaire local et catalogue officiel openai/skills (37 entrées). Lecture complémentaire de netlify-deploy, playwright-interactive et screenshot. La matrice exigences/états/preuves est utile ; les outils navigateur CUA et la chaîne GitHub → Netlify existent déjà. Aucune installation supplémentaire nécessaire, aucune protection de l'environnement désactivée. Le skill Sites vise un autre hébergement et n'est pas appliqué au site Netlify.
+
+## Fin de lot et fidélité au dessin
+
+Avant la livraison finale, rapprocher toutes les demandes encore actives du domaine public. Une correction publiée ne clôt pas les autres demandes restées en aperçu. Tenir pour chacune source, critère, contrôle d’aperçu et contrôle public distincts. Un test technique réussi ne vaut pas validation esthétique. Un contournement de rendu doit conserver le contour demandé ; comparer à la source ou à la piste désignée avant de publier.
+
