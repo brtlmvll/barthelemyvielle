@@ -1,0 +1,154 @@
+{
+  "scope": "Portfolio Bart — correction cumulative, pas une nouvelle DA",
+  "reviewed_sources": [
+    "Échanges du fil paginés (11 tours, pages items parcourues)",
+    "DECISIONS.md",
+    "ETAT.json",
+    "Planche landing-trois-pistes.png examinée",
+    "Aperçu initial t16/verification/desktop.jpg examiné",
+    "Sources V1 et branch PR34",
+    "Domaine public avant correction : Stonefield encore présent, landing border-radius rejetée"
+  ],
+  "cause": [
+    "Contournement technique SVG transformé en changement de silhouette non demandé",
+    "Aperçu livré pris à tort comme fin du retrait de Stonefield",
+    "Contrôles techniques pris pour validation esthétique"
+  ],
+  "requirements": [
+    {
+      "id": "R01",
+      "request": "V2 arrêtée ; V1 conservée",
+      "source_message": "01a2889b-f924-7a81-aa2f-46a53ed17826",
+      "acceptance": "Pas de physique ni de galets V2 dans le site publié.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R02",
+      "request": "Animation légère, échelle / position / rotation, fluide",
+      "source_message": "01a288a4-6585-7cc0-90e4-2c727679b1fe",
+      "acceptance": "Moteur V1 conservé ; pas de nouvelle boucle ; survol / sortie / scroll contrôlés.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R03",
+      "request": "Clic direct sur un projet",
+      "source_message": "01a2889b-09cf-7982-b51c-d7fbc9d18a59",
+      "acceptance": "Carte Work ou Studies ouvre la page correspondante.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R04",
+      "request": "Appliquer le mouvement à Studies aussi",
+      "source_message": "01a288d4-9ea7-75c2-bb00-090b37294090",
+      "acceptance": "Témoin Studies et SVG Fathaer réexaminés ; pas seulement un script présent.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R05",
+      "request": "Landing cohérente, bonnes fonts et contours",
+      "source_message": "01a28908-a84f-7431-95c6-46886e55c2aa",
+      "acceptance": "Archivo local et contours exacts de l’aperçu initial Les pièces ; pas de remplacement par border-radius.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R06",
+      "request": "Éliminer les frames fantômes dans Chrome",
+      "source_message": "01a28909-6fae-7442-8930-e5a7ad07da18",
+      "acceptance": "Correctif T15 conservé ; pas de réintroduction des anciens SVG de bootstrap.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R07",
+      "request": "Vérifier Safari et mobile",
+      "source_message": "01a28908-a84f-7431-95c6-46886e55c2aa",
+      "acceptance": "Chrome 390 × 844 et paysage ; Safari Mac réel ; iPhone physique distingué.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R08",
+      "request": "Retirer Stonefield",
+      "source_message": "01a28923-309e-7cf1-8d58-bd0bdb84ed21",
+      "acceptance": "Absent de toutes les navigations actives et sitemap ; anciennes URL redirigées ; médias conservés.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R09",
+      "request": "Améliorer Work et Studies ; recentrer",
+      "source_message": "01a28923-309e-7cf1-8d58-bd0bdb84ed21",
+      "acceptance": "Work 6 cartes + index 15 ; 21 accessibles via filtres. Studies 8 séries conservées et contours V1 rétablis.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R10",
+      "request": "Contrelecture réelle Claude et quota préservé",
+      "source_message": "01a28923-309e-7cf1-8d58-bd0bdb84ed21",
+      "acceptance": "Une contrelecture reçue sur le code et intégrée. Pas de nouvel appel dans cette correction.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R11",
+      "request": "Quatre points landing + publication",
+      "source_message": "01a28990-285d-7ef3-8def-ec309a28d9f6",
+      "acceptance": "Formulaire portable/paysage visible ; safe areas ; bv-wipe nettoyé ; accès public vérifié.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R12",
+      "request": "Animation et meilleur espacement landing",
+      "source_message": "01a28990-285d-7ef3-8def-ec309a28d9f6",
+      "acceptance": "Espaces et correctifs T16 gardés ; mouvement léger, contours restaurés sans nouveau dessin.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R13",
+      "request": "Refus des blocs arrondis ; relire tout",
+      "source_message": "01a289a4-1569-7270-9292-232feee0748b",
+      "acceptance": "Planche et aperçu initial revus ; erreur de border-radius corrigée dans landing et Studies.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    },
+    {
+      "id": "R14",
+      "request": "Stonefield encore public ; anti-oubli insuffisant",
+      "source_message": "message actuel pendant audit",
+      "acceptance": "La demande reste ouverte tant que le domaine public garde Stonefield ; contrôle après merge obligatoire.",
+      "source_checked": true,
+      "preview_verified": true,
+      "public_verified": false
+    }
+  ],
+  "limits": [
+    "Pas de nouvelle génération IA",
+    "Pas de nouvel appel Claude",
+    "Pas de promesse FPS ou iPhone physique",
+    "Six mises en avant Work : choix éditorial Codex, pas préférence attribuée à Bart"
+  ],
+  "cost": "non mesuré",
+  "snapshot_stage": "preview_verified_before_publication",
+  "current_execution_state": "CREA/site-monetize-me/ETAT.json"
+}
