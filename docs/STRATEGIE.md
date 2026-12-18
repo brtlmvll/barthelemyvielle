@@ -44,3 +44,8 @@ Statut : `à faire` tant que Bart n'a pas validé le chantier. Les décisions ou
 - Garden & City (employeur) : le jeu peut-il être montré publiquement sous ce nom ? Qui détient les droits de GC Shift ?
 - Le site devient-il public ?
 - Quel revenu visé, et à quelle échéance ?
+
+## Direction actuelle · 18 décembre 2026
+
+Bart demande le recentrage Work / Studies / Information et le retrait de Stonefield du parcours public. Le T9 historique ci-dessus ne vaut pas instruction de réintroduire cette rubrique. Les médias et sources d’archive restent conservés. La V2 physique est arrêtée ; les contours V1 et les liens directs sont la référence. La porte Les pièces est autorisée en production, avec les quatre correctifs et des mouvements légers. Le refus des arrondis corrige leur substitution technique : conserver les tracés, pas les remplacer par des boîtes à coins ronds.
+
