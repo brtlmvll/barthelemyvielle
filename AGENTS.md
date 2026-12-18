@@ -22,3 +22,8 @@ Ce fichier est lu automatiquement par Codex. Claude le suit aussi. Il fixe les r
 ## Feuille de route
 
 La stratégie en cours et la liste des chantiers numérotés sont dans `docs/STRATEGIE.md`. Avant de commencer un chantier, vérifie qu'aucune branche ouverte ne le traite déjà, et indique son numéro dans le nom de la branche et dans la livraison.
+
+## Contrôles transversaux
+
+Pour une correction touchant plusieurs pages, appliquer `docs/QA-SITE.md` : carte routes/scripts/sélecteurs, témoin par famille, cas SVG/galerie, cycle complet desktop et mobile, puis contrôle de la page signalée après publication. Ne pas étendre le résultat d'une page à une famille non examinée.
+
