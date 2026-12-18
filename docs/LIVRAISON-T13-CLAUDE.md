@@ -6,4 +6,4 @@ Corrections intégrées : références sur les trois axes des services, aligneme
 
 Premier contrôle Codex : rendu à 1280 × 900 et 390 × 844, bas de page mobile examiné. Six images chargées, aucun débordement horizontal. Axes des références et services identiques sur ordinateur : 212 / 505,33 / 798,66 px. Texte secondaire : 420 px. Safari/iPhone physique non examinés. La validation esthétique de Bart reste distincte.
 
-Seconde contrelecture Claude : en attente de l’aperçu. Publication non effectuée à ce stade.
+Seconde contrelecture réelle de Claude : copie locale examinée à 1024 px et 390 × 844. Alignement, hiérarchie et largeur confirmés ; réglages demandés intégrés : opacité .68 / .74 mobile, MFK 184 / 168 px mobile, DSA 104 px et TRENDT 62 px mobile. Le plafond de hauteur DSA passe à 43 px sur mobile pour laisser le logo grandir en conservant ses proportions. Contrôle final Codex effectué à 1280 × 900 et 390 × 844 : six images chargées, opacités .68/.74 confirmées, aucune largeur débordante, DSA mobile 104 × 42,04 px avec proportions source conservées. Rendu final examiné.
