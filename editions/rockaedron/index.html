@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Rockaedron — images et objets par Barthélémy Vielle. Aperçu de collection.">
+  <meta name="theme-color" content="#f3efe8">
+  <title>Rockaedron — Images & objets · Aperçu</title>
+  <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="rockaedron.css">
+  <script src="rockaedron.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">Aller à la collection</a>
+  <div class="preview-note">Aperçu de collection <span>·</span> Prix d’étude <span>·</span> Vente non ouverte</div>
+  <header class="masthead">
+    <a class="brand" href="#top" aria-label="Rockaedron, accueil">ROCKAEDRON</a>
+    <span class="brand-caption">Images & objets</span>
+    <nav aria-label="Les collections">
+      <a href="#collection" data-nav-filter="cartes">Cartes postales</a>
+      <a href="#collection" data-nav-filter="affiches">Affiches</a>
+      <a href="#collection" data-nav-filter="cadres">Cadres</a>
+      <a href="#a-propos">À propos</a>
+    </nav>
+    <button class="selection-toggle" type="button" aria-haspopup="dialog">Sélection <span data-count>(0)</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <svg class="mark" viewBox="0 0 64 36" aria-hidden="true"><path d="M0 32 17 13 24 20 34 3 64 32H48L35 18 24 34Z" fill="currentColor"/></svg>
+        <h1 id="hero-title">Les images<br>prennent place.</h1>
+        <p>Une collection de tirages, de cadres et d’objets par Barthélémy Vielle.</p>
+        <a class="primary" href="#collection">Explorer la collection <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-scene" role="img" aria-label="Étude de produits : cadre noir et ocre, cartes postales et affiche rouge et bleue.">
+        <div class="sprite hero-sprite" data-crop="0,54,1024,491"><img src="assets/collection-etude.png" alt="" width="1024" height="1536" fetchpriority="high"></div>
+      </div>
+      <div class="hero-mobile sprite" data-crop="680,638,312,234"><img src="assets/collection-etude.png" alt="Étude du cadre Monde ancien, noir et ocre, autour d’un paysage botanique." width="1024" height="1536"></div>
+    </section>
+
+    <section class="collection section-pad" id="collection" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div><p class="eyebrow">Images, papier, matière</p><h2 id="collection-title">La collection</h2></div>
+        <div class="filters" role="group" aria-label="Filtrer les produits">
+          <button type="button" data-filter="all" aria-pressed="true">Tout</button>
+          <button type="button" data-filter="cartes" aria-pressed="false">Cartes postales</button>
+          <button type="button" data-filter="affiches" aria-pressed="false">Affiches</button>
+          <button type="button" data-filter="cadres" aria-pressed="false">Cadres</button>
+        </div>
+      </div>
+      <p class="product-count" aria-live="polite" data-product-count>6 pièces à découvrir</p>
+      <div class="product-grid" data-products></div>
+      <noscript><p>Activez JavaScript pour parcourir les six pièces et les filtres de cet aperçu.</p><a href="assets/collection-etude.png">Voir la planche de collection</a></noscript>
+    </section>
+
+    <section class="editorial section-pad" id="a-propos" aria-labelledby="about-title">
+      <div class="editorial-copy"><p class="eyebrow">Rockaedron · par Barthélémy Vielle</p><h2 id="about-title">L’image et<br>son cadre.</h2><p>Une même recherche traverse l’image, le motif et l’objet.</p><a class="text-link" href="https://barthelemyvielle.com/main.html">Découvrir mon univers <span aria-hidden="true">↗</span></a></div>
+      <div class="sprite editorial-picture" data-crop="410,1280,585,206"><img src="assets/collection-etude.png" alt="Détail d’une frise géométrique ocre sur un cadre noir." width="1024" height="1536" loading="lazy"></div>
+    </section>
+  </main>
+
+  <footer class="footer section-pad"><a class="brand" href="#top">ROCKAEDRON</a><span>Par Barthélémy Vielle</span><a href="https://barthelemyvielle.com/main.html">Retour au portfolio ↗</a></footer>
+
+  <dialog class="product-dialog" data-product-dialog aria-labelledby="detail-title">
+    <button class="close" type="button" data-close-product aria-label="Fermer la fiche produit">Fermer <span aria-hidden="true">×</span></button>
+    <div class="detail-layout"><div class="detail-image" data-detail-image></div><div class="detail-copy"><p class="eyebrow" data-detail-category></p><h2 id="detail-title"></h2><p class="detail-price" data-detail-price></p><p data-detail-description></p><p class="detail-status">Étude de produit. Formats, finitions et tarifs restent à confirmer.</p><button class="primary" type="button" data-detail-add>Ajouter à ma sélection <span aria-hidden="true">+</span></button></div></div>
+  </dialog>
+  <dialog class="selection-dialog" data-selection-dialog aria-labelledby="selection-title">
+    <div class="selection-head"><h2 id="selection-title">Votre sélection</h2><button class="close" type="button" data-close-selection aria-label="Fermer la sélection">Fermer <span aria-hidden="true">×</span></button></div>
+    <p class="selection-intro">Gardez vos pièces préférées pour comparer les formats et les univers.</p>
+    <div data-selection-items></div>
+    <p class="selection-total" data-total></p>
+    <p class="detail-status">Cet aperçu n’accepte aucune commande ni aucun paiement. Les prix affichés sont des valeurs d’étude.</p>
+    <button class="primary" type="button" data-continue>Continuer à explorer <span aria-hidden="true">↗</span></button>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script type="application/json" id="collection-data">
+  [
+    {"id":"sous-bois","name":"Sous-bois","category":"cartes","label":"Carte postale","price":6,"crop":[30,638,312,234],"alt":"Carte postale bleue aux végétaux photographiés, bordure blanche.","description":"Un sous-bois transformé par le bleu. Une petite image à garder, à envoyer ou à poser.","priceStatus":"etude"},
+    {"id":"roche-vive","name":"Roche vive","category":"affiches","label":"Affiche","price":45,"crop":[360,638,312,234],"alt":"Affiche de matière minérale rouge et ultramarine avec bordure blanche.","description":"Le relief et la couleur deviennent une image. Une recherche de matière, à l’échelle du mur.","priceStatus":"etude"},
+    {"id":"monde-ancien","name":"Monde ancien","category":"cadres","label":"Image encadrée","price":180,"crop":[680,638,312,234],"alt":"Cadre noir et ocre autour d’un oiseau bleu dans un paysage botanique.","description":"Un monde botanique et son oiseau bleu. La frise du cadre prolonge la composition de l’image.","priceStatus":"etude"},
+    {"id":"terrarium","name":"Terrarium","category":"cartes","label":"Carte postale","price":6,"crop":[30,958,312,226],"alt":"Carte postale d’un paysage minéral sombre aux végétaux violets et au sol bleu.","description":"Une petite fenêtre sur un monde minéral et végétal. Des couleurs inattendues, une image à regarder de près.","priceStatus":"etude"},
+    {"id":"ligne-de-crete","name":"Ligne de crête","category":"affiches","label":"Affiche","price":45,"crop":[360,958,312,226],"alt":"Affiche en noir et blanc d’une crête de montagne, sur papier blanc.","description":"La montagne en noir et blanc. Une lecture du relief, de la lumière et de la roche.","priceStatus":"etude"},
+    {"id":"la-traversee","name":"La traversée","category":"cadres","label":"Image encadrée","price":180,"crop":[680,958,312,226],"alt":"Paysage avec un arbre orange, un lac et des montagnes, dans un cadre noir, bleu et rouge.","description":"Un arbre, l’eau et le ciel. Le paysage et son cadre géométrique composent une même pièce.","priceStatus":"etude"}
+  ]
+  </script>
+</body>
+</html>
