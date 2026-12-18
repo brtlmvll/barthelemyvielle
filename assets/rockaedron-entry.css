@@ -9,3 +9,6 @@
  #topnav .rock-entry{font-size:9px!important;letter-spacing:.02em!important}
 }
 @media(prefers-reduced-motion:reduce){.rock-entry{transition:none}}
+
+/* Desktop header links otherwise override the light label on the dark side tab. */
+@media(min-width:701px){#topnav a.rock-entry{color:#f1f0eb!important}}
