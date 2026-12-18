@@ -8,7 +8,7 @@ const movement=source.slice(source.indexOf('function resetMotion('),source.index
 const scheduler=source.slice(source.indexOf('function sleep()'),source.indexOf('if(debug)report();wake();'));
 let clock=0,id=0,reads=0,paints=0;
 const frames=new Map(),timers=new Map(),properties=new Map(),classes=new Set();
-const target={style:{setProperty:(k,v)=>properties.set(k,v),removeProperty:k=>properties.delete(k)},classList:{add:k=>classes.add(k),remove:k=>classes.delete(k),toggle:(k,on)=>on?classes.add(k):classes.delete(k)}};
+const target={style:{setProperty:(k,v)=>properties.set(k,v),removeProperty:k=>properties.delete(k)},classList:{add:k=>classes.add(k),remove:k=>classes.delete(k),toggle:(k,on)=>on?classes.add(k):classes.delete(k)},clientWidth:200,clientHeight:200,getBoundingClientRect:()=>{reads++;return{left:100,top:200,width:200,height:200};}};
 const host={isConnected:true,clientWidth:200,clientHeight:200,closest:()=>null,getBoundingClientRect:()=>{reads++;return{left:100,top:200,width:200,height:200};}};
 const w={home:true,seed:0,host,visible:true,arrival:1,urls:[],next:0,paintAt:0,motion:{target,x:0,y:0,angle:0,scale:1,pointer:{x:300,y:200},bounds:null,active:true}};
 const c={paused:false,reduced:{matches:false},document:{hidden:false},windows:[w],innerHeight:900,scrollImpulse:0,geometryDirty:true,raf:0,timer:0,previous:0,continuous:false,debug:null,Math,performance:{now:()=>clock},requestAnimationFrame:fn=>{frames.set(++id,fn);return id;},cancelAnimationFrame:key=>frames.delete(key),setTimeout:(fn,delay)=>{timers.set(++id,{fn,delay});return id;},clearTimeout:key=>timers.delete(key),paint:()=>paints++,setSource:()=>{}};
