@@ -1,6 +1,6 @@
 (()=>{'use strict';
  const form=document.querySelector('[data-rock-gate]'),app=document.querySelector('[data-rock-app]'),gate=document.querySelector('.rock-gate'),input=form.querySelector('input'),error=document.getElementById('rock-error');
- function unlock(focus){document.documentElement.classList.add('rock-unlocked');gate.hidden=true;app.hidden=false;app.inert=false;if(focus){const target=document.getElementById(location.hash.slice(1))||document.getElementById('collection-title');if(target){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});target.scrollIntoView({block:'start'});}}}
+ function unlock(focus){document.documentElement.classList.add('rock-unlocked');gate.hidden=true;app.hidden=false;app.inert=false;if(focus){const target=document.getElementById(location.hash.slice(1))||document.getElementById('collection-title');if(target){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});if(document.querySelector('[data-rock-home]')&&(!location.hash||location.hash==='#top')){window.scrollTo({top:0,left:0,behavior:'instant'});}else{target.scrollIntoView({block:'start'});}}}}
  try{if(sessionStorage.getItem('rockaedron-access')==='1')unlock(false);}catch{}
  input.addEventListener('input',()=>{error.textContent='';input.removeAttribute('aria-invalid');});
  form.addEventListener('submit',async event=>{event.preventDefault();const button=form.querySelector('button');button.disabled=true;error.textContent='';
@@ -10,3 +10,4 @@
   }catch{error.textContent='Accès indisponible. Rechargez la page.';}finally{button.disabled=false;}
  });
 })();
+

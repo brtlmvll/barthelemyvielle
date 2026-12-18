@@ -8,13 +8,6 @@
   const formatPrice = n => new Intl.NumberFormat('fr-FR', {style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
   let activeProduct, toastTimeout;
 
-  const colourToggle = document.querySelector('.colour-toggle');
-  colourToggle.addEventListener('click', () => {
-    const enabled = document.body.classList.toggle('original-colour');
-    colourToggle.setAttribute('aria-pressed', String(enabled));
-    colourToggle.textContent = enabled ? 'Vue monochrome' : 'Afficher les couleurs';
-  });
-
   function applyCrop(el, values) {
     const [x,y,w,h] = values;
     el.style.setProperty('--sprite-width', `${1024/w*100}%`);
@@ -26,11 +19,11 @@
 
   function picture(product) {
     const wrapper = document.createElement('div');
-    wrapper.className = 'sprite';
+    wrapper.className = 'sprite paper-art';
     applyCrop(wrapper, product.crop);
     const image = document.createElement('img');
     image.src = 'assets/collection-etude.png';
-    image.alt = product.alt;
+    image.alt = `${product.label} · ${product.name} · vue en noir et blanc.`;
     image.width = 1024; image.height = 1536;
     image.loading = 'lazy';
     wrapper.append(image);
@@ -57,7 +50,7 @@
   }
   products.forEach(product => {
     const article = document.createElement('article');
-    article.className = 'product'; article.dataset.category = product.category;
+    article.className = 'product'; article.dataset.category = product.category; article.dataset.gridId = product.id;
     const imageButton = document.createElement('button');
     imageButton.type = 'button'; imageButton.className = 'product-image';
     imageButton.setAttribute('aria-label', `Découvrir ${product.name}`);
@@ -69,17 +62,23 @@
     title.addEventListener('click', () => openProduct(product)); heading.append(title);
     const category = document.createElement('p'); category.className = 'product-category'; category.textContent = product.label;
     const price = document.createElement('p'); price.className = 'price'; price.textContent = formatPrice(product.price);
-    text.append(heading, category, price);
+    text.append(category, heading, price);
     const add = document.createElement('button'); add.type = 'button'; add.className = 'add'; add.textContent = '+';
     add.setAttribute('aria-label', `Ajouter ${product.name} à la sélection`); add.addEventListener('click', () => addProduct(product));
     meta.append(text, add); article.append(imageButton, meta); grid.append(article);
   });
+  // Move the existing nodes into editorial order, preserving their handlers.
+  for (const id of grid.dataset.order.split(',')) {
+    const item = [...grid.children].find(el => el.dataset.gridId === id);
+    if (item) grid.append(item);
+  }
   function filter(category) {
     document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
     let count = 0;
-    grid.querySelectorAll('.product').forEach(item => {item.hidden = category !== 'all' && item.dataset.category !== category; if(!item.hidden) count++;});
+    grid.querySelectorAll('[data-grid-id]').forEach(item => {const visible = category === 'all' || item.dataset.category === category || (category === 'papier' && item.dataset.category !== 'amulettes'); item.hidden = !visible; if(visible) count++;});
     document.querySelector('[data-product-count]').textContent = `${count} pièce${count > 1 ? 's' : ''} à découvrir`;
   }
+  filter('all');
   document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => filter(button.dataset.filter)));
   document.querySelectorAll('[data-nav-filter]').forEach(link => link.addEventListener('click', () => filter(link.dataset.navFilter)));
   document.querySelector('[data-close-product]').addEventListener('click', () => detail.close());
@@ -113,3 +112,4 @@
   document.querySelector('[data-continue]').addEventListener('click', () => selectionDialog.close());
   [detail, selectionDialog].forEach(dialog => dialog.addEventListener('click', event => {if(event.target === dialog) {const r = dialog.getBoundingClientRect();if(event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();}}));
 })();
+
