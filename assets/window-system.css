@@ -27,5 +27,6 @@ body::after,.pctitle,.ml,.sect .h,.hlab{animation:none!important}.motion-paused 
 
 /* T12 — separate transform components preserve V1 masks, image crops and layout. */
 .v1-responsive-window{translate:var(--v1-x,0px) var(--v1-y,0px);rotate:var(--v1-angle,0deg);scale:var(--v1-scale,1);transform-origin:50% 58%}
+.v1-responsive-window.is-moving{will-change:translate,rotate,scale}
 .motion-paused .v1-responsive-window{translate:none!important;rotate:none!important;scale:none!important}
 @media(prefers-reduced-motion:reduce){.v1-responsive-window{translate:none!important;rotate:none!important;scale:none!important}}

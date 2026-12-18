@@ -1,21 +1,30 @@
-# T12 · V1, mouvements discrets
+# T12 · V1, mouvements légers et publication
 
-18 décembre 2026. Bart arrête l’exploration V2 et demande de conserver la V1, avec une légère animation des blocs au survol et au scroll.
+18 décembre 2026. Bart autorise la mise en ligne après amélioration des animations et sauvegarde de la V1 actuelle. L’échelle, la position et une faible rotation sont conservées ; la fluidité est prioritaire.
 
-## Changement
+## Résultat
 
-Deux fichiers partagés seulement : `assets/living-surfaces.js` et `assets/window-system.css`. La composition, les silhouettes, les médias, les titres et les liens de la V1 sont conservés. Aucun contenu de la V2 n’est repris.
+- Survol : échelle jusqu’à 1,022, soulèvement de 5 px, réponse directionnelle latérale jusqu’à 3 px et rotation jusqu’à 0,85°. Retour amorti, sans rebond artificiel.
+- Scroll : translation verticale de quelques pixels et très faible inertie angulaire ; légendes et zones de liens fixes.
+- La composition, les silhouettes, les médias et les liens de la V1 sont conservés. Aucun contenu de la V2 n’est repris.
 
-- Au survol avec une souris : soulèvement de 4 px, angle maximal de 0,5°, déplacement latéral maximal de 1,5 px, échelle maximale de 1,012. Réponse amortie, retour au repos au départ du pointeur.
-- Sur les listes qui défilent : décalage vertical léger selon la position dans le viewport et inertie brève, bornée. Aucun masquage d’image ni effet de révélation qui retarde la lecture.
-- Seule la surface visuelle bouge ; les légendes et la zone du lien restent en place. Le clic vers les projets conserve son comportement.
-- Le bouton Motion et la préférence système de réduction du mouvement ramènent les surfaces à leur état neutre. Pas de survol artificiel sur écran tactile.
-- Le moteur existant est réutilisé : interpolation fluide des mouvements, silhouettes à leur cadence précédente, traitement limité aux éléments visibles.
+## Travail de performance
 
-## Périmètre et état
+- Les masques SVG sont fixes une fois l’entrée terminée : aucun recalcul de contour permanent.
+- Les mesures de géométrie sont regroupées après scroll, resize ou changement de contenu ; aucun calcul de mise en page dans pointermove.
+- Les interpolations ne traitent que les surfaces visibles. La boucle requestAnimationFrame s’arrête au repos, en pause et dans un onglet masqué ; un seul timer attend le prochain visuel du diaporama.
+- La promotion de composition est limitée aux surfaces en mouvement ou survolées, puis libérée.
+- Les visuels déjà préchargés ne sont pas préchargés à nouveau ; les réponses tardives ne remplacent pas la sélection courante.
+- Motion off et la préférence système de réduction du mouvement neutralisent toutes les transformations.
 
-Branche isolée `codex/t12-v1-subtle-motion`, depuis `b90686fb2a8aaed36c979820eaf9e27e141bf579`. La production reste inchangée ; cette livraison vise un aperçu Netlify de la V1 animée.
+## Sauvegarde
 
-Syntaxe JavaScript et contrôles du calcul de mouvement : amplitude, retour au repos, pause, réduction du mouvement et déplacement de scroll borné. Contrôle navigateur consigné séparément après déploiement.
+V1 complète avant publication : `b90686fb2a8aaed36c979820eaf9e27e141bf579`, branche `codex/backup-v1-before-motion-20261218`. Les deux fichiers d’origine sont également conservés dans le dossier local `site-monetize-me/sauvegardes/2026-12-18-v1-avant-animations/`.
 
-Coût : non mesuré. Aucune génération d’image.
+## Validation
+
+`node --check assets/living-surfaces.js` et `node docs/tests/motion.test.cjs` : amplitudes, retour au repos, géométrie en cache, masques statiques, arrêt au repos, pause, réduction du mouvement, onglet masqué, amortissement du scroll et timer unique.
+
+L’aperçu puis la production font l’objet d’un contrôle navigateur séparé : survol, déplacement du pointeur, retour au repos, scroll, clic projet, pause et rendu mobile. Le diagnostic optionnel `?motion-debug=1` expose uniquement des compteurs locaux de travail par frame et d’activité ; aucune donnée n’est transmise.
+
+Coût : non mesuré. Aucune génération d’image. Aucun changement de confidentialité ni de domaine.
