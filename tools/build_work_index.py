@@ -30,9 +30,12 @@ for group in ['All'] + groups:
     current = 'aria-current="page"' if group == 'All' else ''
     parts.append(f'<a href="index.html?filter={quote(group)}#work-index-title" data-work-filter="{e(group)}" {current}>{e(group)}</a>')
 parts += ['</nav>', '<div class="work-list">']
+remaining_rank = 0
 for i, p in enumerate(sorted(items, key=lambda p: p['name'].casefold())):
     selected = p['slug'] in selection
-    parts.append(f'<a class="work-row" href="{p["slug"]}.html" data-category="{e(p["category"])}" data-selected="{str(selected).lower()}" {"hidden" if selected else ""}><span class="work-row-number" aria-hidden="true">{i+1:02}</span><span class="work-row-name">{e(p["name"])}</span><span class="work-row-category">{e(p["category"])}</span><span class="work-row-arrow" aria-hidden="true">↗︎</span></a>')
+    if not selected: remaining_rank += 1
+    number = '' if selected else f'{remaining_rank:02}'
+    parts.append(f'<a class="work-row" href="{p["slug"]}.html" data-category="{e(p["category"])}" data-selected="{str(selected).lower()}" {"hidden" if selected else ""}><span class="work-row-number" aria-hidden="true">{number}</span><span class="work-row-name">{e(p["name"])}</span><span class="work-row-category">{e(p["category"])}</span><span class="work-row-arrow" aria-hidden="true">↗︎</span></a>')
 parts += ['</div></section>']
 page = ROOT / 'projects/index.html'
 s = page.read_text()

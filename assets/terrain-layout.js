@@ -10,7 +10,7 @@ if(isIndex&&document.body.classList.contains('work-focus')){
  function apply(){
   const requested=new URLSearchParams(location.search).get('filter'),chosen=valid.has(requested)?requested:'All';
   featured.hidden=chosen!=='All';
-  let visible=0;for(const row of rows){row.hidden=chosen==='All'?row.dataset.selected==='true':row.dataset.category!==chosen;if(!row.hidden)visible++;}
+  let visible=0;for(const row of rows){row.hidden=chosen==='All'?row.dataset.selected==='true':row.dataset.category!==chosen;if(!row.hidden){visible++;row.querySelector('.work-row-number').textContent=String(visible).padStart(2,'0');}}
   title.textContent=chosen==='All'?'Further work':chosen;
   count.textContent=visible+(visible===1?' project':' projects');
   for(const a of links){if(a.dataset.workFilter===chosen)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
