@@ -39,6 +39,33 @@
 .studies-focus .study-label{margin-top:16px}
 .studies-focus .study-label h2{font-size:clamp(20px,2.1vw,30px)!important;line-height:1.2}
 .studies-focus .study-kind{font-size:9px!important;letter-spacing:.08em;margin-top:8px}
+/* T19: smaller desktop previews, original silhouettes and crops. */
+@media(min-width:701px){
+ .work-focus .index-intro,.studies-focus .study-intro{padding-block:26px 24px;gap:32px}
+ .work-focus .index-intro h1,.studies-focus .study-intro h1{font-size:clamp(48px,4.6vw,64px)!important}
+ .work-focus .work-featured.terrain-cluster,.studies-focus .studies-grid{gap:38px 3.8vw!important;padding-top:20px!important;padding-bottom:48px!important;align-items:start}
+ .work-focus .work-featured .card-caption>span:first-child,.studies-focus .study-label h2{font-size:clamp(19px,1.65vw,24px)!important}
+ .work-focus .work-featured .card-caption,.studies-focus .study-label{margin-top:12px}
+ .studies-focus .study-kind{margin-top:6px}
+}
+@media(min-width:1100px){
+ .work-focus .work-featured.terrain-cluster,.studies-focus .studies-grid{column-gap:4.2vw!important}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(n),.studies-focus .study-card:nth-child(n){grid-column:span 4!important;padding:0!important;max-width:380px;justify-self:center}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(3n+2),.studies-focus .study-card:nth-child(3n+2){padding-top:26px!important}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(3n),.studies-focus .study-card:nth-child(3n){padding-top:10px!important}
+ .work-focus .work-featured .card-image,.studies-focus .study-window{max-width:380px;max-height:none}
+}
+/* Scale the existing compositor-only response to these smaller previews.
+   No JS loop, mask repaint or new layout measurement. Pause/OS reduction still win. */
+@media(prefers-reduced-motion:no-preference){
+ html:not(.motion-paused) .work-focus .work-featured .card-image.v1-responsive-window.has-offset,
+ html:not(.motion-paused) .studies-focus .studies-grid .study-window.v1-responsive-window.has-offset{
+  transform:translate3d(calc(var(--v1-x,0px)*.6),calc(var(--v1-y,0px)*.6),0) rotate(calc(var(--v1-angle,0deg)*.6)) scale(calc(1 + (var(--v1-scale,1) - 1)*.6))!important;
+  transition-duration:380ms!important
+ }
+ html:not(.motion-paused) .work-focus .work-featured .card-image.v1-responsive-window.is-hovered,
+ html:not(.motion-paused) .studies-focus .studies-grid .study-window.v1-responsive-window.is-hovered{transition-duration:220ms!important}
+}
 @media(max-width:700px){
  .work-focus .index-intro,.studies-focus .study-intro{grid-template-columns:1fr;gap:18px;padding-block:26px 24px}
  .work-focus .index-intro h1,.studies-focus .study-intro h1{font-size:52px!important}

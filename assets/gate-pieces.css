@@ -30,6 +30,17 @@ body{margin:0;min-height:100svh;padding:max(var(--edge),env(safe-area-inset-top)
 @media(max-height:740px) and (min-width:521px){body{--edge:24px;gap:16px}.gate-layout{width:min(650px,100%);gap:24px 20px}.gate-brand{aspect-ratio:1.65;padding-block:30px}.gate-brand h1{font-size:30px}.gate-form{min-height:210px;padding-block:23px}.gate-form button{font-size:46px}}
 @media(max-width:520px){body{--edge:20px;gap:18px}.gate-header{gap:7px 12px}.gate-header strong{font-size:11px}.gate-layout{gap:28px 14px;padding-block:6px}.gate-matter{aspect-ratio:.96}.gate-brand{aspect-ratio:1.04;padding:26px 12%;gap:10px}.gate-brand h1{font-size:clamp(15px,4.3vw,22px);line-height:1.06}.gate-brand span{font-size:9px}.gate-form{grid-column:1/-1;min-height:238px;padding:30px 15%;gap:12px}.gate-form button{font-size:44px}.gate-form label{font-size:12px}}
 @media(max-width:360px){body{--edge:16px;gap:14px}.gate-layout{gap:24px 12px}.gate-brand{padding-block:22px}.gate-form{min-height:220px;padding-block:25px}}
+/* T19: a quieter desktop composition; mobile form dimensions retained. */
+@media(min-width:521px) and (min-height:481px){
+ .gate-layout{width:min(600px,100%);gap:32px 24px}
+ .gate-brand{padding-block:28px;gap:10px}
+ .gate-brand h1{font-size:28px}
+ .gate-brand span{font-size:10px}
+ .gate-form{min-height:202px;padding-block:22px;gap:9px}
+ .gate-form label{font-size:12px}
+ .gate-form button{font-size:42px}
+}
+@media(hover:hover) and (pointer:fine){.gate-matter:hover,.gate-brand:hover{--lift:-3px}}
 /* Low landscape screens keep the complete access form beside the two pieces. */
 @media(max-height:480px) and (min-width:540px){body{--edge:14px;gap:10px}.gate-header{gap:12px;font-size:11px}.gate-header p{flex-basis:auto;margin-left:auto;font-size:9px}.gate-layout{width:min(760px,100%);grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto auto;gap:14px 30px;padding:4px 0}.gate-brand{grid-column:1;grid-row:1;aspect-ratio:auto;min-height:92px;padding:17px 13%;gap:7px}.gate-brand h1{font-size:22px}.gate-brand span{font-size:9px}.gate-matter{grid-column:1;grid-row:2;aspect-ratio:auto;height:72px;margin-inline:10px}.gate-form{grid-column:2;grid-row:1/3;min-height:210px;padding:22px 15%;gap:8px}.gate-form label{font-size:12px}.gate-form button{font-size:40px;min-height:44px}.gate-form input{height:42px}.gate-footer{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.gate-piece{animation:none;transition:none;transform:none}.gate-form:focus-within{--lift:0px}}
