@@ -34,7 +34,9 @@
 .studies-focus .studies-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:52px 4vw!important;padding-block:30px 60px}
 .studies-focus .study-card:nth-child(n){grid-column:span 6!important;padding:0!important;width:100%!important;justify-self:stretch}
 .studies-focus .study-card:nth-child(even){padding-top:48px!important}
-.studies-focus .study-window{max-height:520px;aspect-ratio:var(--ratio,1.15)}
+.studies-focus .study-window{max-height:520px;aspect-ratio:var(--ratio,1.15);clip-path:none!important;isolation:auto;border-radius:27% 23% 26% 20% / 13% 18% 14% 18%}
+.studies-focus .study-card:nth-child(3n+2) .study-window{border-radius:22% 30% 24% 18% / 16% 19% 23% 21%}
+.studies-focus .study-card:nth-child(3n) .study-window{border-radius:25% 19% 28% 22% / 18% 24% 17% 23%}
 .studies-focus .study-window>img,.studies-focus .study-window>svg:not(.study-definitions){position:absolute;inset:0;z-index:1}
 .studies-focus .study-label{margin-top:16px}
 .studies-focus .study-label h2{font-size:clamp(20px,2.1vw,30px)!important;line-height:1.2}

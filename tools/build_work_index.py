@@ -23,7 +23,7 @@ parts = ['<section class="index-intro"><div><p class="eyebrow">CLVSTR / Selected
 for i, slug in enumerate(selection):
     p = by_slug[slug]
     preview = p['previews'][0]
-    ratio = max(.8, min(1.6, metadata.get(preview, {}).get('ratio', 1.25)))
+    ratio = max(.68, min(2.1, metadata.get(preview, {}).get('ratio', 1.25)))
     parts.append(f'<a class="project-card terrain-stone" href="{slug}.html"><div class="card-image" style="--preview-ratio:{ratio:.4f}" data-cycle="[]"><img src="../{e(preview)}" alt="" loading="{"eager" if i < 2 else "lazy"}" decoding="async"></div><div class="card-caption"><span>{e(p["name"])} <span class="entry-arrow" aria-hidden="true">↗︎</span></span><span>{e(p["category"])}</span></div></a>')
 parts += ['</div>', '<section class="work-index" aria-labelledby="work-index-title"><div class="work-index-head"><h2 id="work-index-title">Further work</h2><span class="work-index-count" aria-live="polite">15 projects</span></div><nav class="work-filters" aria-label="Filter work index">']
 for group in ['All'] + groups:
