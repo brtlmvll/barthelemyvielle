@@ -1,0 +1,20 @@
+/* Client references in Information. Each source mark keeps its proportions. */
+#about .client-logos{margin:34px 0 28px;padding-top:22px;border-top:1px solid #333}
+#about .client-logos__title{margin:0 0 14px;font-size:11px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:#aaa}
+#about .client-logos__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 24px;margin:0;padding:0;list-style:none}
+#about .client-logos__item{display:flex;align-items:center;justify-content:center;min-width:0;min-height:84px;padding:12px 0}
+#about .client-logos__item img{display:block;width:auto;height:auto;max-width:100%;max-height:58px;object-fit:contain;filter:brightness(0) invert(1)}
+#about .client-logos__item--mfk img{width:280px}
+#about .client-logos__item--uexist img{height:56px}
+#about .client-logos__item--dsa img{width:112px}
+#about .client-logos__item--slot img{width:152px}
+#about .client-logos__name{font-size:21px;line-height:1.15;letter-spacing:.01em;text-align:center}
+#about .client-logos__name--trendt{font-size:20px;letter-spacing:.14em}
+@media(max-width:600px){
+  #about .client-logos{margin-top:28px;padding-top:20px}
+  #about .client-logos__list{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px}
+  #about .client-logos__item{min-height:72px}
+  #about .client-logos__item--mfk{grid-column:1/-1;min-height:66px}
+  #about .client-logos__item--mfk img{width:280px}
+  #about .client-logos__name{font-size:19px}
+}
