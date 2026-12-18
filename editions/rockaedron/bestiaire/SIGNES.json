@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "title": "Rockaedron · Bestiaire de poche",
   "nature": "Mythologie de marque inventée pour Rockaedron. Les significations et le calendrier sont des propositions éditoriales, sans tradition historique ou pouvoir de prédiction revendiqués.",
   "rules": {
@@ -41,6 +41,12 @@
           65,
           275,
           131
+        ],
+        "sculpte": [
+          32.663,
+          48.995,
+          302.137,
+          191.898
         ]
       },
       "clipPaths": {},
@@ -79,6 +85,12 @@
           35,
           213,
           161
+        ],
+        "sculpte": [
+          355.215,
+          44.912,
+          293.971,
+          200.064
         ]
       },
       "clipPaths": {},
@@ -117,6 +129,12 @@
           56,
           310,
           140
+        ],
+        "sculpte": [
+          669.601,
+          65.327,
+          326.635,
+          179.649
         ]
       },
       "clipPaths": {},
@@ -155,6 +173,12 @@
           253,
           250,
           129
+        ],
+        "sculpte": [
+          32.663,
+          285.805,
+          310.303,
+          175.566
         ]
       },
       "clipPaths": {},
@@ -193,6 +217,12 @@
           269,
           270,
           113
+        ],
+        "sculpte": [
+          351.132,
+          289.888,
+          302.137,
+          175.566
         ]
       },
       "clipPaths": {
@@ -235,6 +265,12 @@
           278,
           318,
           105
+        ],
+        "sculpte": [
+          669.601,
+          298.054,
+          326.635,
+          163.317
         ]
       },
       "clipPaths": {
@@ -277,6 +313,12 @@
           430,
           270,
           146
+        ],
+        "sculpte": [
+          32.663,
+          481.786,
+          310.303,
+          204.147
         ]
       },
       "clipPaths": {},
@@ -315,6 +357,12 @@
           415,
           287,
           165
+        ],
+        "sculpte": [
+          355.215,
+          477.703,
+          302.137,
+          204.147
         ]
       },
       "clipPaths": {},
@@ -353,6 +401,12 @@
           465,
           320,
           114
+        ],
+        "sculpte": [
+          669.601,
+          481.786,
+          326.635,
+          204.147
         ]
       },
       "clipPaths": {},
@@ -391,6 +445,12 @@
           635,
           285,
           150
+        ],
+        "sculpte": [
+          36.746,
+          714.514,
+          302.137,
+          212.313
         ]
       },
       "clipPaths": {},
@@ -429,6 +489,12 @@
           620,
           265,
           165
+        ],
+        "sculpte": [
+          359.298,
+          714.514,
+          285.805,
+          212.313
         ]
       },
       "clipPaths": {},
@@ -467,6 +533,12 @@
           672,
           314,
           111
+        ],
+        "sculpte": [
+          669.601,
+          726.762,
+          326.635,
+          200.064
         ]
       },
       "clipPaths": {},
@@ -485,7 +557,13 @@
       "word": "Constance",
       "mark": "Deux aiguilles et un petit crochet.",
       "phrase": "Vous donnez du temps à ce qui mérite de durer.",
-      "glyph": "M0 24V-22M0-12L-17 4M0-12L17 4M0 0L-19 18M0 0L19 18M0-22q10-8 9 2"
+      "glyph": "M0 24V-22M0-12L-17 4M0-12L17 4M0 0L-19 18M0 0L19 18M0-22q10-8 9 2",
+      "cropSculpture": [
+        65,
+        80,
+        435,
+        370
+      ]
     },
     {
       "id": "genevrier",
@@ -497,7 +575,13 @@
       "word": "Intégrité",
       "mark": "Une baie et trois aiguilles.",
       "phrase": "Votre douceur gagne en force quand ses limites sont claires.",
-      "glyph": "M0 25V-13M0 0L-19-15M0 0L19-15M0 0V-24M-4 9a4 4 0 1 0 8 0a4 4 0 1 0-8 0"
+      "glyph": "M0 25V-13M0 0L-19-15M0 0L19-15M0 0V-24M-4 9a4 4 0 1 0 8 0a4 4 0 1 0-8 0",
+      "cropSculpture": [
+        550,
+        80,
+        440,
+        370
+      ]
     },
     {
       "id": "iris",
@@ -509,7 +593,13 @@
       "word": "Expression",
       "mark": "Trois pétales allongés.",
       "phrase": "Vous donnez une forme sensible à ce que vous percevez.",
-      "glyph": "M0 24V0C-25 1-26-20-15-22C-6-22-3-7 0 0C3-7 6-22 15-22C26-20 25 1 0 0M0 0Q-10-25 0-30Q10-25 0 0"
+      "glyph": "M0 24V0C-25 1-26-20-15-22C-6-22-3-7 0 0C3-7 6-22 15-22C26-20 25 1 0 0M0 0Q-10-25 0-30Q10-25 0 0",
+      "cropSculpture": [
+        1040,
+        80,
+        460,
+        370
+      ]
     },
     {
       "id": "gentiane",
@@ -521,7 +611,13 @@
       "word": "Élan",
       "mark": "Une tige et deux étages de fleurs.",
       "phrase": "Vous aidez vos idées à prendre leur place.",
-      "glyph": "M0 26V-26M0-16l-13-7M0-16l13-7M0 0l-17-8M0 0l17-8M0 16l-12-6M0 16l12-6"
+      "glyph": "M0 26V-26M0-16l-13-7M0-16l13-7M0 0l-17-8M0 0l17-8M0 16l-12-6M0 16l12-6",
+      "cropSculpture": [
+        65,
+        510,
+        435,
+        400
+      ]
     },
     {
       "id": "saxifrage",
@@ -533,7 +629,13 @@
       "word": "Persévérance",
       "mark": "Une rosette dans une fissure.",
       "phrase": "Vous avancez par les petites ouvertures plutôt que par la force.",
-      "glyph": "M-23 23L-6 7L-10-9L5-23M0 0L-19-10M0 0L20-10M0 0L0 22M0 0L-21 7M0 0L22 7"
+      "glyph": "M-23 23L-6 7L-10-9L5-23M0 0L-19-10M0 0L20-10M0 0L0 22M0 0L-21 7M0 0L22 7",
+      "cropSculpture": [
+        550,
+        510,
+        450,
+        400
+      ]
     },
     {
       "id": "myrtille",
@@ -545,7 +647,33 @@
       "word": "Attention",
       "mark": "Deux feuilles et une baie.",
       "phrase": "Vous remarquez ce qui nourrit le lien sans faire de bruit.",
-      "glyph": "M0 26V0M0 0Q-29-24-25-3Q-23 10 0 8M0 0Q29-24 25-3Q23 10 0 8M-5-13a5 5 0 1 0 10 0a5 5 0 1 0-10 0"
+      "glyph": "M0 26V0M0 0Q-29-24-25-3Q-23 10 0 8M0 0Q29-24 25-3Q23 10 0 8M-5-13a5 5 0 1 0 10 0a5 5 0 1 0-10 0",
+      "cropSculpture": [
+        1040,
+        520,
+        460,
+        390
+      ]
     }
-  ]
+  ],
+  "poses": {
+    "sculpte": {
+      "file": "sculpte-v2.png",
+      "label": "Sculpté",
+      "short": "SCULPTÉ",
+      "code": "S"
+    },
+    "presence": {
+      "file": "debout-original.png",
+      "label": "En présence",
+      "short": "PRÉSENCE",
+      "code": "P"
+    },
+    "repos": {
+      "file": "repos-original.png",
+      "label": "Au repos",
+      "short": "REPOS",
+      "code": "R"
+    }
+  }
 }
