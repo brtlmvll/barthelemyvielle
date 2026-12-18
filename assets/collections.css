@@ -50,7 +50,7 @@
 }
 @media(min-width:1100px){
  .work-focus .work-featured.terrain-cluster,.studies-focus .studies-grid{column-gap:4.2vw!important}
- .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(n),.studies-focus .study-card:nth-child(n){grid-column:span 4!important;padding:0!important}
+ .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(n),.studies-focus .study-card:nth-child(n){grid-column:span 4!important;padding:0!important;max-width:380px;justify-self:center}
  .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(3n+2),.studies-focus .study-card:nth-child(3n+2){padding-top:26px!important}
  .work-focus .work-featured.terrain-cluster .terrain-stone:nth-child(3n),.studies-focus .study-card:nth-child(3n){padding-top:10px!important}
  .work-focus .work-featured .card-image,.studies-focus .study-window{max-width:380px;max-height:none}
