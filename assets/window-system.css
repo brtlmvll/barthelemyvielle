@@ -24,3 +24,11 @@ body::after,.pctitle,.ml,.sect .h,.hlab{animation:none!important}.motion-paused 
 
 
 @media(hover:none){.window-surface,.card-image>img,.pcover>img,.image-open>img,.m .window-image{filter:none!important}}
+
+/* T12 — separate transform components preserve V1 masks, image crops and layout. */
+.window-host .wrap.v1-responsive-window,.window-surface.v1-responsive-window{transform:none!important;transform-origin:50% 58%;transition:transform 480ms cubic-bezier(.22,.75,.22,1),filter var(--t-fast,180ms)!important}
+.window-host .wrap.v1-responsive-window.has-offset,.window-surface.v1-responsive-window.has-offset{transform:translate3d(var(--v1-x,0px),var(--v1-y,0px),0) rotate(var(--v1-angle,0deg)) scale(var(--v1-scale,1))!important}
+.window-host .wrap.v1-responsive-window.is-hovered,.window-surface.v1-responsive-window.is-hovered{transition-duration:180ms,180ms!important}
+.v1-responsive-window.is-moving{will-change:transform}
+.motion-paused .window-host .wrap.v1-responsive-window,.motion-paused .window-surface.v1-responsive-window{transform:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){html .window-host .wrap.v1-responsive-window,html .window-surface.v1-responsive-window{transform:none!important;transition:none!important}}
