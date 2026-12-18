@@ -8,6 +8,13 @@
   const formatPrice = n => new Intl.NumberFormat('fr-FR', {style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
   let activeProduct, toastTimeout;
 
+  const colourToggle = document.querySelector('.colour-toggle');
+  colourToggle.addEventListener('click', () => {
+    const enabled = document.body.classList.toggle('original-colour');
+    colourToggle.setAttribute('aria-pressed', String(enabled));
+    colourToggle.textContent = enabled ? 'Vue monochrome' : 'Afficher les couleurs';
+  });
+
   function applyCrop(el, values) {
     const [x,y,w,h] = values;
     el.style.setProperty('--sprite-width', `${1024/w*100}%`);
