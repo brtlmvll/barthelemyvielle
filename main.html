@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><script>(function(){var p=location.pathname,f=new URLSearchParams(location.search).get('filter'),i=/\/projects\/(?:index(?:\.html)?)?$/.test(p),s=/\/studies(?:\.html)?$/.test(p);document.documentElement.dataset.depth=!p.includes('/projects/')?0:i?(f&&f!=='All'?2:1):s?1:/\/(garden-and-city|contour-counterform|spatial-scores|directional-grammar|night-signals)(?:\.html)?$/.test(p)?2:3;})();</script>
-<meta charset="UTF-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta charset="UTF-8"><link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Barthélémy Vielle</title>
 <meta name="description" content="Barthélémy Vielle — art director. Identities, signage & prints, from poster to point of sale. CLVSTR.">
@@ -182,8 +182,10 @@
 #bvstrobe{display:none}
 /* COLOUR ON CONTACT */
 .shot,.hshot,.pcover,.pcover img{transition:filter .3s ease}.m:hover .shot,.m:focus-visible .shot,.hs:hover .hshot,.hs:focus-visible .hshot,.pchead:hover .pcover,.pchead:hover .pcover img,.pchead:focus-visible .pcover,.pchead:focus-visible .pcover img{filter:grayscale(0) contrast(1)}
+/* Keep bootstrap slots blank until the V1 engine has drawn their stable mask. */
+#home .m:not(.window-host) .wrap{visibility:hidden}
 </style>
-<link rel="stylesheet" href="assets/window-system.css?v=20261122-vt2"><link rel="stylesheet" href="assets/terrain-layout.css?v=20261211-crit"><script src="assets/terrain-layout.js?v=20261122-oppic" defer></script><script src="assets/terrain-transitions.js?v=20261122-curtain" defer></script><link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin><script>try{if(sessionStorage.getItem("bv-wipe")){sessionStorage.removeItem("bv-wipe");if(!location.hash)document.documentElement.classList.add("bv-enter")}}catch(e){}</script><link rel="stylesheet" href="assets/motion.css?v=20261122-curtain"><script src="/assets/analytics.js" defer></script></head>
+<link rel="stylesheet" href="assets/window-system.css?v=20261122-vt2"><link rel="stylesheet" href="assets/terrain-layout.css?v=20261218-stable"><script src="assets/terrain-layout.js?v=20261122-oppic" defer></script><script src="assets/terrain-transitions.js?v=20261218-stable" defer></script><script>try{if(sessionStorage.getItem("bv-wipe")){sessionStorage.removeItem("bv-wipe");if(!location.hash)document.documentElement.classList.add("bv-enter")}}catch(e){}</script><link rel="stylesheet" href="assets/motion.css?v=20261122-curtain"><script src="/assets/analytics.js" defer></script></head>
 <body>
 <div id="bvstrobe"></div>
 <div id="home">
@@ -351,18 +353,6 @@
     else{var np2=8+Math.floor(rng()*3),cc=S/2,R3=S*0.42,notch=Math.floor(rng()*np2);for(var q=0;q<np2;q++){var a2=(q/np2)*Math.PI*2+rng()*0.25,r3=R3*(0.5+rng()*0.85);if(q===notch)r3*=0.33;P(cc+Math.cos(a2)*r3,cc+Math.sin(a2)*r3);}}
     var d="M "+pts[0][0].toFixed(1)+" "+pts[0][1].toFixed(1);for(var p=1;p<pts.length;p++)d+=" L "+pts[p][0].toFixed(1)+" "+pts[p][1].toFixed(1);return d+" Z";
   }
-  function massSVG(S,seed,type,img){
-    var d=shapePath(S,seed,type),fid="mf"+seed,cid="mc"+seed,sc=(S*0.05).toFixed(1),bf=(0.009+(seed%5)*0.0016).toFixed(4);
-    return '<svg viewBox="0 0 '+S+' '+S+'"><defs><filter id="'+fid+'" x="-25%" y="-25%" width="150%" height="150%">'
-      +'<feTurbulence type="fractalNoise" baseFrequency="'+bf+'" numOctaves="2" seed="'+seed+'" result="n"/>'
-      +'<feDisplacementMap in="SourceGraphic" in2="n" scale="'+sc+'" xChannelSelector="R" yChannelSelector="G"/></filter>'
-      +'<clipPath id="'+cid+'"><path d="'+d+'"/></clipPath></defs><g filter="url(#'+fid+')">'
-      +'<path class="fill" d="'+d+'"/>'
-      +(img?'<image class="shot" href="'+img+'" x="0" y="0" width="'+S+'" height="'+S+'" preserveAspectRatio="xMidYMid slice" clip-path="url(#'+cid+')"/>':'')
-      +'<g>'+coverRects(S,"frag",d)+'</g>'
-      +'<path class="rim" d="'+d+'"/></g></svg>';
-  }
-
   var MASSES=[
     {key:"work",seed:2,type:"totem",lab:"Work",sub:"Identity · Print · Image · Motion",img:"assets/fashion/p14.jpg",
       phrases:["Identity","Printed matter","Treatments","Surface","Photography","Artwork"]},
@@ -374,7 +364,8 @@
   var massesEl=document.getElementById("masses"),workShot=null,workFlash=null;
   MASSES.forEach(function(md){
     var b=document.createElement(md.key==="about"?"button":"a");b.className="m";b.dataset.section=md.key;if(md.key==="about"){b.type="button";b.dataset.go=md.key;}else b.href="projects/"+(md.key==="work"?"index":"studies")+".html";
-    b.innerHTML='<div class="wrap">'+massSVG(240,md.seed,md.type,md.img)+'</div>'
+    // The shared V1 engine paints the only silhouette. No legacy artwork can flash first.
+    b.innerHTML='<div class="wrap"><svg viewBox="0 0 100 100" aria-hidden="true"></svg></div>'
       +'<span class="lab">'+md.lab+'</span><span class="sub">'+md.sub+'</span>';
     massesEl.appendChild(b);
     wireFrag(b);
@@ -416,6 +407,7 @@
 })();
 </script>
 <script src="assets/project-links.js?v=20261122-curtain" defer></script>
-<script src="assets/living-surfaces.js?v=20261122-vt2" defer></script></body>
+<script src="assets/living-surfaces.js?v=20261218-stable" defer></script></body>
 </html>
+
 
