@@ -20,3 +20,12 @@ Contrôle source : 21 projets Work, huit Studies, destinations conservées, aucu
 Défaut rencontré : certaines vignettes Studies chargées restaient invisibles dans Chrome au scroll avec leur masque SVG. Une première tentative de placement des médias au-dessus du fond ne suffisait pas. Les huit masques de collection sont remplacés par des contours CSS arrondis ; leurs SVG de découpe ne sont plus construits. Les cadrages internes, dont Fathaer, restent inchangés. Le haut et le bas mobile ont été réexaminés après cette correction.
 
 Limites : Safari non validé. L’aperçu distant exige sa connexion Netlify ; une copie locale a été ouverte, mais l’outil natif refuse ensuite les interactions malgré une fenêtre visible. La première capture locale avec médias manquants ne constitue pas un contrôle. Aucun test iPhone physique, aucune mesure FPS ni garantie de fluidité sur téléphone réel. Le moteur d’animation partagé n’a pas changé ; aucune boucle ajoutée, moins de surfaces Work et plus de défilement automatique des couvertures de ces deux index. Coût non mesuré.
+
+
+## Correction après refus des arrondis et retrait resté en aperçu
+
+Bart signale les blocs arrondis puis Stonefield encore public. Le contournement technique ne valait pas accord pour changer les silhouettes. La demande Stonefield n'était pas terminée dans un aperçu. Relecture paginée des échanges, planche et aperçu initial examinés.
+
+La landing récupère exactement ses trois tracés d'origine. Les fonds vectoriels et le masque local à l'image évitent les identifiants SVG sur le conteneur animé. Studies retrouve les huit tracés de son dessin initial, sans border-radius de remplacement. Cadrages, typographie et correctifs fonctionnels gardés. Le retrait de Stonefield et le recentrage Work/Studies passent dans ce même contrôle public. Médias et pages sources d'archive conservés.
+
+La sélection de six Work reste un choix de mise en avant, pas une validation attribuée à Bart. Tous les 21 projets restent accessibles. Aucun nouvel appel Claude ni génération d'image. Voir `docs/DEMANDES-SITE.json` : source / critère / aperçu / production, états séparés. Les anciennes affirmations de proximité des contours CSS sont infirmées par le refus de Bart.
