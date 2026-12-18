@@ -14,6 +14,7 @@
 - Les mesures de géométrie sont regroupées après scroll, resize ou changement de contenu ; aucun calcul de mise en page dans pointermove.
 - Les interpolations ne traitent que les surfaces visibles. La boucle requestAnimationFrame s’arrête au repos, en pause et dans un onglet masqué ; un seul timer attend le prochain visuel du diaporama.
 - La promotion de composition est limitée aux surfaces en mouvement ou survolées, puis libérée.
+- Le lissage est une transition native de la transformation composée : le survol demande une mise à jour de cible, pas une boucle JavaScript image par image. Au scroll, les événements sont regroupés par frame et le retour est délégué à la même transition.
 - Les visuels déjà préchargés ne sont pas préchargés à nouveau ; les réponses tardives ne remplacent pas la sélection courante.
 - Le diaporama reste stable pendant le survol, le focus et le défilement amorti ; il reprend au repos à une cadence réduite, pour éviter de décoder/changer un visuel au milieu du geste.
 - Motion off et la préférence système de réduction du mouvement neutralisent toutes les transformations.

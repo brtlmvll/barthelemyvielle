@@ -8,10 +8,10 @@ const movement=source.slice(source.indexOf('function resetMotion('),source.index
 const scheduler=source.slice(source.indexOf('function sleep()'),source.indexOf('if(debug)report();wake();'));
 let clock=0,id=0,reads=0,paints=0;
 const frames=new Map(),timers=new Map(),properties=new Map(),classes=new Set();
-const target={style:{setProperty:(k,v)=>properties.set(k,v),removeProperty:k=>properties.delete(k)},classList:{add:k=>classes.add(k),remove:k=>classes.delete(k),toggle:(k,on)=>on?classes.add(k):classes.delete(k)},clientWidth:200,clientHeight:200,getBoundingClientRect:()=>{reads++;return{left:100,top:200,width:200,height:200};}};
+const target={style:{setProperty:(k,v)=>properties.set(k,v),removeProperty:k=>properties.delete(k)},classList:{add:k=>classes.add(k),remove:k=>classes.delete(k),contains:k=>classes.has(k),toggle:(k,on)=>on?classes.add(k):classes.delete(k)},clientWidth:200,clientHeight:200,getBoundingClientRect:()=>{reads++;return{left:100,top:200,width:200,height:200};}};
 const host={isConnected:true,clientWidth:200,clientHeight:200,closest:()=>null,getBoundingClientRect:()=>{reads++;return{left:100,top:200,width:200,height:200};}};
 const w={home:true,seed:0,host,visible:true,arrival:1,urls:[],next:0,paintAt:0,motion:{target,x:0,y:0,angle:0,scale:1,pointer:{x:300,y:200},bounds:null,active:true}};
-const c={paused:false,reduced:{matches:false},document:{hidden:false},windows:[w],innerHeight:900,scrollImpulse:0,geometryDirty:true,raf:0,timer:0,previous:0,continuous:false,debug:null,Math,performance:{now:()=>clock},requestAnimationFrame:fn=>{frames.set(++id,fn);return id;},cancelAnimationFrame:key=>frames.delete(key),setTimeout:(fn,delay)=>{timers.set(++id,{fn,delay});return id;},clearTimeout:key=>timers.delete(key),paint:()=>paints++,setSource:()=>{}};
+const c={paused:false,reduced:{matches:false},document:{hidden:false},windows:[w],innerHeight:900,scrollImpulse:0,geometryDirty:true,raf:0,timer:0,scrollEndTimer:0,previous:0,continuous:false,debug:null,Math,getComputedStyle:()=>({transform:'none'}),performance:{now:()=>clock},requestAnimationFrame:fn=>{frames.set(++id,fn);return id;},cancelAnimationFrame:key=>frames.delete(key),setTimeout:(fn,delay)=>{timers.set(++id,{fn,delay});return id;},clearTimeout:key=>timers.delete(key),paint:()=>paints++,setSource:()=>{}};
 vm.createContext(c);vm.runInContext(movement+'\n'+scheduler,c);
 function settle(){let steps=0;while(frames.size){assert(steps++<180,'Animation must settle instead of looping forever');const [key,fn]=frames.entries().next().value;frames.delete(key);clock+=1000/60;fn(clock);}return steps;}
 c.wake();const initialSteps=settle();
@@ -19,12 +19,13 @@ assert(w.motion.x>2.99&&w.motion.x<=3);assert(w.motion.y>=-6.1&&w.motion.y< -6.0
 assert.equal(reads,1,'One geometry pass, not one read per animation frame');
 assert.equal(paints,0,'A settled mask must not be repainted');assert.equal(timers.size,0,'No idle timer without image changes');
 w.motion.active=false;w.motion.pointer=null;c.wake();settle();
-assert.equal(w.motion.x,0);assert.equal(w.motion.y,0);assert.equal(w.motion.angle,0);assert.equal(w.motion.scale,1);assert.equal(classes.has('is-moving'),false);
+assert.equal(w.motion.x,0);assert.equal(w.motion.y,0);assert.equal(w.motion.angle,0);assert.equal(w.motion.scale,1);c.releaseMotion(w);settle();assert.equal(classes.has('is-moving'),false);
 assert.equal(reads,1,'Pointer return reuses cached geometry');
 c.paused=true;c.wake();assert.equal(frames.size,0);c.resetMotion(w);assert.equal(properties.size,0);
 c.paused=false;c.reduced.matches=true;c.wake();assert.equal(frames.size,0);
 c.reduced.matches=false;c.document.hidden=true;c.wake();assert.equal(frames.size,0);
-c.document.hidden=false;w.home=false;c.scrollImpulse=2.5;c.geometryDirty=true;c.wake();settle();assert(Math.abs(w.motion.y)<=5.3);assert.equal(reads,2);assert.equal(w.motion.angle,0);
-w.urls=['a.jpg','b.jpg'];w.current='a.jpg';w.next=clock+1000;c.wake();settle();assert.equal(frames.size,0);assert.equal(timers.size,1,'A single timer waits for the next preview');
+c.document.hidden=false;w.home=false;c.scrollImpulse=2.5;c.geometryDirty=true;c.wake();settle();assert(Math.abs(w.motion.y)<=5.3);assert.equal(reads,2);assert(Math.abs(w.motion.angle)<=.18);c.scrollImpulse=0;c.wake();settle();assert.equal(w.motion.angle,0);
+c.releaseMotion(w);settle();w.urls=['a.jpg','b.jpg'];w.current='a.jpg';w.next=clock+1000;c.wake();settle();assert.equal(frames.size,0);assert.equal(timers.size,1,'A single timer waits for the next preview');
 c.sleep();assert.equal(timers.size,0);
-console.log(`Passed: hover bounds and return (${initialSteps} frames), cached layout, static masks, idle sleep, pause, reduced motion, hidden tab, scroll decay, one image timer.`);
+assert.equal(initialSteps,1,'CSS interpolation needs one target update, not a JS animation loop');
+console.log(`Passed: compositor targets and return (${initialSteps} JS frame), cached layout, static masks, idle sleep, pause, reduced motion, hidden tab, scroll return, one image timer.`);
