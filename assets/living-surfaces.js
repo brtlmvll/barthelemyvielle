@@ -82,8 +82,9 @@ function frame(now){
  for(const w of visible){
   if(w.arrival<1){w.arrival=Math.min(1,w.arrival+dt/460);if(now-w.paintAt>=33||w.arrival===1){paint(w,0);w.paintAt=now;}animate=animate||w.arrival<1;}
   animate=moveWindow(w,dt)||animate;
-  if(w.urls.length>1){if(now>=w.next){w.next=now+(w.hover?460:1100)+(w.seed%3)*53;setSource(w,w.urls[(w.urls.indexOf(w.current)+1)%w.urls.length]);}nextImage=Math.min(nextImage,w.next);}
  }
+ const interacting=animate||visible.some(w=>w.motion.active);
+ for(const w of visible){if(w.urls.length<2)continue;if(interacting){w.next=Math.max(w.next,now+450);continue;}if(now>=w.next){w.next=now+2400+(w.seed%3)*110;setSource(w,w.urls[(w.urls.indexOf(w.current)+1)%w.urls.length]);}nextImage=Math.min(nextImage,w.next);}
  continuous=animate;
  if(animate){if(!raf)raf=requestAnimationFrame(frame);}else{previous=0;if(Number.isFinite(nextImage))timer=setTimeout(wake,Math.max(50,nextImage-now));}
  if(debug){const work=performance.now()-started,steady=now>2000&&visible.every(w=>w.arrival===1);debug.frames++;debug.work.push(work);if(debug.work.length>300)debug.work.shift();if(steady){debug.steadyWork.push(work);if(debug.steadyWork.length>300)debug.steadyWork.shift();}if(wasContinuous&&gap>0){debug.intervals.push(gap);if(debug.intervals.length>300)debug.intervals.shift();if(steady){debug.steadyIntervals.push(gap);if(debug.steadyIntervals.length>300)debug.steadyIntervals.shift();}}report();}

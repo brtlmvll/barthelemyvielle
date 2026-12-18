@@ -15,6 +15,7 @@
 - Les interpolations ne traitent que les surfaces visibles. La boucle requestAnimationFrame s’arrête au repos, en pause et dans un onglet masqué ; un seul timer attend le prochain visuel du diaporama.
 - La promotion de composition est limitée aux surfaces en mouvement ou survolées, puis libérée.
 - Les visuels déjà préchargés ne sont pas préchargés à nouveau ; les réponses tardives ne remplacent pas la sélection courante.
+- Le diaporama reste stable pendant le survol, le focus et le défilement amorti ; il reprend au repos à une cadence réduite, pour éviter de décoder/changer un visuel au milieu du geste.
 - Motion off et la préférence système de réduction du mouvement neutralisent toutes les transformations.
 
 ## Sauvegarde
