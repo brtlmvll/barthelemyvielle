@@ -1,0 +1,551 @@
+{
+  "version": 3,
+  "title": "Rockaedron · Bestiaire de poche",
+  "nature": "Mythologie de marque inventée pour Rockaedron. Les significations et le calendrier sont des propositions éditoriales, sans tradition historique ou pouvoir de prédiction revendiqués.",
+  "rules": {
+    "animal": "Mois de naissance, selon le calendrier Rockaedron proposé.",
+    "ascendant": "Heure locale de naissance répartie en six plages de quatre heures ; choix libre possible si l’heure est inconnue.",
+    "personalization": "L’animal détermine la forme ; la plante détermine une marque gravée et la carte de portrait. Douze formes, six signes végétaux : pas soixante-douze moules.",
+    "count": 72
+  },
+  "animals": [
+    {
+      "id": "hermine",
+      "month": 1,
+      "period": "Janvier",
+      "name": "Hermine",
+      "title": "La Mue",
+      "latin": "Mustela erminea",
+      "meaning": "Clarté, souplesse, art de changer sans perdre son fil.",
+      "shadow": "Se rendre invisible à force de s’adapter.",
+      "invitation": "Garder un détail qui vous ressemble.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous changez de peau sans perdre votre instinct. Rapide à lire une situation, vous préférez la justesse à l’éclat. Vous savez revenir autrement.",
+      "number": "01",
+      "traits": [
+        "Instinct",
+        "Métamorphose",
+        "Justesse"
+      ],
+      "label": "01 / Hermine",
+      "productCopy": "La Mue. Une amulette imaginée autour du signe « Hermine », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          30,
+          65,
+          278,
+          185
+        ],
+        "repos": [
+          36,
+          65,
+          275,
+          131
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Instinct · Métamorphose · Justesse"
+    },
+    {
+      "id": "hibou",
+      "month": 2,
+      "period": "Février",
+      "name": "Hibou grand-duc",
+      "title": "Le Veilleur",
+      "latin": "Bubo bubo",
+      "meaning": "Discernement, attention, force tranquille du regard.",
+      "shadow": "Observer si longtemps que le départ se dérobe.",
+      "invitation": "Choisir le premier geste, même minuscule.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous voyez dans les silences. Votre force vient du recul et d’une attention précise ; votre mystère, de ce que vous choisissez de taire.",
+      "number": "02",
+      "traits": [
+        "Discernement",
+        "Silence",
+        "Intuition"
+      ],
+      "label": "02 / Hibou grand-duc",
+      "productCopy": "Le Veilleur. Une amulette imaginée autour du signe « Hibou grand-duc », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          330,
+          60,
+          150,
+          190
+        ],
+        "repos": [
+          390,
+          35,
+          213,
+          161
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Discernement · Silence · Intuition"
+    },
+    {
+      "id": "ours",
+      "month": 3,
+      "period": "Mars",
+      "name": "Ours brun",
+      "title": "Le Gardien",
+      "latin": "Ursus arctos",
+      "meaning": "Présence, patience, force qui protège son espace.",
+      "shadow": "Transformer son refuge en forteresse.",
+      "invitation": "Laisser une petite porte ouverte.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous avez le sens du territoire et des liens profonds. Lent à accorder votre confiance, entier une fois engagé. Votre calme cache une volonté lourde.",
+      "number": "03",
+      "traits": [
+        "Présence",
+        "Loyauté",
+        "Territoire"
+      ],
+      "label": "03 / Ours brun",
+      "productCopy": "Le Gardien. Une amulette imaginée autour du signe « Ours brun », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          495,
+          75,
+          270,
+          178
+        ],
+        "repos": [
+          685,
+          56,
+          310,
+          140
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Présence · Loyauté · Territoire"
+    },
+    {
+      "id": "marmotte",
+      "month": 4,
+      "period": "Avril",
+      "name": "Marmotte",
+      "title": "La Complice",
+      "latin": "Marmota marmota",
+      "meaning": "Lien, chaleur, sens du rythme et du repos partagé.",
+      "shadow": "Dire oui au groupe avant de s’écouter.",
+      "invitation": "Faire une place à votre propre tempo.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous connaissez la valeur des alliés et des refuges. Sociable à votre heure, vous gardez votre énergie pour les liens qui comptent.",
+      "number": "04",
+      "traits": [
+        "Lien",
+        "Chaleur",
+        "Rythme"
+      ],
+      "label": "04 / Marmotte",
+      "productCopy": "La Complice. Une amulette imaginée autour du signe « Marmotte », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          790,
+          60,
+          190,
+          195
+        ],
+        "repos": [
+          44,
+          253,
+          250,
+          129
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Lien · Chaleur · Rythme"
+    },
+    {
+      "id": "calotriton",
+      "month": 5,
+      "period": "Mai",
+      "name": "Calotriton des Pyrénées",
+      "title": "Le Passeur",
+      "latin": "Calotriton asper",
+      "meaning": "Renouveau, souplesse, attention aux passages discrets.",
+      "shadow": "Attendre que toutes les conditions soient réunies.",
+      "invitation": "Essayer à petite échelle.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous habitez les seuils. Sensible aux changements presque invisibles, vous trouvez un passage là où les autres voient une paroi.",
+      "number": "05",
+      "traits": [
+        "Passage",
+        "Perception",
+        "Renouveau"
+      ],
+      "label": "05 / Calotriton des Pyrénées",
+      "productCopy": "Le Passeur. Une amulette imaginée autour du signe « Calotriton des Pyrénées », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          33,
+          330,
+          230,
+          193
+        ],
+        "repos": [
+          367,
+          269,
+          270,
+          113
+        ]
+      },
+      "clipPaths": {
+        "presence": "M33 330H243V450H263V523H33Z"
+      },
+      "clipCss": {
+        "presence": "polygon(0 0,91.304% 0,91.304% 62.176%,100% 62.176%,100% 100%,0 100%)"
+      },
+      "packLine": "Passage · Perception · Renouveau"
+    },
+    {
+      "id": "desman",
+      "month": 6,
+      "period": "Juin",
+      "name": "Desman des Pyrénées",
+      "title": "L’Explorateur",
+      "latin": "Galemys pyrenaicus",
+      "meaning": "Curiosité, finesse, goût des chemins peu visibles.",
+      "shadow": "Suivre trop de pistes à la fois.",
+      "invitation": "Choisir une seule curiosité pour aujourd’hui.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous explorez à contre-courant. Curieux des marges, attentif aux détails, vous avancez par sensations plus que par démonstration.",
+      "number": "06",
+      "traits": [
+        "Curiosité",
+        "Finesse",
+        "Exploration"
+      ],
+      "label": "06 / Desman des Pyrénées",
+      "productCopy": "L’Explorateur. Une amulette imaginée autour du signe « Desman des Pyrénées », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          232,
+          370,
+          270,
+          154
+        ],
+        "repos": [
+          681,
+          278,
+          318,
+          105
+        ]
+      },
+      "clipPaths": {
+        "presence": "M232 370H502V524H264V451H232Z"
+      },
+      "clipCss": {
+        "presence": "polygon(0 0,100% 0,100% 100%,11.852% 100%,11.852% 52.597%,0 52.597%)"
+      },
+      "packLine": "Curiosité · Finesse · Exploration"
+    },
+    {
+      "id": "truite",
+      "month": 7,
+      "period": "Juillet",
+      "name": "Truite fario",
+      "title": "La Vive",
+      "latin": "Salmo trutta",
+      "meaning": "Élan, intuition du mouvement, liberté de bifurquer.",
+      "shadow": "Confondre vitesse et direction.",
+      "invitation": "Trouver un appui avant de repartir.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous lisez les courants avant de bouger. Indépendant, vif, difficile à retenir ; vous avez besoin d’espace pour rester fidèle à vos liens.",
+      "number": "07",
+      "traits": [
+        "Élan",
+        "Liberté",
+        "Instinct"
+      ],
+      "label": "07 / Truite fario",
+      "productCopy": "La Vive. Une amulette imaginée autour du signe « Truite fario », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          500,
+          350,
+          245,
+          152
+        ],
+        "repos": [
+          42,
+          430,
+          270,
+          146
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Élan · Liberté · Instinct"
+    },
+    {
+      "id": "isard",
+      "month": 8,
+      "period": "Août",
+      "name": "Isard",
+      "title": "L’Audacieux",
+      "latin": "Rupicapra pyrenaica",
+      "meaning": "Équilibre, précision des appuis, courage du prochain pas.",
+      "shadow": "Toujours viser la crête suivante.",
+      "invitation": "Reconnaître le chemin déjà parcouru.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous pensez avec vos appuis. Précis, obstiné, attiré par les passages exigeants ; votre audace se prépare longtemps avant d’être visible.",
+      "number": "08",
+      "traits": [
+        "Appui",
+        "Audace",
+        "Précision"
+      ],
+      "label": "08 / Isard",
+      "productCopy": "L’Audacieux. Une amulette imaginée autour du signe « Isard », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          765,
+          307,
+          218,
+          219
+        ],
+        "repos": [
+          355,
+          415,
+          287,
+          165
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Appui · Audace · Précision"
+    },
+    {
+      "id": "gypaete",
+      "month": 9,
+      "period": "Septembre",
+      "name": "Gypaète barbu",
+      "title": "Le Transformateur",
+      "latin": "Gypaetus barbatus",
+      "meaning": "Recul, ingéniosité, capacité à faire autre chose de ce qui reste.",
+      "shadow": "Prendre trop de hauteur pour décider.",
+      "invitation": "Ramener une idée à une matière concrète.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous redonnez une valeur à ce que d’autres abandonnent. Regard ample, patience rare, goût des transformations lentes et décisives.",
+      "number": "09",
+      "traits": [
+        "Recul",
+        "Patience",
+        "Transformation"
+      ],
+      "label": "09 / Gypaète barbu",
+      "productCopy": "Le Transformateur. Une amulette imaginée autour du signe « Gypaète barbu », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          35,
+          575,
+          205,
+          231
+        ],
+        "repos": [
+          680,
+          465,
+          320,
+          114
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Recul · Patience · Transformation"
+    },
+    {
+      "id": "renard",
+      "month": 10,
+      "period": "Octobre",
+      "name": "Renard roux",
+      "title": "Le Stratège",
+      "latin": "Vulpes vulpes",
+      "meaning": "Jeu, intelligence de situation, élégance du détour.",
+      "shadow": "Multiplier les détours pour éviter de demander.",
+      "invitation": "Formuler simplement votre envie.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous comprenez les règles et leurs failles. Joueur, observateur, attaché à votre liberté ; votre élégance tient à l’art du détour.",
+      "number": "10",
+      "traits": [
+        "Jeu",
+        "Ruse",
+        "Liberté"
+      ],
+      "label": "10 / Renard roux",
+      "productCopy": "Le Stratège. Une amulette imaginée autour du signe « Renard roux », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          255,
+          615,
+          280,
+          185
+        ],
+        "repos": [
+          34,
+          635,
+          285,
+          150
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Jeu · Ruse · Liberté"
+    },
+    {
+      "id": "tetras",
+      "month": 11,
+      "period": "Novembre",
+      "name": "Grand tétras",
+      "title": "Le Souverain",
+      "latin": "Tetrao urogallus",
+      "meaning": "Présence, affirmation, beauté des gestes assumés.",
+      "shadow": "Faire du regard des autres un tribunal.",
+      "invitation": "Garder un geste pour vous seul.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous avez une présence qui précède les mots. Fier de vos gestes, sensible aux signes, vous cherchez une expression à votre mesure.",
+      "number": "11",
+      "traits": [
+        "Présence",
+        "Fierté",
+        "Expression"
+      ],
+      "label": "11 / Grand tétras",
+      "productCopy": "Le Souverain. Une amulette imaginée autour du signe « Grand tétras », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          536,
+          580,
+          229,
+          220
+        ],
+        "repos": [
+          367,
+          620,
+          265,
+          165
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Présence · Fierté · Expression"
+    },
+    {
+      "id": "lagopede",
+      "month": 12,
+      "period": "Décembre",
+      "name": "Lagopède alpin",
+      "title": "Le Caméléon",
+      "latin": "Lagopus muta",
+      "meaning": "Mesure, résilience, intelligence des saisons.",
+      "shadow": "Se protéger au point de s’effacer.",
+      "invitation": "Laisser apparaître une préférence.",
+      "touch": "Animal entier, volume archaïque conservé depuis la planche choisie ; toucher, échelle et fabrication à éprouver sur prototype.",
+      "portrait": "Vous changez avec le paysage. Réservé, tenace, attentif aux saisons ; votre force se mesure à ce que vous traversez sans bruit.",
+      "number": "12",
+      "traits": [
+        "Mesure",
+        "Résilience",
+        "Adaptation"
+      ],
+      "label": "12 / Lagopède alpin",
+      "productCopy": "Le Caméléon. Une amulette imaginée autour du signe « Lagopède alpin », déclinée en présence et au repos.",
+      "crops": {
+        "presence": [
+          790,
+          620,
+          203,
+          187
+        ],
+        "repos": [
+          686,
+          672,
+          314,
+          111
+        ]
+      },
+      "clipPaths": {},
+      "clipCss": {},
+      "packLine": "Mesure · Résilience · Adaptation"
+    }
+  ],
+  "plants": [
+    {
+      "id": "pin",
+      "period": "00 h–04 h",
+      "startHour": 0,
+      "name": "Pin à crochets",
+      "latin": "Pinus uncinata",
+      "meaning": "Tenir votre cap tout en composant avec le terrain.",
+      "word": "Constance",
+      "mark": "Deux aiguilles et un petit crochet.",
+      "phrase": "Vous donnez du temps à ce qui mérite de durer.",
+      "glyph": "M0 24V-22M0-12L-17 4M0-12L17 4M0 0L-19 18M0 0L19 18M0-22q10-8 9 2"
+    },
+    {
+      "id": "genevrier",
+      "period": "04 h–08 h",
+      "startHour": 4,
+      "name": "Genévrier commun",
+      "latin": "Juniperus communis",
+      "meaning": "Poser vos limites avec franchise.",
+      "word": "Intégrité",
+      "mark": "Une baie et trois aiguilles.",
+      "phrase": "Votre douceur gagne en force quand ses limites sont claires.",
+      "glyph": "M0 25V-13M0 0L-19-15M0 0L19-15M0 0V-24M-4 9a4 4 0 1 0 8 0a4 4 0 1 0-8 0"
+    },
+    {
+      "id": "iris",
+      "period": "08 h–12 h",
+      "startHour": 8,
+      "name": "Iris des Pyrénées",
+      "latin": "Iris latifolia",
+      "meaning": "Exprimer une nuance que les autres n’avaient pas encore vue.",
+      "word": "Expression",
+      "mark": "Trois pétales allongés.",
+      "phrase": "Vous donnez une forme sensible à ce que vous percevez.",
+      "glyph": "M0 24V0C-25 1-26-20-15-22C-6-22-3-7 0 0C3-7 6-22 15-22C26-20 25 1 0 0M0 0Q-10-25 0-30Q10-25 0 0"
+    },
+    {
+      "id": "gentiane",
+      "period": "12 h–16 h",
+      "startHour": 12,
+      "name": "Gentiane jaune",
+      "latin": "Gentiana lutea",
+      "meaning": "Affirmer une envie avec chaleur et netteté.",
+      "word": "Élan",
+      "mark": "Une tige et deux étages de fleurs.",
+      "phrase": "Vous aidez vos idées à prendre leur place.",
+      "glyph": "M0 26V-26M0-16l-13-7M0-16l13-7M0 0l-17-8M0 0l17-8M0 16l-12-6M0 16l12-6"
+    },
+    {
+      "id": "saxifrage",
+      "period": "16 h–20 h",
+      "startHour": 16,
+      "name": "Saxifrage",
+      "latin": "Saxifraga sp. — espèce graphique à préciser",
+      "meaning": "Trouver une ouverture là où l’espace paraît fermé.",
+      "word": "Persévérance",
+      "mark": "Une rosette dans une fissure.",
+      "phrase": "Vous avancez par les petites ouvertures plutôt que par la force.",
+      "glyph": "M-23 23L-6 7L-10-9L5-23M0 0L-19-10M0 0L20-10M0 0L0 22M0 0L-21 7M0 0L22 7"
+    },
+    {
+      "id": "myrtille",
+      "period": "20 h–24 h",
+      "startHour": 20,
+      "name": "Myrtille",
+      "latin": "Vaccinium myrtillus",
+      "meaning": "Lire les détails et cultiver les liens discrets.",
+      "word": "Attention",
+      "mark": "Deux feuilles et une baie.",
+      "phrase": "Vous remarquez ce qui nourrit le lien sans faire de bruit.",
+      "glyph": "M0 26V0M0 0Q-29-24-25-3Q-23 10 0 8M0 0Q29-24 25-3Q23 10 0 8M-5-13a5 5 0 1 0 10 0a5 5 0 1 0-10 0"
+    }
+  ]
+}
