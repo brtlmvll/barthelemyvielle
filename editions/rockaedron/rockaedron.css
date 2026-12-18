@@ -19,6 +19,6 @@ dialog{color:var(--ink);background:var(--paper);border:0;padding:0;max-height:ca
 
 /* T18 capsule: one complete projection, separate from the six product studies. */
 .capsule-projection{margin:38px 0 0}.capsule-projection>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none;border-radius:0}
-.capsule-projection figcaption{font:10px/1.6 'Courier New',monospace;color:var(--muted);max-width:90ch;margin:12px 0 0}
+.capsule-projection figcaption{font:11px/1.6 'Courier New',monospace;color:#494a45;max-width:90ch;margin:12px 0 0}
 .capsule-copy{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;padding-block:26px 34px;border-bottom:1px solid var(--line);margin-bottom:34px}.capsule-copy h3{font-size:clamp(25px,3vw,38px)}.capsule-copy p{max-width:56ch;font-size:14px;line-height:1.6;margin:13px 0 0}.capsule-copy>div:last-child{display:flex;flex-direction:column;align-items:start;gap:8px}
-@media(max-width:700px){.capsule-projection{margin-top:24px}.capsule-copy{grid-template-columns:1fr;gap:18px;padding-block:22px 28px}.capsule-projection figcaption{font-size:9px}}
+@media(max-width:700px){.capsule-projection{margin-top:24px}.capsule-copy{grid-template-columns:1fr;gap:18px;padding-block:22px 28px}}
