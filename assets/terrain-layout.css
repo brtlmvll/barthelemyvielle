@@ -133,7 +133,7 @@ html{font-variant-emoji:text}
 @media(max-width:620px){.masses{padding-bottom:0!important}}
 
 /* Direction B (8/11, Claude): Archivo extended for display text */
-@font-face{font-family:"Archivo X";src:url("fonts/archivo-var.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Archivo X";src:url("fonts/archivo-var.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:block}
 :root{--display:"Archivo X","Helvetica Neue",Arial,sans-serif}
 #bar .bd b,#topnav a,#topnav button,.hb .tag,.m .lab,.sitebar .signature,.sitebar nav a,.terrain-cluster .card-caption>span:first-child,.project-hero h1,.project-top h1,h1{font-family:var(--display)!important;font-stretch:125%}
 #bar .bd b{font-size:15px;font-weight:800;letter-spacing:.01em}
@@ -215,3 +215,4 @@ html{font-variant-emoji:text}
 @media(max-width:700px){#home{grid-template-columns:minmax(0,1fr)!important}
   #home #topnav{gap:8px!important;letter-spacing:.02em!important;justify-content:space-between}
   #home #topnav a,#home #topnav button{font-size:10px!important;letter-spacing:.02em!important}}
+

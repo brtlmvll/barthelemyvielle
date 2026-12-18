@@ -4,7 +4,7 @@ const source=fs.readFileSync(path.resolve(__dirname,'../../assets/living-surface
 function node(){const classes=new Set(),styles=new Map(),events={};return {classes,styles,events,style:{setProperty:(k,v)=>styles.set(k,v)},classList:{add:k=>classes.add(k)},append(){},setAttribute(){},addEventListener:(k,fn)=>events[k]=fn};}
 const svg=node(),button=node(),card=node();let prepends=0,painted=0,wakes=0,observed=0;
 const host={...node(),dataset:{},querySelector:selector=>selector==='img'?null:svg,closest:()=>card,prepend:()=>prepends++};
-const c={document:{querySelectorAll:()=>[]},el:node,windows:[],seen:new WeakMap(),forms:[[],[],[]],observer:{observe:()=>observed++},applyColour(){},paint:w=>{if(!w.preserve)painted++;},performance:{now:()=>0},paused:false,reduced:{matches:false},finePointer:{matches:true},geometryDirty:false,wake:()=>wakes++,releaseMotion(){}};
+const c={document:{querySelectorAll:()=>[]},el:node,windows:[],seen:new WeakMap(),forms:[[],[],[]],observer:{observe:()=>observed++},sizeObserver:{observe(){}},applyColour(){},paint:w=>{if(!w.preserve)painted++;},performance:{now:()=>0},paused:false,reduced:{matches:false},finePointer:{matches:true},geometryDirty:false,wake:()=>wakes++,releaseMotion(){}};
 vm.createContext(c);vm.runInContext(source.slice(source.indexOf('function register('),source.indexOf('function pathData(')),c);
 const w=c.register(host,false,true);
 assert(w,'SVG-only Studies window must register');assert.equal(w.image,null);assert.equal(prepends,0,'Preserve original mask and SVG crop');assert.equal(painted,0);assert.equal(observed,1);assert(host.classes.has('v1-responsive-window'));
