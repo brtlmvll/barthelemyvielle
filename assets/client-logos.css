@@ -1,25 +1,22 @@
-/* Compact references in Information. Source marks keep their proportions. */
-#about .client-logos{margin:28px 0 24px;padding-top:20px;border-top:1px solid #333}
+/* Information references: aligned with the services grid after Claude review. */
+#about .client-logos{margin:40px 0 32px;padding:0;border:0}
 #about .client-logos__title{margin:0 0 18px;font-size:10px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:#888}
-#about .client-logos__list{display:grid;grid-template-columns:1.75fr .65fr 1fr 1.1fr .8fr 1.3fr;align-items:center;gap:24px;margin:0;padding:0;list-style:none}
-#about .client-logos__item{display:flex;align-items:center;justify-content:center;min-width:0;min-height:36px;padding:0}
-#about .client-logos__item:first-child{justify-content:flex-start}
-#about .client-logos__item:last-child{justify-content:flex-end}
-#about .client-logos__item img{display:block;width:auto;height:auto;max-width:100%;max-height:32px;object-fit:contain;filter:brightness(0) invert(1);opacity:.82}
-#about .client-logos__item--mfk img{width:205px}
-#about .client-logos__item--uexist img{height:30px}
-#about .client-logos__item--dsa img{width:76px}
-#about .client-logos__item--slot img{width:108px}
-#about .client-logos__item--trendt img{width:66px;filter:invert(1);mix-blend-mode:screen}
-#about .client-logos__item--koridor img{width:130px}
-@media(max-width:800px){
-  #about .client-logos__list{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 24px}
-  #about .client-logos__item:first-child,#about .client-logos__item:last-child{justify-content:center}
-  #about .client-logos__item--mfk img{width:180px}
-}
+#about .client-logos__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:28px 24px;margin:0;padding:0;list-style:none}
+#about .client-logos__item{display:flex;align-items:center;justify-content:flex-start;min-width:0;min-height:44px;padding:0}
+#about .client-logos__item img{display:block;width:auto;height:auto;max-width:100%;max-height:36px;object-fit:contain;filter:brightness(0) invert(1);opacity:.68}
+#about .client-logos__item--mfk img{width:184px}
+#about .client-logos__item--uexist img{height:34px}
+#about .client-logos__item--dsa img{width:94px}
+#about .client-logos__item--slot img{width:86px}
+#about .client-logos__item--trendt img{width:54px;filter:invert(1);mix-blend-mode:screen}
+#about .client-logos__item--koridor img{width:112px}
+#about .about>p.small{max-width:420px}
+@media(max-width:800px){#about .client-logos__item--mfk img{width:160px}}
 @media(max-width:480px){
-  #about .client-logos{margin:24px 0;padding-top:18px}
-  #about .client-logos__list{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
-  #about .client-logos__item{min-height:32px}
-  #about .client-logos__item--mfk img{width:160px}
+  #about .client-logos{margin:32px 0 28px}
+  #about .client-logos__list{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
+  #about .client-logos__item img{opacity:.74}
+  #about .client-logos__item--mfk img{width:168px}
+  #about .client-logos__item--dsa img{width:104px;max-height:43px}
+  #about .client-logos__item--trendt img{width:62px}
 }
