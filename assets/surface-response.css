@@ -1,0 +1,12 @@
+/* T14: animate the existing container, including SVG artwork. No crop/layout rules. */
+.v1-preserved-window.v1-responsive-window{transform:none!important;transform-origin:50% 58%;transition:transform 480ms cubic-bezier(.22,.75,.22,1)!important}
+.v1-preserved-window.v1-responsive-window.has-offset{transform:translate3d(var(--v1-x,0px),var(--v1-y,0px),0) rotate(var(--v1-angle,0deg)) scale(var(--v1-scale,1))!important}
+.v1-preserved-window.v1-responsive-window.is-hovered{transition-duration:180ms!important}
+.v1-preserved-window.v1-responsive-window.is-moving{will-change:transform}
+.motion-paused .v1-preserved-window.v1-responsive-window{transform:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){html .v1-preserved-window.v1-responsive-window{transform:none!important;transition:none!important}}
+/* Stonefield had no motion control. Keep the existing navigation and allow wrapping. */
+.stonefield-page .sitebar{flex-wrap:wrap;gap:12px 24px}
+.stonefield-page .motion-control{font:inherit;font-size:10px;min-height:44px;padding:0;border:0;background:transparent;color:inherit;cursor:pointer;white-space:nowrap}
+.stonefield-page .motion-control:focus-visible{outline:1px solid currentColor;outline-offset:4px}
+@media(max-width:620px){.stonefield-page .sitebar nav{order:2;flex-basis:100%;justify-content:space-between}.stonefield-page .motion-control{margin-left:auto}}
