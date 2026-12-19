@@ -61,3 +61,7 @@ Passe autonome demandée par Bart après relecture MASTER : galerie continue des
 ## T34 · direction web des lodges
 
 Refonte de la mise en scène de la page masquée : ouverture paysage, chapitres visuels, six recadrages, signe et pictogrammes SVG, applications d’identité natives. Architecture, quatre sources photo et exclusion des index conservées. Branche codex/t34-lodges-art-direction.
+
+## T35 · architecture récente et scènes habitées des lodges
+
+Demande actuelle de Bart : sélectionner les récents et les intégrer à la page masquée. Architecture38 et master47 découpé en deux images ; portraits refusés exclus, titre de travail et statut non réalisé conservés. Branche codex/t35-lodges-recent-scenes.

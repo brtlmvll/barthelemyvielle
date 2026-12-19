@@ -7,117 +7,117 @@
   "visibility": "unlisted",
   "description": "A hospitality study in the Pyrenees: three secluded lodges, inward-looking courtyards and private baths. Spatial concept, materials and visual identity.",
   "hero": {
-    "file": "exterior.webp",
-    "width": 1672,
-    "height": 941,
-    "alt": "Three low stone lodges spaced across a rocky, wooded hillside; each has its own enclosed courtyard."
+    "file": "exterior-38.webp",
+    "width": 1586,
+    "height": 992,
+    "alt": "Three low lodges widely spaced in a rocky Pyrenean landscape."
   },
   "patio": {
-    "file": "patio.webp",
-    "width": 1584,
-    "height": 993,
-    "alt": "An enclosed courtyard with a square opening to the sky, deep timber eaves and a stone island; separate doors lead to the baths and living space."
+    "file": "architecture-38.webp",
+    "width": 1585,
+    "height": 992,
+    "alt": "The compact living room opening onto the small inner courtyard, with baths across the threshold."
   },
   "living": {
-    "file": "living.webp",
-    "width": 1586,
-    "height": 992,
-    "alt": "A compact living room with linen seating, a raw timber table, a reclaimed chair and a view across open ground."
+    "file": "exchange-47.webp",
+    "width": 1254,
+    "height": 627,
+    "alt": "Two guests in a quiet exchange beside the lodge courtyard; worn carved timber behind them."
   },
   "baths": {
-    "file": "baths.webp",
-    "width": 1586,
-    "height": 992,
-    "alt": "Two enclosed rooms: a steamy hammam and a mineral sauna with timber seats, beside a shower alcove."
+    "file": "hammam-frontal-48.webp",
+    "width": 1254,
+    "height": 627,
+    "alt": "Frontal study of the small private hammam, with a guest seen from behind settling onto a stone bench."
   },
   "crops": [
     {
       "id": "eaves",
       "source": "patio",
       "box": [
-        880,
-        80,
-        480,
-        640
+        850,
+        120,
+        680,
+        530
       ],
-      "caption": "Timber, shade and the edge of the sky."
+      "caption": "Timber holds the threshold."
     },
     {
       "id": "water",
       "source": "patio",
       "box": [
-        400,
-        680,
-        780,
-        270
+        350,
+        550,
+        500,
+        400
       ],
-      "caption": "A stone island, traced by water."
+      "caption": "Shallow stone steps, between two rooms."
     },
     {
       "id": "steam",
       "source": "baths",
       "box": [
-        350,
-        110,
-        550,
-        690
+        0,
+        0,
+        1254,
+        627
       ],
-      "caption": "Glass between two climates."
+      "caption": "Daylight through glass and vapour."
     },
     {
       "id": "thumbnail",
-      "source": "patio",
+      "source": "hero",
       "box": [
-        120,
-        17,
-        1464,
-        976
+        0,
+        80,
+        1586,
+        833
       ],
       "caption": "en creux — Lodges & baths"
     },
     {
       "id": "hammam-room",
-      "source": "baths",
+      "source": "opening",
       "box": [
-        35,
-        155,
-        620,
-        735
+        0,
+        0,
+        1254,
+        627
       ],
-      "caption": "Wet heat / mineral steps and overhead daylight."
+      "caption": "A glazed opening / alternative spatial study."
     },
     {
       "id": "sauna-room",
-      "source": "baths",
+      "source": "sauna",
       "box": [
-        690,
-        185,
-        450,
-        670
+        280,
+        80,
+        1110,
+        850
       ],
       "caption": "Dry heat / timber at the points of contact."
     },
     {
       "id": "living-touch",
-      "source": "living",
+      "source": "patio",
       "box": [
-        690,
-        525,
+        620,
+        600,
         850,
-        450
+        375
       ],
-      "caption": "Recovered timber, wool and linen."
+      "caption": "Recovered timber and flax."
     },
     {
       "id": "living-screen",
-      "source": "living",
+      "source": "patio",
       "box": [
-        360,
-        85,
-        455,
-        630
+        930,
+        200,
+        600,
+        430
       ],
-      "caption": "A screen between sleeping and living."
+      "caption": "The sleeping alcove, one step away."
     }
   ],
   "spatial_sequence": {
@@ -142,24 +142,43 @@
     ]
   },
   "share_image": {
-    "file": "share-patio.jpg",
+    "file": "share-exterior-35.jpg",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg",
-    "alt": "En creux — a private courtyard linking the baths and living space.",
-    "source": "patio",
+    "alt": "En creux — three secluded lodges in the Pyrenees.",
+    "source": "hero",
     "source_box": [
-      12,
-      30,
-      1560,
-      819
+      0,
+      80,
+      1586,
+      833
     ],
-    "method": "Deterministic crop and downsample of the existing patio master; no generative alteration."
+    "method": "Mechanical crop and downsample of the exterior38 master."
   },
   "page_direction": {
-    "version": "T34",
-    "intent": "An immersive architectural portfolio story, with a large landscape opening, Chinese courtyard as the signature image, private baths as a full visual chapter, purposeful source crops and an architectural SVG identity.",
+    "version": "T35",
+    "intent": "An editorial sequence of landscape, compact architecture, private heat and lived moments. Spatial bases38, two crops47 and two bath studies48. Rejected portraits excluded.",
     "name_status": "working_title",
-    "new_ai_images": 0
+    "new_ai_images": 2,
+    "new_ai_image_scope": "Masters47 and48, each mechanically split into two photographs.48 required one unsuccessful output-filter attempt before the delivered master."
+  },
+  "sauna": {
+    "file": "sauna-38.webp",
+    "width": 1586,
+    "height": 992,
+    "alt": "A separate mineral sauna, with timber seats, a low ceiling and high daylight opening."
+  },
+  "fresh": {
+    "file": "fresh-air-47.webp",
+    "width": 1254,
+    "height": 627,
+    "alt": "A woman pauses at the small courtyard threshold, one forearm resting on the stone ledge."
+  },
+  "opening": {
+    "file": "opening-48.webp",
+    "width": 1254,
+    "height": 627,
+    "alt": "An alternative glazed opening from the hammam to a small rocky garden, with a guest reaching for a bowl."
   }
 }

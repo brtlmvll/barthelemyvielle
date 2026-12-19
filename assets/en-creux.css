@@ -21,3 +21,11 @@
 /* Keep the three lodges visible; typography never covers a dwelling. */
 @media(max-width:600px){.hero-photo{aspect-ratio:1672/941}.hero-heading{top:16px}.hero-kicker{display:none}h1{font-size:clamp(43px,12vw,70px)}.chapter-head,.baths .chapter-head{grid-template-columns:1fr;gap:18px}.chapter-head .eyebrow{grid-column:auto}.chapter-head h2,.baths .chapter-head h2{font-size:37px;max-width:16ch}.chapter-head>p:last-child{font-size:11px;max-width:35ch;margin-top:3px}.identity-top{grid-template-columns:1fr 1fr}.identity-top .eyebrow{grid-column:1/-1}}
 @media(max-width:600px){.hero-heading{left:auto;right:var(--gutter)}}
+
+/* T35: complete landscape and restrained editorial frames. */
+.project-hero{height:auto;min-height:0}.hero-photo{aspect-ratio:1586/992}.hero-photo img{object-fit:contain;object-position:center}.water-detail .image-frame{overflow:hidden}.water-detail figcaption{max-width:38ch}
+@media(max-width:600px){.hero-photo{aspect-ratio:1586/992}.hero-photo img{object-position:center}.courtyard-edit{display:block}.eaves-detail{width:62%;max-width:330px}.water-detail{padding-top:36px;width:100%}.water-detail .detail-heading{margin-bottom:20px}}
+
+/* T35: varied image scales, with quiet space between chapters. */
+.courtyard-edit{grid-template-columns:1fr 2.3fr;gap:8vw;padding:65px var(--gutter) 110px;align-items:start}.eaves-detail{max-width:290px}.water-detail{padding-top:110px}.water-detail .detail-heading{margin-bottom:30px;max-width:8ch}.water-detail .detail-note{max-width:40ch}.bath-edit{grid-template-columns:1.55fr 1fr;gap:8%;padding:75px var(--gutter) 0}.steam-detail{max-width:none}.dry-detail{padding-top:120px}
+@media(max-width:600px){.courtyard-edit{display:block;padding:40px var(--gutter) 55px}.eaves-detail{width:62%;max-width:330px}.water-detail{padding-top:36px;width:100%}.water-detail .detail-heading{margin-bottom:22px}.bath-edit{display:block;padding:40px var(--gutter) 0}.steam-detail{width:100%;margin-bottom:38px}.dry-detail{padding-top:0;width:78%;margin-left:auto}.dry-detail .photo-button,.dry-detail figcaption{width:100%}.dry-detail .detail-heading{margin-left:0}}
