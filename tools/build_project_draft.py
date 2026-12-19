@@ -47,8 +47,11 @@ share = data['share_image']
 gallery = [dict(src=base+data[key]['file'], alt=data[key]['alt'], caption=caption) for key,caption in [
     ('hero','01 — Three lodges in the landscape.'),
     ('patio','02 — The entrance courtyard.'),
-    ('living','03 — The living room.'),
-    ('baths','04 — The private baths.')
+    ('living','03 — A quiet exchange at the courtyard.'),
+    ('baths','04 — The private hammam.'),
+    ('sauna','05 — The separate sauna.'),
+    ('fresh','06 — A pause in the open air.'),
+    ('opening','07 — A glazed opening / alternative study.')
 ]]
 gallery_json = json.dumps(gallery, ensure_ascii=False).replace('<', '\\u003c')
 zone_keys = {'01':'baths', '02':'patio', '03':'living'}
@@ -77,8 +80,8 @@ page = f'''<!doctype html>
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/en-creux.css?v=t34-1">
-<script src="../assets/en-creux.js?v=t34-1" defer></script>
+<link rel="stylesheet" href="../assets/en-creux.css?v=t35-1">
+<script src="../assets/en-creux.js?v=t35-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -91,11 +94,11 @@ page = f'''<!doctype html>
 </section>
 <nav class="chapter-nav" aria-label="Project chapters"><a href="#courtyard">{icon('courtyard')}<span><small>01</small> Courtyard</span></a><a href="#baths">{icon('baths')}<span><small>02</small> Baths</span></a><a href="#living">{icon('living')}<span><small>03</small> Living</span></a><a href="#identity" class="identity-nav">{sign}<span><small>04</small> Identity</span></a></nav>
 <section class="intro"><p class="eyebrow">A hospitality study</p><div><h2>The landscape stays open.<br>The lodge turns inward.</h2><div class="intro-bottom"><p>Three low lodges take separate positions in the slope. Inside each, a small courtyard connects the living space and private baths. Stone, shadow and a square of sky hold the place together.</p><span class="intro-stamp">{sign}<span>SPATIAL CONCEPT<br>MATERIALS<br>VISUAL IDENTITY</span></span></div></div></section>
-<section class="courtyard" id="courtyard" aria-labelledby="courtyard-title"><div class="chapter-head"><p class="eyebrow">01 / The threshold</p><h2 id="courtyard-title">A room<br>without a roof.</h2><p>Enter through the courtyard.<br>Baths to one side.<br>Living to the other.</p></div><div class="court-main">{figure('patio','01 — The courtyard. One lodge, two private worlds.')}</div>
-<div class="courtyard-edit"><div class="eaves-detail">{crop('eaves')}</div><div class="water-detail"><p class="detail-heading">Open sky.<br>Deep shade.</p>{crop('water')}<p class="detail-note">A stone island, a narrow water line, a place to sit. The courtyard is a threshold to inhabit.</p></div></div>
+<section class="courtyard" id="courtyard" aria-labelledby="courtyard-title"><div class="chapter-head"><p class="eyebrow">01 / The threshold</p><h2 id="courtyard-title">A room<br>without a roof.</h2><p>Enter through the courtyard.<br>Baths to one side.<br>Living to the other.</p></div><div class="court-main">{figure('patio','01 — The courtyard, seen from the living room.')}</div>
+<div class="courtyard-edit"><div class="eaves-detail">{crop('eaves')}</div><div class="water-detail"><p class="detail-heading">Open sky.<br>Deep shade.</p>{figure('fresh','A pause in the open air.')}<p class="detail-note">A small patch of open sky, a stone ledge, a climbing stem. The courtyard is a threshold to inhabit.</p></div></div>
 <details class="spatial-fold"><summary><span>How the lodge connects</span><span class="fold-label">Spatial study</span></summary>{sequence}</details></section>
-<section class="baths" id="baths" aria-labelledby="baths-title"><div class="chapter-head"><p class="eyebrow">02 / Private baths</p><h2 id="baths-title">The bathhouse,<br>inside the lodge.</h2><p>Hammam. Sauna. Shower.<br>Two enclosed climates.<br>Connected through glass.</p></div><div class="bath-main">{figure('baths','02 — The private bath suite. Wet heat, dry heat and a shower threshold.')}</div><div class="bath-edit"><div class="steam-detail">{crop('hammam-room')}</div><div class="dry-detail"><p class="detail-heading">Light above.<br>Heat within.</p>{crop('sauna-room')}<p class="detail-note">Stone carries the room. Timber meets the body. The steam stays in the hammam.</p></div></div></section>
-<section class="living" id="living" aria-labelledby="living-title"><div class="chapter-head"><p class="eyebrow">03 / Living &amp; sleeping</p><h2 id="living-title">Less to look at.<br>More to feel.</h2><p>A heavy table. A worn chair.<br>Linen, wool and stone.<br>The landscape beyond.</p></div><div class="living-main">{figure('living','03 — The living room, facing open ground.')}</div><div class="living-edit"><div class="living-touch">{crop('living-touch')}</div><div class="living-screen">{crop('living-screen')}</div></div></section>
+<section class="baths" id="baths" aria-labelledby="baths-title"><div class="chapter-head"><p class="eyebrow">02 / Private baths</p><h2 id="baths-title">The bathhouse,<br>inside the lodge.</h2><p>Hammam. Sauna. Shower.<br>Separate rooms.<br>One private sequence.</p></div><div class="bath-main">{figure('baths','02 — The private hammam. A frontal spatial study.')}</div><div class="bath-edit"><div class="steam-detail">{crop('hammam-room')}</div><div class="dry-detail"><p class="detail-heading">Light above.<br>Heat within.</p>{crop('sauna-room')}<p class="detail-note">Stone carries the room. Timber meets the body. The steam stays in the hammam.</p></div></div></section>
+<section class="living" id="living" aria-labelledby="living-title"><div class="chapter-head"><p class="eyebrow">03 / Living &amp; sleeping</p><h2 id="living-title">Less to look at.<br>More to feel.</h2><p>A quiet exchange.<br>Recovered timber, flax and stone.<br>The courtyard beside you.</p></div><div class="living-main">{figure('living','03 — The living room, beside the courtyard.')}</div><div class="living-edit"><div class="living-touch">{crop('living-touch')}</div><div class="living-screen">{crop('living-screen')}</div></div></section>
 <section class="identity" id="identity" aria-labelledby="identity-title"><div class="identity-top"><p class="eyebrow">04 / Identity study</p><h2 id="identity-title">A place.<br>A trace.</h2><p>The open square, the inner stone.<br>An identity drawn from the courtyard.</p></div><div class="brand-field"><div class="brand-lockup">{sign}<p class="wordmark">en creux</p><p class="brand-description">LODGES &amp; BATHS — PYRENEES</p></div><div class="brand-objects"><div class="door-sign">{sign}<span class="room-number">01</span><span>EN CREUX<br>PRIVATE LODGE</span></div><div class="arrival-card"><span class="card-head">en creux</span><div class="card-frame">{sign}</div><span class="card-foot">A PATCH OF SKY<br>FOR EACH.</span></div></div><div class="brand-caption"><span>Identity / working study</span><span>Mark, wayfinding &amp; printed matter</span></div></div><div class="icon-line"><span>A shared geometry.</span><div>{icon('courtyard')}<span>Courtyard</span></div><div>{icon('baths')}<span>Baths</span></div><div>{icon('living')}<span>Living</span></div><a href="../assets/en-creux/identity.svg" target="_blank" rel="noopener">SVG identity ↗</a></div></section>
 <footer class="project-end"><div><p class="end-kicker">A study by Barthélémy Vielle / CLVSTR</p><a class="project-contact" href="mailto:barthelemy.vielle@gmail.com">Let’s make a place. <span aria-hidden="true">↗</span></a></div><div class="end-bottom"><p>Independent hospitality study — unbuilt.<br>Concept visualisations. En creux is a working title.</p><a href="studies.html">Back to Studies ↗</a><a href="#content">Back to top ↑</a></div></footer>
 </main>
@@ -109,5 +112,6 @@ target.parent.mkdir(exist_ok=True)
 target.write_text(page)
 thumb = next(c for c in data['crops'] if c['id'] == 'thumbnail')
 x,y,w,h = thumb['box']
-(ROOT/'assets/en-creux/thumbnail.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}" role="img" aria-label="En creux courtyard thumbnail"><image href="patio.webp" width="1584" height="993"/></svg>\n')
+thumb_source=data[thumb["source"]]
+(ROOT/'assets/en-creux/thumbnail.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}" role="img" aria-label="En creux landscape thumbnail"><image href="{thumb_source["file"]}" width="{thumb_source["width"]}" height="{thumb_source["height"]}"/></svg>\n')
 print('Built one unlisted draft:', target.relative_to(ROOT))
