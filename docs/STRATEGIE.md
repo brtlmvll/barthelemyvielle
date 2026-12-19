@@ -70,3 +70,8 @@ Demande actuelle de Bart : sélectionner les récents et les intégrer à la pag
 ## T36 · lodges plein cadre
 
 Correction demandée par Bart : flux photographique dense, crops paysage/portrait, texte compact et étude spatiale/identité dans un volet. Sources38/47/48 conservées ; aucune génération IA. Branche codex/t36-lodges-fullbleed-flow.
+
+
+## T37 · patio visible et trois vues complémentaires
+
+Bart demande plus d’images et une planche de trois vues, puis signale le patio absent. Vue49 dédiée et trois découpes natives intégrées, architecture et scènes précédentes conservées ; dix sources dans le lecteur. Branche codex/t37-lodges-dedicated-courtyard.
