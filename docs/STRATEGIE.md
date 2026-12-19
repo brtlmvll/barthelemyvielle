@@ -53,3 +53,7 @@ Bart demande le recentrage Work / Studies / Information et le retrait de Stonefi
 
 Demande explicite de Bart dans GC CLONE : commencer un projet masqué sur le site. Page dédiée `/projects/en-creux.html`, nom de travail et statut d’étude non réalisée. Absente des index Work / Studies, du catalogue public et du sitemap ; noindex dans la page et les en-têtes. Branche `codex/t31-lodges-unlisted`, livraison et aperçu distincts de la production. Source : `assets/project-drafts/en-creux.json` ; génération ciblée : `python3 tools/build_projects.py --draft en-creux`. Aucun autre projet ou prototype remplacé.
 
+## T32 · affiner la page des lodges
+
+Passe autonome demandée par Bart après relecture MASTER : galerie continue des quatre vues, schéma de relations spatiales d’un lodge, texte allégé, lien de contact et corrections de cadres/mobile. Images, nom de travail, exclusion des index et source dédiée conservés. Branche `codex/t32-lodges-gallery-sequence`. Le schéma reste une étude de principe ; pas de nouvelle génération IA.
+

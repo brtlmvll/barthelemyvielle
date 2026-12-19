@@ -6,14 +6,95 @@
   "working_title": true,
   "visibility": "unlisted",
   "description": "A hospitality study in the Pyrenees: three secluded lodges, inward-looking courtyards and private baths. Spatial concept, materials and visual identity.",
-  "hero": {"file":"exterior.webp","width":1672,"height":941,"alt":"Three low stone lodges spaced across a rocky, wooded hillside; each has its own enclosed courtyard."},
-  "patio": {"file":"patio.webp","width":1584,"height":993,"alt":"An enclosed courtyard with a square opening to the sky, deep timber eaves and a stone island; separate doors lead to the baths and living space."},
-  "living": {"file":"living.webp","width":1586,"height":992,"alt":"A compact living room with linen seating, a raw timber table, a reclaimed chair and a view across open ground."},
-  "baths": {"file":"baths.webp","width":1586,"height":992,"alt":"Two enclosed rooms: a steamy hammam and a mineral sauna with timber seats, beside a shower alcove."},
+  "hero": {
+    "file": "exterior.webp",
+    "width": 1672,
+    "height": 941,
+    "alt": "Three low stone lodges spaced across a rocky, wooded hillside; each has its own enclosed courtyard."
+  },
+  "patio": {
+    "file": "patio.webp",
+    "width": 1584,
+    "height": 993,
+    "alt": "An enclosed courtyard with a square opening to the sky, deep timber eaves and a stone island; separate doors lead to the baths and living space."
+  },
+  "living": {
+    "file": "living.webp",
+    "width": 1586,
+    "height": 992,
+    "alt": "A compact living room with linen seating, a raw timber table, a reclaimed chair and a view across open ground."
+  },
+  "baths": {
+    "file": "baths.webp",
+    "width": 1586,
+    "height": 992,
+    "alt": "Two enclosed rooms: a steamy hammam and a mineral sauna with timber seats, beside a shower alcove."
+  },
   "crops": [
-    {"id":"eaves","source":"patio","box":[880,80,480,640],"caption":"Timber, shade and the edge of the sky."},
-    {"id":"water","source":"patio","box":[400,680,780,270],"caption":"A stone island, traced by water."},
-    {"id":"steam","source":"baths","box":[350,110,550,690],"caption":"Glass between two climates."},
-    {"id":"thumbnail","source":"patio","box":[120,17,1464,976],"caption":"en creux — Lodges & baths"}
-  ]
+    {
+      "id": "eaves",
+      "source": "patio",
+      "box": [
+        880,
+        80,
+        480,
+        640
+      ],
+      "caption": "Timber, shade and the edge of the sky."
+    },
+    {
+      "id": "water",
+      "source": "patio",
+      "box": [
+        400,
+        680,
+        780,
+        270
+      ],
+      "caption": "A stone island, traced by water."
+    },
+    {
+      "id": "steam",
+      "source": "baths",
+      "box": [
+        350,
+        110,
+        550,
+        690
+      ],
+      "caption": "Glass between two climates."
+    },
+    {
+      "id": "thumbnail",
+      "source": "patio",
+      "box": [
+        120,
+        17,
+        1464,
+        976
+      ],
+      "caption": "en creux — Lodges & baths"
+    }
+  ],
+  "spatial_sequence": {
+    "scope": "One lodge, schematic",
+    "basis": "Current bar programme: private baths left, entrance courtyard centre, living right. Diagram of relationships, not a measured reconstruction of the renders.",
+    "zones": [
+      {
+        "number": "01",
+        "name": "Private baths",
+        "detail": "Hammam / sauna / shower"
+      },
+      {
+        "number": "02",
+        "name": "Courtyard",
+        "detail": "Arrival / open sky"
+      },
+      {
+        "number": "03",
+        "name": "Living",
+        "detail": "Lounge / sleeping"
+      }
+    ]
+  }
 }
