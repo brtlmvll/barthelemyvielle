@@ -157,19 +157,12 @@
     "method": "Mechanical crop and downsample of the exterior38 master."
   },
   "page_direction": {
-    "version": "T36",
-    "intent": "Dense full-bleed photographic flow; landscape and portrait crops, minimal text, optional spatial and identity study. Existing sources38/47/48 retained.",
+    "version": "T37",
+    "intent": "Dedicated courtyard49 shown in full, connected living38 and human moment47 beside it. New bath49 and living49 complement the earlier sources, not a collage image on the page.",
     "name_status": "working_title",
-    "new_ai_images": 0,
-    "css_crops": {
-      "hero": "2.2:1, 50% 80%; mobile 1.25:1, 32% 80%",
-      "architecture": "2:1; mobile 1.25:1",
-      "hammam": "3:2 pair crop, 36% 50%; mobile 1.45:1",
-      "fresh": "portrait, 20% 50%",
-      "opening": "2:1",
-      "exchange": "2:1",
-      "sauna": "portrait, 60% 50%"
-    }
+    "new_ai_images": 1,
+    "native_crops": 3,
+    "review": "134 retrieved visuals scanned in contact sheets, five key references inspected full-size, latest personalized MJ grids rechecked. This does not certify every historical output or measured continuity."
   },
   "sauna": {
     "file": "sauna-38.webp",
@@ -188,5 +181,23 @@
     "width": 1254,
     "height": 627,
     "alt": "An alternative glazed opening from the hammam to a small rocky garden, with a guest reaching for a bowl."
+  },
+  "courtyard": {
+    "file": "49a-patio.webp",
+    "width": 768,
+    "height": 1024,
+    "alt": "Dedicated view of the small entrance courtyard, with deep stepped eaves, open sky, perimeter seats, a shallow rain channel and entrances to both wings."
+  },
+  "baths49": {
+    "file": "49b-hammam.webp",
+    "width": 766,
+    "height": 509,
+    "alt": "A guest resting naturally inside the compact private glazed hammam, with broad stone seats and steam."
+  },
+  "living49": {
+    "file": "49c-logement.webp",
+    "width": 766,
+    "height": 510,
+    "alt": "The couple in the low living room, with the courtyard and worn oak structure visible behind them."
   }
 }

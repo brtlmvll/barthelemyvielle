@@ -45,16 +45,19 @@ def crop(identifier):
 hero = data['hero']
 share = data['share_image']
 gallery = [dict(src=base+data[key]['file'], alt=data[key]['alt'], caption=caption) for key,caption in [
-    ('hero','01 — Three lodges in the landscape.'),
-    ('patio','02 — The entrance courtyard.'),
-    ('living','03 — A quiet exchange at the courtyard.'),
-    ('baths','04 — The private hammam.'),
-    ('sauna','05 — The separate sauna.'),
-    ('fresh','06 — A pause in the open air.'),
-    ('opening','07 — A glazed opening / alternative study.')
+    ('hero','Three lodges in the landscape.'),
+    ('courtyard','The entrance courtyard / dedicated view.'),
+    ('baths49','Resting in the private hammam.'),
+    ('living49','Living beside the courtyard.'),
+    ('patio','The entrance courtyard.'),
+    ('living','A quiet exchange at the courtyard.'),
+    ('baths','The private hammam.'),
+    ('sauna','The separate sauna.'),
+    ('fresh','A pause in the open air.'),
+    ('opening','A glazed opening / alternative study.')
 ]]
 gallery_json = json.dumps(gallery, ensure_ascii=False).replace('<', '\\u003c')
-zone_keys = {'01':'baths', '02':'patio', '03':'living'}
+zone_keys = {'01':'baths', '02':'courtyard', '03':'living'}
 zone_legend = ''
 for zone in data['spatial_sequence']['zones']:
     im = data[zone_keys[zone['number']]]
@@ -80,8 +83,8 @@ page = f'''<!doctype html>
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/en-creux.css?v=t36-1">
-<script src="../assets/en-creux.js?v=t36-1" defer></script>
+<link rel="stylesheet" href="../assets/en-creux.css?v=t37-1">
+<script src="../assets/en-creux.js?v=t37-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -91,9 +94,10 @@ page = f'''<!doctype html>
 <button class="hero-photo photo-button" type="button" data-full="{base+hero['file']}" data-alt="{esc(hero['alt'])}" data-caption="Three lodges in an open landscape." aria-label="Enlarge the landscape view"><img src="{base+hero['file']}" width="{hero['width']}" height="{hero['height']}" alt="{esc(hero['alt'])}" fetchpriority="high" decoding="async"></button>
 </section>
 <div class="project-line"><h1 id="project-title">en creux</h1><p>Three secluded lodges. A courtyard and private baths for each.</p><nav aria-label="Project chapters"><a href="#courtyard">Courtyard</a><a href="#baths">Baths</a><a href="#living">Living</a><a href="#identity">Study</a></nav></div>
-<section class="image-run" id="courtyard" aria-label="Courtyard and living space"><div class="wide architecture">{figure('patio','Living around the courtyard.')}</div></section>
-<section class="image-run" id="baths" aria-label="Private baths and open air"><div class="image-pair heat-air"><div class="hammam">{figure('baths','The private hammam.')}</div><div class="open-air">{figure('fresh','A pause in the open air.')}</div></div><div class="wide opening">{figure('opening','A glazed opening / alternative spatial study.')}</div></section>
-<section class="image-run" id="living" aria-label="Living and material details"><div class="wide exchange">{figure('living','A quiet exchange beside the courtyard.')}</div><div class="image-pair material-pair"><div class="sauna">{figure('sauna','Separate sauna / dry heat.')}</div><div class="material">{crop('living-touch')}</div></div></section>
+<section class="image-run" id="courtyard" aria-label="The entrance courtyard"><div class="courtyard-sequence"><div class="patio-dedicated">{figure('courtyard','The entrance courtyard / open sky, sheltered edges.')}</div><div class="courtyard-side"><div class="court-architecture">{figure('patio','Living around the courtyard.')}</div><div class="court-moment">{figure('fresh','A pause at the courtyard threshold.')}</div></div></div></section>
+<section class="image-run" aria-label="A moment beside the courtyard"><div class="wide exchange">{figure('living','A quiet exchange beside the courtyard.')}</div></section>
+<section class="image-run" id="baths" aria-label="Private baths and open air"><div class="image-pair heat-air"><div class="hammam">{figure('baths49','Resting in the private hammam.')}</div><div class="sauna">{figure('sauna','Separate sauna / dry heat.')}</div></div><div class="wide opening">{figure('opening','A glazed opening / alternative spatial study.')}</div></section>
+<section class="image-run" id="living" aria-label="Living and material details"><div class="image-pair material-pair"><div class="living-scene">{figure('living49','The courtyard, from the living room.')}</div><div class="material">{crop('living-touch')}</div></div></section>
 <details class="study-fold" id="identity"><summary><span>Spatial concept &amp; identity</span><span class="fold-label">Open study +</span></summary>
 <div class="study-content">{sequence}
 <section class="identity" aria-labelledby="identity-title"><div class="identity-top"><h2 id="identity-title">An open square.<br>An inner stone.</h2><p>An identity drawn from the courtyard.<br>En creux is a working title.</p></div><div class="brand-field"><div class="brand-lockup">{sign}<p class="wordmark">en creux</p><p class="brand-description">Lodges &amp; baths — Pyrenees</p></div><div class="brand-objects"><div class="door-sign">{sign}<span class="room-number">01</span><span>EN CREUX<br>PRIVATE LODGE</span></div><div class="arrival-card"><span class="card-head">en creux</span><div class="card-frame">{sign}</div><span class="card-foot">A PATCH OF SKY<br>FOR EACH.</span></div></div><div class="brand-caption"><span>Identity / working study</span><span>Mark, wayfinding &amp; printed matter</span></div></div><div class="icon-line"><div>{icon('courtyard')}<span>Courtyard</span></div><div>{icon('baths')}<span>Baths</span></div><div>{icon('living')}<span>Living</span></div><a href="../assets/en-creux/identity.svg" target="_blank" rel="noopener">SVG identity</a></div></section></div></details>
