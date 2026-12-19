@@ -49,3 +49,7 @@ Statut : `à faire` tant que Bart n'a pas validé le chantier. Les décisions ou
 
 Bart demande le recentrage Work / Studies / Information et le retrait de Stonefield du parcours public. Le T9 historique ci-dessus ne vaut pas instruction de réintroduire cette rubrique. Les médias et sources d’archive restent conservés. La V2 physique est arrêtée ; les contours V1 et les liens directs sont la référence. La porte Les pièces est autorisée en production, avec les quatre correctifs et des mouvements légers. Le refus des arrondis corrige leur substitution technique : conserver les tracés, pas les remplacer par des boîtes à coins ronds.
 
+## T31 · page masquée des lodges (19 décembre 2026)
+
+Demande explicite de Bart dans GC CLONE : commencer un projet masqué sur le site. Page dédiée `/projects/en-creux.html`, nom de travail et statut d’étude non réalisée. Absente des index Work / Studies, du catalogue public et du sitemap ; noindex dans la page et les en-têtes. Branche `codex/t31-lodges-unlisted`, livraison et aperçu distincts de la production. Source : `assets/project-drafts/en-creux.json` ; génération ciblée : `python3 tools/build_projects.py --draft en-creux`. Aucun autre projet ou prototype remplacé.
+

@@ -1,5 +1,11 @@
 """Build standalone project pages from the existing portfolio and local asset manifest."""
 from pathlib import Path
+import sys, runpy
+# Unlisted drafts have their own source and preserve the curated public pages.
+if len(sys.argv) == 3 and sys.argv[1] == '--draft':
+ sys.argv = [str(Path(__file__).with_name('build_project_draft.py')), sys.argv[2]]
+ runpy.run_path(sys.argv[0], run_name='__main__')
+ raise SystemExit
 import json,re,html,unicodedata,subprocess
 R=Path(__file__).resolve().parents[1]; S=(R/'main.html').read_text(); D=json.JSONDecoder()
 def extract(name):return D.raw_decode(S.split('var '+name+'=',1)[1].lstrip())[0]

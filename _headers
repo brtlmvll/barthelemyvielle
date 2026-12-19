@@ -13,3 +13,13 @@
   Cache-Control: no-store
 /gc-shift/*
   Cache-Control: no-cache
+
+# Unlisted hospitality concept. No links from the public indices.
+/projects/en-creux
+  X-Robots-Tag: noindex, nofollow, noarchive, noimageindex
+/projects/en-creux.html
+  X-Robots-Tag: noindex, nofollow, noarchive, noimageindex
+/assets/en-creux/*
+  X-Robots-Tag: noindex, noimageindex
+/assets/project-drafts/*
+  X-Robots-Tag: noindex, nofollow, noarchive
