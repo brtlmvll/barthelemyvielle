@@ -96,5 +96,20 @@
         "detail": "Lounge / sleeping"
       }
     ]
+  },
+  "share_image": {
+    "file": "share-patio.jpg",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg",
+    "alt": "En creux — a private courtyard linking the baths and living space.",
+    "source": "patio",
+    "source_box": [
+      12,
+      30,
+      1560,
+      819
+    ],
+    "method": "Deterministic crop and downsample of the existing patio master; no generative alteration."
   }
 }
