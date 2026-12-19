@@ -57,3 +57,7 @@ Demande explicite de Bart dans GC CLONE : commencer un projet masqué sur le sit
 
 Passe autonome demandée par Bart après relecture MASTER : galerie continue des quatre vues, schéma de relations spatiales d’un lodge, texte allégé, lien de contact et corrections de cadres/mobile. Images, nom de travail, exclusion des index et source dédiée conservés. Branche `codex/t32-lodges-gallery-sequence`. Le schéma reste une étude de principe ; pas de nouvelle génération IA.
 
+
+## T34 · direction web des lodges
+
+Refonte de la mise en scène de la page masquée : ouverture paysage, chapitres visuels, six recadrages, signe et pictogrammes SVG, applications d’identité natives. Architecture, quatre sources photo et exclusion des index conservées. Branche codex/t34-lodges-art-direction.
