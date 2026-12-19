@@ -35,6 +35,7 @@ def crop(identifier):
 
 
 hero = data['hero']
+share = data['share_image']
 gallery = [dict(src=base+data[key]['file'], alt=data[key]['alt'], caption=caption) for key,caption in [
     ('hero','01 — Three lodges in the landscape.'),
     ('patio','02 — The entrance courtyard.'),
@@ -59,8 +60,12 @@ page = f'''<!doctype html>
 <link rel="canonical" href="https://barthelemyvielle.com/projects/en-creux.html">
 <meta property="og:title" content="En creux — Lodges &amp; baths">
 <meta property="og:description" content="An unbuilt hospitality concept by Barthélémy Vielle / CLVSTR.">
-<meta property="og:image" content="https://barthelemyvielle.com/assets/en-creux/patio.webp">
-<meta property="og:image:width" content="1584"><meta property="og:image:height" content="993">
+<meta property="og:image" content="https://barthelemyvielle.com/assets/en-creux/{esc(share['file'])}">
+<meta property="og:image:width" content="{share['width']}"><meta property="og:image:height" content="{share['height']}">
+<meta property="og:image:type" content="{esc(share['type'])}">
+<meta property="og:image:alt" content="{esc(share['alt'])}">
+<meta name="twitter:image" content="https://barthelemyvielle.com/assets/en-creux/{esc(share['file'])}">
+<meta name="twitter:image:alt" content="{esc(share['alt'])}">
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
