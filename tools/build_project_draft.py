@@ -16,7 +16,15 @@ data = json.loads((ROOT / 'assets/project-drafts' / (args.slug + '.json')).read_
 assert data['visibility'] == 'unlisted'
 esc = lambda value: html.escape(str(value), quote=True)
 base = '../assets/en-creux/'
-sign = '<svg class="patio-sign" viewBox="0 0 42 42" aria-hidden="true"><path d="M23 37H5V5H37V37H30M15 15H27V27H15Z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>'
+sign = '<svg class="patio-sign" viewBox="0 0 64 64" aria-hidden="true"><path d="M0 0H64V64H43V56H56V8H8V56H29V64H0Z" fill="currentColor"/><path d="M21 21H43V43H21Z" fill="currentColor"/></svg>'
+icons = {
+ 'courtyard':'<path d="M6 18V6H42V18M6 30V42H42V30M17 17H31V31H17Z"/>',
+ 'baths':'<path d="M6 40H42M6 40V31H18V23H30V15H42M10 19C5 14 15 11 10 6M22 14C17 9 27 6 22 2"/>',
+ 'living':'<path d="M6 42V6H42V42M6 13H42M15 42V29H36V42M15 35H36M6 42H42"/>'
+}
+def icon(key):
+ return '<svg class="space-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">'+icons[key]+'</g></svg>'
+
 
 
 def figure(key, caption, eager=False):
@@ -69,27 +77,27 @@ page = f'''<!doctype html>
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/en-creux.css?v=t32-1">
-<script src="../assets/en-creux.js?v=t32-1" defer></script>
+<link rel="stylesheet" href="../assets/en-creux.css?v=t34-1">
+<script src="../assets/en-creux.js?v=t34-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
-<header class="sitebar"><a class="signature" href="../main.html">BARTHÉLÉMY VIELLE <span>CLVSTR</span></a><nav aria-label="Main navigation"><a href="index.html">WORK</a><a href="studies.html">STUDIES</a><a href="../main.html#about">INFORMATION</a></nav></header>
+<header class="sitebar"><a class="signature" href="../main.html">BARTHÉLÉMY VIELLE <span>CLVSTR</span></a><a class="back-link" href="studies.html">All studies <span aria-hidden="true">↗</span></a></header>
 <main id="content">
 <section class="project-hero" aria-labelledby="project-title">
-<div class="hero-heading"><div class="hero-meta"><span>Architecture &amp; hospitality</span><span>Pyrenees / Concept study</span></div><div class="hero-name"><h1 id="project-title">en creux</h1>{sign}</div></div>
-<div class="hero-photo"><img src="{base+hero['file']}" width="{hero['width']}" height="{hero['height']}" alt="{esc(hero['alt'])}" fetchpriority="high" decoding="async"></div>
-<div class="hero-foot"><a href="#courtyard">Lodges &amp; baths <span aria-hidden="true">↓</span></a><p>Three retreats.<br>A patch of sky for each.</p></div>
+<button class="hero-photo photo-button" type="button" data-full="{base+hero['file']}" data-alt="{esc(hero['alt'])}" data-caption="Three lodges in an open landscape." aria-label="Enlarge the landscape view"><img src="{base+hero['file']}" width="{hero['width']}" height="{hero['height']}" alt="{esc(hero['alt'])}" fetchpriority="high" decoding="async"></button>
+<div class="hero-heading"><p class="hero-kicker">LODGES &amp; BATHS / PYRENEES</p><h1 id="project-title">en creux</h1></div>
+<div class="hero-foot"><span>Three retreats. <br>A patch of sky for each.</span><a href="#courtyard" aria-label="Explore the project">Explore <span aria-hidden="true">↓</span></a></div>
 </section>
-<nav class="chapter-nav" aria-label="Project chapters"><a href="#courtyard"><span>01</span> Courtyard</a><a href="#living"><span>02</span> Living</a><a href="#baths"><span>03</span> Baths</a><a href="#identity"><span>04</span> Identity</a></nav>
-<section class="intro"><p class="eyebrow">A place to withdraw</p><div><h2>Close to the ground.<br>Open to the sky.</h2><p class="intro-copy">Three low lodges find separate positions in the slope. Each gathers its rooms around a small courtyard: a threshold between the open landscape, the living space and the private baths.</p></div></section>
-<section id="courtyard" aria-labelledby="courtyard-title"><div class="chapter-lead"><div class="chapter-label"><p class="eyebrow">01 / The threshold</p><h2 id="courtyard-title">A room<br>without a roof.</h2><p>Deep eaves hold the shade. Two doors lead away from the courtyard: one to the living space, one to the baths.</p></div>{figure('patio','01 — The courtyard connects two private worlds.')}</div>
-{sequence}
-<div class="details"><div>{crop('eaves')}</div><div class="detail-wide"><h3>Light enters<br>through the void.</h3>{crop('water')}</div></div></section>
-<section class="living" id="living" aria-labelledby="living-title"><div class="living-head"><h2 id="living-title">Quiet, lived-in matter.</h2><p>Timber, linen and wool.<br>A red stone, used sparingly.</p></div>{figure('living','02 — The living room, facing open ground.')}</section>
-<section class="baths" id="baths" aria-labelledby="baths-title"><div class="bath-figure">{figure('baths','03 — Private hammam, sauna and shower.')}</div><div class="baths-copy"><p class="eyebrow">03 / Private baths</p><h2 id="baths-title">Dry heat.<br>Steam.<br>High light.</h2><p>Two enclosed climates, linked by a view through glass. Mineral surfaces meet timber where the body rests. Light enters above the steam.</p><div class="bath-detail">{crop('steam')}</div></div></section>
-<section class="identity" id="identity" aria-labelledby="identity-title"><div><p class="eyebrow">04 / Identity study</p><h2 id="identity-title">The courtyard<br>becomes a sign.</h2><p class="identity-copy">An open square and an inner stone. The identity takes its measure from the architecture: quiet type, mineral colours and a single warm accent.</p></div><div class="identity-proof">{sign}<div><p class="wordmark">en creux</p><p class="brand-description">Lodges &amp; baths</p><div class="palette" aria-hidden="true"><i></i><i></i><i></i></div></div></div></section>
-<footer class="project-end"><div><p>Independent hospitality study — unbuilt.<br>Concept visualisations. En creux is a working title.</p></div><div class="end-meta"><span>SPATIAL CONCEPT<br>MATERIALS / VISUAL IDENTITY</span><div class="end-links"><a href="mailto:barthelemy.vielle@gmail.com">Discuss a hospitality project ↗</a><a href="studies.html">Back to Studies ↗</a></div></div></footer>
+<nav class="chapter-nav" aria-label="Project chapters"><a href="#courtyard">{icon('courtyard')}<span><small>01</small> Courtyard</span></a><a href="#baths">{icon('baths')}<span><small>02</small> Baths</span></a><a href="#living">{icon('living')}<span><small>03</small> Living</span></a><a href="#identity" class="identity-nav">{sign}<span><small>04</small> Identity</span></a></nav>
+<section class="intro"><p class="eyebrow">A hospitality study</p><div><h2>The landscape stays open.<br>The lodge turns inward.</h2><div class="intro-bottom"><p>Three low lodges take separate positions in the slope. Inside each, a small courtyard connects the living space and private baths. Stone, shadow and a square of sky hold the place together.</p><span class="intro-stamp">{sign}<span>SPATIAL CONCEPT<br>MATERIALS<br>VISUAL IDENTITY</span></span></div></div></section>
+<section class="courtyard" id="courtyard" aria-labelledby="courtyard-title"><div class="chapter-head"><p class="eyebrow">01 / The threshold</p><h2 id="courtyard-title">A room<br>without a roof.</h2><p>Enter through the courtyard.<br>Baths to one side.<br>Living to the other.</p></div><div class="court-main">{figure('patio','01 — The courtyard. One lodge, two private worlds.')}</div>
+<div class="courtyard-edit"><div class="eaves-detail">{crop('eaves')}</div><div class="water-detail"><p class="detail-heading">Open sky.<br>Deep shade.</p>{crop('water')}<p class="detail-note">A stone island, a narrow water line, a place to sit. The courtyard is a threshold to inhabit.</p></div></div>
+<details class="spatial-fold"><summary><span>How the lodge connects</span><span class="fold-label">Spatial study</span></summary>{sequence}</details></section>
+<section class="baths" id="baths" aria-labelledby="baths-title"><div class="chapter-head"><p class="eyebrow">02 / Private baths</p><h2 id="baths-title">The bathhouse,<br>inside the lodge.</h2><p>Hammam. Sauna. Shower.<br>Two enclosed climates.<br>Connected through glass.</p></div><div class="bath-main">{figure('baths','02 — The private bath suite. Wet heat, dry heat and a shower threshold.')}</div><div class="bath-edit"><div class="steam-detail">{crop('hammam-room')}</div><div class="dry-detail"><p class="detail-heading">Light above.<br>Heat within.</p>{crop('sauna-room')}<p class="detail-note">Stone carries the room. Timber meets the body. The steam stays in the hammam.</p></div></div></section>
+<section class="living" id="living" aria-labelledby="living-title"><div class="chapter-head"><p class="eyebrow">03 / Living &amp; sleeping</p><h2 id="living-title">Less to look at.<br>More to feel.</h2><p>A heavy table. A worn chair.<br>Linen, wool and stone.<br>The landscape beyond.</p></div><div class="living-main">{figure('living','03 — The living room, facing open ground.')}</div><div class="living-edit"><div class="living-touch">{crop('living-touch')}</div><div class="living-screen">{crop('living-screen')}</div></div></section>
+<section class="identity" id="identity" aria-labelledby="identity-title"><div class="identity-top"><p class="eyebrow">04 / Identity study</p><h2 id="identity-title">A place.<br>A trace.</h2><p>The open square, the inner stone.<br>An identity drawn from the courtyard.</p></div><div class="brand-field"><div class="brand-lockup">{sign}<p class="wordmark">en creux</p><p class="brand-description">LODGES &amp; BATHS — PYRENEES</p></div><div class="brand-objects"><div class="door-sign">{sign}<span class="room-number">01</span><span>EN CREUX<br>PRIVATE LODGE</span></div><div class="arrival-card"><span class="card-head">en creux</span><div class="card-frame">{sign}</div><span class="card-foot">A PATCH OF SKY<br>FOR EACH.</span></div></div><div class="brand-caption"><span>Identity / working study</span><span>Mark, wayfinding &amp; printed matter</span></div></div><div class="icon-line"><span>A shared geometry.</span><div>{icon('courtyard')}<span>Courtyard</span></div><div>{icon('baths')}<span>Baths</span></div><div>{icon('living')}<span>Living</span></div><a href="../assets/en-creux/identity.svg" target="_blank" rel="noopener">SVG identity ↗</a></div></section>
+<footer class="project-end"><div><p class="end-kicker">A study by Barthélémy Vielle / CLVSTR</p><a class="project-contact" href="mailto:barthelemy.vielle@gmail.com">Let’s make a place. <span aria-hidden="true">↗</span></a></div><div class="end-bottom"><p>Independent hospitality study — unbuilt.<br>Concept visualisations. En creux is a working title.</p><a href="studies.html">Back to Studies ↗</a><a href="#content">Back to top ↑</a></div></footer>
 </main>
 <script type="application/json" id="en-creux-gallery">{gallery_json}</script>
 <dialog class="image-viewer" aria-label="Project image"><div class="viewer-bar"><span>EN CREUX / CONCEPT STUDY</span><button class="viewer-close" type="button" aria-label="Close image viewer">Close ×</button></div><img class="viewer-image" alt="" draggable="false"><div class="viewer-bottom"><p class="viewer-caption"></p><div class="viewer-navigation" aria-label="Image navigation"><button class="viewer-prev" type="button" aria-label="Previous image">←</button><span class="viewer-count" role="status" aria-live="polite"></span><button class="viewer-next" type="button" aria-label="Next image">→</button></div></div></dialog>

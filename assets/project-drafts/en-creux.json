@@ -74,6 +74,50 @@
         976
       ],
       "caption": "en creux — Lodges & baths"
+    },
+    {
+      "id": "hammam-room",
+      "source": "baths",
+      "box": [
+        35,
+        155,
+        620,
+        735
+      ],
+      "caption": "Wet heat / mineral steps and overhead daylight."
+    },
+    {
+      "id": "sauna-room",
+      "source": "baths",
+      "box": [
+        690,
+        185,
+        450,
+        670
+      ],
+      "caption": "Dry heat / timber at the points of contact."
+    },
+    {
+      "id": "living-touch",
+      "source": "living",
+      "box": [
+        690,
+        525,
+        850,
+        450
+      ],
+      "caption": "Recovered timber, wool and linen."
+    },
+    {
+      "id": "living-screen",
+      "source": "living",
+      "box": [
+        360,
+        85,
+        455,
+        630
+      ],
+      "caption": "A screen between sleeping and living."
     }
   ],
   "spatial_sequence": {
@@ -111,5 +155,11 @@
       819
     ],
     "method": "Deterministic crop and downsample of the existing patio master; no generative alteration."
+  },
+  "page_direction": {
+    "version": "T34",
+    "intent": "An immersive architectural portfolio story, with a large landscape opening, Chinese courtyard as the signature image, private baths as a full visual chapter, purposeful source crops and an architectural SVG identity.",
+    "name_status": "working_title",
+    "new_ai_images": 0
   }
 }
