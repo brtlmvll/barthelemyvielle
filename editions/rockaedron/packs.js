@@ -61,7 +61,7 @@
   function render() {
     const complete = selected.size === size;
     counter.textContent = `${selected.size} / ${size} animaux`;
-    hint.textContent = size === 12 ? 'Collection complète' : complete ? 'Composition complète · vous pouvez encore la modifier.' : `Choisissez encore ${size - selected.size} animal${size - selected.size > 1 ? 's' : ''}.`;
+    hint.textContent = size === 12 ? 'Collection complète' : complete ? 'Composition complète · vous pouvez encore la modifier.' : `Choisissez encore ${size - selected.size} ${size - selected.size > 1 ? 'animaux' : 'animal'}.`;
     for (const [id, input] of inputs) {
       input.checked = selected.has(id);
       input.disabled = size === 12 || (complete && !selected.has(id));
