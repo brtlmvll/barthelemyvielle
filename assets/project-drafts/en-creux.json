@@ -102,11 +102,11 @@
       "source": "patio",
       "box": [
         620,
-        600,
-        850,
-        375
+        480,
+        840,
+        500
       ],
-      "caption": "Recovered timber and flax."
+      "caption": "Flax, stone and recovered timber."
     },
     {
       "id": "living-screen",
@@ -157,11 +157,19 @@
     "method": "Mechanical crop and downsample of the exterior38 master."
   },
   "page_direction": {
-    "version": "T35",
-    "intent": "An editorial sequence of landscape, compact architecture, private heat and lived moments. Spatial bases38, two crops47 and two bath studies48. Rejected portraits excluded.",
+    "version": "T36",
+    "intent": "Dense full-bleed photographic flow; landscape and portrait crops, minimal text, optional spatial and identity study. Existing sources38/47/48 retained.",
     "name_status": "working_title",
-    "new_ai_images": 2,
-    "new_ai_image_scope": "Masters47 and48, each mechanically split into two photographs.48 required one unsuccessful output-filter attempt before the delivered master."
+    "new_ai_images": 0,
+    "css_crops": {
+      "hero": "2.2:1, 50% 80%; mobile 1.25:1, 32% 80%",
+      "architecture": "2:1; mobile 1.25:1",
+      "hammam": "3:2 pair crop, 36% 50%; mobile 1.45:1",
+      "fresh": "portrait, 20% 50%",
+      "opening": "2:1",
+      "exchange": "2:1",
+      "sauna": "portrait, 60% 50%"
+    }
   },
   "sauna": {
     "file": "sauna-38.webp",
