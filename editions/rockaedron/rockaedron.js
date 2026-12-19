@@ -75,8 +75,8 @@
   function filter(category) {
     document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
     let count = 0;
-    grid.querySelectorAll('[data-grid-id]').forEach(item => {const visible = category === 'all' || item.dataset.category === category || (category === 'papier' && item.dataset.category !== 'amulettes'); item.hidden = !visible; if(visible) count++;});
-    document.querySelector('[data-product-count]').textContent = `${count} pièce${count > 1 ? 's' : ''} à découvrir`;
+    grid.querySelectorAll('[data-grid-id]').forEach(item => {const visible = category === 'all' || item.dataset.category === category || (category === 'papier' && item.classList.contains('product')); item.hidden = !visible; if(visible) count++;});
+    document.querySelector('[data-product-count]').textContent = `${count} ${category === 'all' || category === 'packs' ? 'offre' : 'édition'}${count > 1 ? 's' : ''} à découvrir`;
   }
   filter('all');
   document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => filter(button.dataset.filter)));
@@ -112,4 +112,5 @@
   document.querySelector('[data-continue]').addEventListener('click', () => selectionDialog.close());
   [detail, selectionDialog].forEach(dialog => dialog.addEventListener('click', event => {if(event.target === dialog) {const r = dialog.getBoundingClientRect();if(event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();}}));
 })();
+
 
