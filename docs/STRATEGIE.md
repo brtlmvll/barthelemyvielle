@@ -65,3 +65,8 @@ Refonte de la mise en scène de la page masquée : ouverture paysage, chapitres 
 ## T35 · architecture récente et scènes habitées des lodges
 
 Demande actuelle de Bart : sélectionner les récents et les intégrer à la page masquée. Architecture38 et master47 découpé en deux images ; portraits refusés exclus, titre de travail et statut non réalisé conservés. Branche codex/t35-lodges-recent-scenes.
+
+
+## T36 · lodges plein cadre
+
+Correction demandée par Bart : flux photographique dense, crops paysage/portrait, texte compact et étude spatiale/identité dans un volet. Sources38/47/48 conservées ; aucune génération IA. Branche codex/t36-lodges-fullbleed-flow.
