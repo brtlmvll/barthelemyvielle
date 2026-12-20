@@ -23,3 +23,6 @@
   X-Robots-Tag: noindex, noimageindex
 /assets/project-drafts/*
   X-Robots-Tag: noindex, nofollow, noarchive
+
+/projects/en-creux-lodges.html
+  X-Robots-Tag: noindex, nofollow, noarchive, noimageindex

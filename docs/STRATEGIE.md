@@ -88,3 +88,8 @@ Trois détails sélectionnés dans les derniers rendus personnalisés : seuil A3
 ## T40 · lieu prioritaire, répétitions retirées
 
 Bart refuse la répétition de deux scènes d’échange, les visages trop présents et les légendes. Les trois vues dominées par les visages sortent du parcours et du lecteur ; sources conservées. Patio et seuil, bains et sauna, détails puis logement sans personne. Seules les présences de dos et le détail du bras restent dans le parcours principal. Aucun texte posé sur les photos ; lecteur à neuf images, dans l’ordre du récit. Branche codex/t40-lodges-editorial-selection.
+
+
+## T41 · maison de groupe et vignette animée
+
+Demande explicite de Bart : commencer la page du nouveau bâtiment unique pour groupes, actualiser la vignette Work en GIF et publier. Page En creux remplacée par cette étude ; version T40 des lodges conservée dans projects/en-creux-lodges.html et sa source dans docs/archives/en-creux-t40.json. Façade12, patio06, hammams13A/13B, sauna03 et identité native provisoire. Code et contours des cartes conservés ; GIF arrêté hors écran ou mouvement désactivé. Aucun portrait ni cuisine08 rejetée. Le séjour accepté, les trois chambres et le raccord du hammam secondaire au plan restent à résoudre. Branche codex/t41-group-house-gif.
