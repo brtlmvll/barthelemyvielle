@@ -1,6 +1,6 @@
 (()=>{'use strict';
  const scopes={
-  'en-creux':{url:'/projects/en-creux.html',storage:'en-creux-access'},
+  'en-creux':{url:'/projects/hospitality.html',storage:'en-creux-access'},
   rockaedron:{url:'/editions/rockaedron/',storage:'rockaedron-access'}
  };
  // Same existing Rockaedron verifier; no plaintext code, no code in URL.

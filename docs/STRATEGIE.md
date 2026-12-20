@@ -93,3 +93,8 @@ Bart refuse la répétition de deux scènes d’échange, les visages trop prés
 ## T41 · maison de groupe et vignette animée
 
 Demande explicite de Bart : commencer la page du nouveau bâtiment unique pour groupes, actualiser la vignette Work en GIF et publier. Page En creux remplacée par cette étude ; version T40 des lodges conservée dans projects/en-creux-lodges.html et sa source dans docs/archives/en-creux-t40.json. Façade12, patio06, hammams13A/13B, sauna03 et identité native provisoire. Code et contours des cartes conservés ; GIF arrêté hors écran ou mouvement désactivé. Aucun portrait ni cuisine08 rejetée. Le séjour accepté, les trois chambres et le raccord du hammam secondaire au plan restent à résoudre. Branche codex/t41-group-house-gif.
+
+
+## T42 · sous-menu des deux projets d’hospitalité
+
+Bart demande Work → choix des deux projets → retour au choix. Nouvelle page hospitality.html derrière le même accès existant ; cartes vers les lodges conservés et la maison de groupe. Liens de retour en tête des deux pages. Correction du décorateur de porte : prendre aussi les balises body avec classe. Vérificateur et portée d’accès conservés. Aucun nouveau lot d’images dans ce lot web.

@@ -20,7 +20,7 @@ def render(data):
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/en-creux.css?v=t40-1"><link rel="stylesheet" href="../assets/en-creux-group.css?v=t41-1"><script src="../assets/en-creux.js?v=t40-1" defer></script></head>
 <body class="group-house"><a class="skip" href="#content">Skip to content</a>
-<header class="sitebar"><a class="signature" href="../main.html">Barthélémy Vielle <span>CLVSTR</span></a><a href="index.html">All work</a></header>
+<header class="sitebar"><a class="signature" href="../main.html">Barthélémy Vielle <span>CLVSTR</span></a><a href="hospitality.html">← Hospitality studies</a></header>
 <main id="content">
 <section class="group-hero" aria-labelledby="project-title">{photo('hero',True)}</section>
 <div class="group-intro"><div><h1 id="project-title">en creux</h1><p class="group-status">Private group house &amp; baths · Pyrenees</p></div><p class="group-credit">Spatial direction &amp; visual identity<br>Concept study — unbuilt</p><nav aria-label="Project chapters"><a href="#courtyard">Courtyard</a><a href="#baths">Baths</a><a href="#identity">Identity</a></nav></div>
