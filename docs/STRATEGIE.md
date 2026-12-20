@@ -84,3 +84,7 @@ Demande explicite de Bart : lodge visible dans Work, champ de code dans sa vigne
 ## T39 · détails MJ intégrés aux vues existantes
 
 Trois détails sélectionnés dans les derniers rendus personnalisés : seuil A3, contact pierre/verre B4, assise de sauna C4. Recadrages mécaniques ; aucune génération IA. Seuil et échange en regard, diptyque pierre/bois après les bains. Cadrages adaptés à 390 × 844 et 1280 × 900 ; lecteur à treize sources. Les vues principales et les accès T38 sont conservés. Branche codex/t39-lodges-mj-details.
+
+## T40 · lieu prioritaire, répétitions retirées
+
+Bart refuse la répétition de deux scènes d’échange, les visages trop présents et les légendes. Les trois vues dominées par les visages sortent du parcours et du lecteur ; sources conservées. Patio et seuil, bains et sauna, détails puis logement sans personne. Seules les présences de dos et le détail du bras restent dans le parcours principal. Aucun texte posé sur les photos ; lecteur à neuf images, dans l’ordre du récit. Branche codex/t40-lodges-editorial-selection.

@@ -3,7 +3,6 @@
   const viewer = document.querySelector('.image-viewer');
   if (!viewer || typeof viewer.showModal !== 'function') return;
   const image = viewer.querySelector('.viewer-image');
-  const caption = viewer.querySelector('.viewer-caption');
   const close = viewer.querySelector('.viewer-close');
   const previous = viewer.querySelector('.viewer-prev');
   const next = viewer.querySelector('.viewer-next');
@@ -18,7 +17,6 @@
     const item = gallery[index];
     image.src = item.src;
     image.alt = item.alt;
-    caption.textContent = openingCaption || item.caption;
     count.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(gallery.length).padStart(2, '0');
     count.setAttribute('aria-label', 'Image ' + (index + 1) + ' of ' + gallery.length);
   }

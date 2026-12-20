@@ -30,7 +30,7 @@ def icon(key):
 def figure(key, caption, eager=False):
     image = data[key]
     src = base + image['file']
-    return f'''<figure><button class="photo-button" type="button" data-full="{esc(src)}" data-alt="{esc(image['alt'])}" data-caption="{esc(caption)}" aria-label="Enlarge: {esc(caption)}"><span class="image-frame"><img src="{esc(src)}" width="{image['width']}" height="{image['height']}" alt="{esc(image['alt'])}" loading="{'eager' if eager else 'lazy'}" decoding="async"><span class="zoom-mark" aria-hidden="true">↗</span></span></button><figcaption>{esc(caption)}</figcaption></figure>'''
+    return f'''<figure><button class="photo-button" type="button" data-full="{esc(src)}" data-alt="{esc(image['alt'])}" data-caption="{esc(caption)}" aria-label="Enlarge: {esc(caption)}"><span class="image-frame"><img src="{esc(src)}" width="{image['width']}" height="{image['height']}" alt="{esc(image['alt'])}" loading="{'eager' if eager else 'lazy'}" decoding="async"><span class="zoom-mark" aria-hidden="true">↗</span></span></button></figure>'''
 
 
 def crop(identifier):
@@ -39,28 +39,19 @@ def crop(identifier):
     x, y, w, h = item['box']
     assert 0 <= x < x+w <= source['width'] and 0 <= y < y+h <= source['height']
     src = base + source['file']
-    return f'''<figure><button class="photo-button" type="button" data-full="{esc(src)}" data-alt="{esc(source['alt'])}" data-caption="{esc(item['caption'])} — detail from the same view" aria-label="View source image: {esc(item['caption'])}"><svg class="crop" preserveAspectRatio="xMidYMid slice" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(item['caption'])} — detail"><image href="{esc(src)}" width="{source['width']}" height="{source['height']}"/></svg></button><figcaption>{esc(item['caption'])}</figcaption></figure>'''
+    return f'''<figure><button class="photo-button" type="button" data-full="{esc(src)}" data-alt="{esc(source['alt'])}" data-caption="{esc(item['caption'])} — detail from the same view" aria-label="View source image: {esc(item['caption'])}"><svg class="crop" preserveAspectRatio="xMidYMid slice" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(item['caption'])} — detail"><image href="{esc(src)}" width="{source['width']}" height="{source['height']}"/></svg></button></figure>'''
 
 
 hero = data['hero']
 share = data['share_image']
+# Editorial sequence: distinct subjects, not a list of all available variants.
 gallery = [dict(src=base+data[key]['file'], alt=data[key]['alt'], caption=caption) for key,caption in [
-    ('hero','Three lodges in the landscape.'),
-    ('courtyard','The entrance courtyard / dedicated view.'),
-    ('baths49','Resting in the private hammam.'),
-    ('living49','Living beside the courtyard.'),
-    ('patio','The entrance courtyard.'),
-    ('living','A quiet exchange at the courtyard.'),
-    ('baths','The private hammam.'),
-    ('sauna','The separate sauna.'),
-    ('fresh','A pause in the open air.'),
-    ('opening','A glazed opening / alternative study.'),
-    ('threshold52','At the courtyard threshold.'),
-    ('contact52','Wet stone / translucent glass.'),
-    ('wood52','Dry heat / timber at hand.')
+    ('hero','Landscape'), ('courtyard','Courtyard'), ('threshold52','Threshold'),
+    ('baths49','Hammam'), ('sauna','Sauna'), ('contact52','Stone'),
+    ('wood52','Timber'), ('patio','Living'), ('opening','Alternative opening')
 ]]
 gallery_json = json.dumps(gallery, ensure_ascii=False).replace('<', '\\u003c')
-zone_keys = {'01':'baths', '02':'courtyard', '03':'living'}
+zone_keys = {'01':'baths49', '02':'courtyard', '03':'patio'}
 zone_legend = ''
 for zone in data['spatial_sequence']['zones']:
     im = data[zone_keys[zone['number']]]
@@ -86,8 +77,8 @@ page = f'''<!doctype html>
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/en-creux.css?v=t39-1">
-<script src="../assets/en-creux.js?v=t37-1" defer></script>
+<link rel="stylesheet" href="../assets/en-creux.css?v=t40-1">
+<script src="../assets/en-creux.js?v=t40-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -97,18 +88,17 @@ page = f'''<!doctype html>
 <button class="hero-photo photo-button" type="button" data-full="{base+hero['file']}" data-alt="{esc(hero['alt'])}" data-caption="Three lodges in an open landscape." aria-label="Enlarge the landscape view"><img src="{base+hero['file']}" width="{hero['width']}" height="{hero['height']}" alt="{esc(hero['alt'])}" fetchpriority="high" decoding="async"></button>
 </section>
 <div class="project-line"><h1 id="project-title">en creux</h1><p>Three secluded lodges. A courtyard and private baths for each.</p><nav aria-label="Project chapters"><a href="#courtyard">Courtyard</a><a href="#baths">Baths</a><a href="#living">Living</a><a href="#identity">Study</a></nav></div>
-<section class="image-run" id="courtyard" aria-label="The entrance courtyard"><div class="courtyard-sequence"><div class="patio-dedicated">{figure('courtyard','The entrance courtyard / open sky, sheltered edges.')}</div><div class="courtyard-side"><div class="court-architecture">{figure('patio','Living around the courtyard.')}</div><div class="court-moment">{figure('fresh','A pause at the courtyard threshold.')}</div></div></div></section>
-<section class="image-run" aria-label="A moment beside the courtyard"><div class="threshold-exchange"><div class="threshold-detail">{figure('threshold52','At the courtyard threshold.')}</div><div class="exchange-context">{figure('living','A quiet exchange beside the courtyard.')}</div></div></section>
+<section class="image-run" id="courtyard" aria-label="Entrance courtyard and threshold"><div class="arrival-pair"><div class="patio-dedicated">{figure('courtyard','Courtyard')}</div><div class="threshold-detail">{figure('threshold52','Threshold')}</div></div></section>
 <section class="image-run" id="baths" aria-label="Private baths and open air"><div class="image-pair heat-air"><div class="hammam">{figure('baths49','Resting in the private hammam.')}</div><div class="sauna">{figure('sauna','Separate sauna / dry heat.')}</div></div></section>
 <section class="image-run" aria-label="Bathing material details"><div class="bath-details"><div>{figure('contact52','Wet stone / translucent glass.')}</div><div>{figure('wood52','Dry heat / timber at hand.')}</div></div></section>
-<section class="image-run" id="living" aria-label="Living and material details"><div class="image-pair material-pair"><div class="living-scene">{figure('living49','The courtyard, from the living room.')}</div><div class="material">{crop('living-touch')}</div></div></section>
+<section class="image-run" id="living" aria-label="Living room"><div class="wide living-architecture">{figure('patio','Living room')}</div></section>
 <details class="study-fold" id="identity"><summary><span>Spatial concept &amp; identity</span><span class="fold-label">Open study +</span></summary>
 <div class="study-content">{sequence}<section class="spatial-alternative"><p>Alternative opening / spatial study</p>{figure('opening','Alternative opening / not a reconstruction of the retained room.')}</section>
 <section class="identity" aria-labelledby="identity-title"><div class="identity-top"><h2 id="identity-title">An open square.<br>An inner stone.</h2><p>An identity drawn from the courtyard.<br>En creux is a working title.</p></div><div class="brand-field"><div class="brand-lockup">{sign}<p class="wordmark">en creux</p><p class="brand-description">Lodges &amp; baths — Pyrenees</p></div><div class="brand-objects"><div class="door-sign">{sign}<span class="room-number">01</span><span>EN CREUX<br>PRIVATE LODGE</span></div><div class="arrival-card"><span class="card-head">en creux</span><div class="card-frame">{sign}</div><span class="card-foot">A PATCH OF SKY<br>FOR EACH.</span></div></div><div class="brand-caption"><span>Identity / working study</span><span>Mark, wayfinding &amp; printed matter</span></div></div><div class="icon-line"><div>{icon('courtyard')}<span>Courtyard</span></div><div>{icon('baths')}<span>Baths</span></div><div>{icon('living')}<span>Living</span></div><a href="../assets/en-creux/identity.svg" target="_blank" rel="noopener">SVG identity</a></div></section></div></details>
 <footer class="project-end"><div><a href="mailto:barthelemy.vielle@gmail.com">Discuss a project</a><p>Barthélémy Vielle / CLVSTR</p></div><p>Independent hospitality study — unbuilt.<br>Concept visualisations. En creux is a working title.</p><a href="#content">Back to top ↑</a></footer>
 </main>
 <script type="application/json" id="en-creux-gallery">{gallery_json}</script>
-<dialog class="image-viewer" aria-label="Project image"><div class="viewer-bar"><span>EN CREUX / CONCEPT STUDY</span><button class="viewer-close" type="button" aria-label="Close image viewer">Close ×</button></div><img class="viewer-image" alt="" draggable="false"><div class="viewer-bottom"><p class="viewer-caption"></p><div class="viewer-navigation" aria-label="Image navigation"><button class="viewer-prev" type="button" aria-label="Previous image">←</button><span class="viewer-count" role="status" aria-live="polite"></span><button class="viewer-next" type="button" aria-label="Next image">→</button></div></div></dialog>
+<dialog class="image-viewer" aria-label="Project image"><div class="viewer-bar"><span>EN CREUX / CONCEPT STUDY</span><button class="viewer-close" type="button" aria-label="Close image viewer">Close ×</button></div><img class="viewer-image" alt="" draggable="false"><div class="viewer-bottom"><div class="viewer-navigation" aria-label="Image navigation"><button class="viewer-prev" type="button" aria-label="Previous image">←</button><span class="viewer-count" role="status" aria-live="polite"></span><button class="viewer-next" type="button" aria-label="Next image">→</button></div></div></dialog>
 </body>
 </html>
 '''

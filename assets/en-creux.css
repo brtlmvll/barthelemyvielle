@@ -15,9 +15,11 @@
 .courtyard-side{display:grid;grid-template-rows:1fr 1fr;gap:2px}.patio-dedicated img{object-fit:contain;background:#282b24}.court-architecture img{object-position:49% 52%}.court-moment img{object-position:30% 50%}.living-scene img{object-position:65% 50%}
 @media(max-width:600px){.courtyard-sequence{display:block;height:auto;max-height:none}.patio-dedicated{aspect-ratio:3/4}.courtyard-side{grid-template-columns:1fr 1fr;grid-template-rows:1fr;height:270px;gap:2px}.court-architecture img{object-position:52% 50%}.court-moment img{object-position:21% 50%}.heat-air{grid-template-columns:3fr 2fr}.material-pair{grid-template-columns:3fr 2fr}.living-scene img{object-position:68% 50%}}
 
-/* T39: material cutaways beside the retained architecture and human scenes. */
-.threshold-exchange{display:grid;grid-template-columns:3fr 7fr;height:35vw;max-height:650px;gap:2px;background:var(--dark)}
-.threshold-exchange>div,.bath-details>div{min-width:0;position:relative;overflow:hidden}
-.threshold-detail img{object-position:50% 62%}.exchange-context img{object-position:50% 50%}
+/* T40: architecture first; no photographic captions or repeated portrait scenes. */
+.arrival-pair{display:grid;grid-template-columns:1fr 1fr;height:66.6667vw;max-height:1000px;gap:2px;background:var(--dark)}
+.arrival-pair>div,.bath-details>div{min-width:0;position:relative;overflow:hidden}
+.arrival-pair .patio-dedicated img{object-fit:cover;object-position:50% 50%}.threshold-detail img{object-position:50% 65%}
 .bath-details{display:grid;grid-template-columns:1fr 1fr;height:33.3333vw;max-height:550px;gap:2px;background:var(--dark)}
-@media(max-width:600px){.threshold-exchange{display:flex;flex-direction:column;height:auto;max-height:none}.threshold-detail{order:2;aspect-ratio:16/9}.exchange-context{order:1;aspect-ratio:2}.threshold-detail img{object-position:50% 65%}.bath-details{height:52vw;max-height:none}.bath-details>div:first-child img{object-position:45% 50%}.bath-details>div:last-child img{object-position:39% 50%}}
+.wide.living-architecture{aspect-ratio:1.8}.living-architecture img{object-position:50% 56%}
+.viewer-bottom{justify-content:flex-end}
+@media(max-width:600px){.arrival-pair{display:block;height:auto;max-height:none}.arrival-pair .patio-dedicated{aspect-ratio:3/4}.arrival-pair .threshold-detail{aspect-ratio:16/9}.bath-details{height:52vw;max-height:none}.bath-details>div:first-child img{object-position:45% 50%}.bath-details>div:last-child img{object-position:39% 50%}.wide.living-architecture{aspect-ratio:1.15}.living-architecture img{object-position:56% 50%}}

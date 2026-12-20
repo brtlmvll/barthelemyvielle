@@ -4,3 +4,10 @@
 .spatial-alternative{max-width:760px;margin:10px auto 28px}.spatial-alternative>p{font-size:11px;margin-bottom:12px}.spatial-alternative .photo-button img{width:100%;height:auto;display:block}.spatial-alternative figcaption{font-size:10px;margin-top:8px;color:#6d7065}
 
 .private-panel-close{position:absolute;top:8px;right:8px;width:36px;height:36px;border:0;background:transparent;color:inherit;font-size:22px;cursor:pointer}
+
+/* T40: same shaped block and responsive layout as the other Work thumbnails. */
+.private-project .private-thumbnail-panel{inset:auto 13% 10%;padding:22px 0 0;background:none;text-shadow:0 1px 5px #0008}
+.private-project .private-thumbnail>img{filter:grayscale(1) brightness(.62)!important}
+.private-project:is(:hover,:focus-within) .private-thumbnail>img{filter:grayscale(0) brightness(.68)!important}
+.private-project .private-input-row input{background:#10151050}
+@media(max-width:600px){.private-project .private-thumbnail-panel{inset:auto 9% 7%;padding:0}.private-project .private-status{margin-bottom:8px}.private-project .private-form label{margin-bottom:4px}}
