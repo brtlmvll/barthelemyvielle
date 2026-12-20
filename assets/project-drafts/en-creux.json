@@ -157,12 +157,12 @@
     "method": "Mechanical crop and downsample of the exterior38 master."
   },
   "page_direction": {
-    "version": "T38",
-    "intent": "Dedicated courtyard49 shown in full, connected living38 and human moment47 beside it. New bath49 and living49 complement the earlier sources, not a collage image on the page.",
+    "version": "T39",
+    "intent": "Keep the main views. Add the entrance threshold alongside the human exchange, then a wet stone / dry timber detail pair after the baths.",
     "name_status": "working_title",
-    "new_ai_images": 1,
+    "new_ai_images": 0,
     "native_crops": 3,
-    "review": "134 retrieved visuals scanned in contact sheets, five key references inspected full-size, latest personalized MJ grids rechecked. This does not certify every historical output or measured continuity.",
+    "review": "Three latest personalized MJ grids inspected, selected A3 B4 C4 examined individually. Architecture and earlier visual decisions preserved; selected details remain concept imagery.",
     "access": "Visible locked project in Work; inline access code. Existing Rockaedron code reused."
   },
   "sauna": {
@@ -200,5 +200,71 @@
     "width": 766,
     "height": 510,
     "alt": "The couple in the low living room, with the courtyard and worn oak structure visible behind them."
+  },
+  "threshold52": {
+    "file": "52a-threshold.webp",
+    "width": 960,
+    "height": 1200,
+    "alt": "Worn stone slabs, a narrow rain channel and the oak entrance threshold.",
+    "provenance": {
+      "source": "A-GRID-ORIGINAL.webp",
+      "grid_size": [
+        1920,
+        2400
+      ],
+      "box": [
+        0,
+        1200,
+        960,
+        2400
+      ],
+      "job": "8741e2f6-6017-4638-9b5e-a6cb62643b29",
+      "index": 3,
+      "method": "Mechanical quadrant crop, WebP encoding; no generative transformation"
+    }
+  },
+  "contact52": {
+    "file": "52b-contact.webp",
+    "width": 640,
+    "height": 427,
+    "alt": "An elbow and forearm resting on a wet mineral bench beside translucent glass.",
+    "provenance": {
+      "source": "B-GRID.webp",
+      "grid_size": [
+        1280,
+        853
+      ],
+      "box": [
+        640,
+        426,
+        1280,
+        853
+      ],
+      "job": "5a004e11-eddc-4849-8292-1f566cf83a48",
+      "index": 4,
+      "method": "Mechanical quadrant crop, WebP encoding; no generative transformation"
+    }
+  },
+  "wood52": {
+    "file": "52c-sauna-wood.webp",
+    "width": 640,
+    "height": 427,
+    "alt": "The broad timber sauna seat meets a worn oak post against a mineral wall.",
+    "provenance": {
+      "source": "C-GRID.webp",
+      "grid_size": [
+        1280,
+        853
+      ],
+      "box": [
+        640,
+        426,
+        1280,
+        853
+      ],
+      "job": "7d2b15c4-56a5-44b3-b852-aa213abbf5b7",
+      "index": 4,
+      "method": "Mechanical quadrant crop, WebP encoding; no generative transformation"
+    }
   }
 }
