@@ -1,6 +1,6 @@
 """Targeted private-entry renderer. Never rebuild unrelated project pages."""
 from pathlib import Path
-import json,re,html
+import json,re,html,sys
 ROOT=Path(__file__).resolve().parents[1]
 CONFIG=ROOT/'assets/private-entries.json'
 esc=lambda s:html.escape(str(s),quote=True)
@@ -13,15 +13,26 @@ def asset_tags(s):
  tags='<link rel="stylesheet" href="/assets/private-access.css?v=t40-1"><script src="/assets/private-access.js?v=t38-1" defer></script>'
  s=re.sub(r'<link rel="stylesheet" href="/assets/private-access.css[^>]*><script src="/assets/private-access.js[^>]*></script>','',s)
  return s.replace('</head>',tags+'</head>')
-def decorate_lodge(s):
+def decorate_lodge(s, subtitle=None):
+ # Omitted subtitle deliberately retains the original lodge gate for archives.
+ subtitle_html='Lodges &amp; private baths.<br>An unbuilt hospitality study.' if subtitle is None else '<br>'.join(esc(line) for line in subtitle.splitlines())
  s=re.sub(r'<!-- private-page:start -->[\s\S]*?<!-- private-page:end -->','',s)
  s=re.sub(r'<html([^>]*)>',lambda m:'<html'+re.sub(r' data-private-(?:page|state)="[^"]*"','',m.group(1))+' data-private-page="en-creux" data-private-state="locked">',s,count=1)
- gate='''<!-- private-page:start --><section class="private-page-gate" aria-label="Private project"><a class="private-back" href="/projects/index.html">Back to Work</a><div class="private-page-copy"><p class="private-status">'''+LOCK+''' Locked project</p><h1>en creux</h1><p>Lodges &amp; private baths.<br>An unbuilt hospitality study.</p>'''+form('en-creux','lodge-direct-code')+'''<noscript>Enable JavaScript to enter the access code.</noscript></div></section><!-- private-page:end -->'''
+ gate='''<!-- private-page:start --><section class="private-page-gate" aria-label="Private project"><a class="private-back" href="/projects/index.html">Back to Work</a><div class="private-page-copy"><p class="private-status">'''+LOCK+''' Locked project</p><h1>en creux</h1><p>'''+subtitle_html+'''</p>'''+form('en-creux','lodge-direct-code')+'''<noscript>Enable JavaScript to enter the access code.</noscript></div></section><!-- private-page:end -->'''
  return asset_tags(s.replace('<body>','<body>'+gate,1))
-def build():
- data=json.loads(CONFIG.read_text());js=ROOT/'assets/private-access.js';js.write_text(re.sub(r"const digest='[0-9a-f]{64}'","const digest='"+data['digest']+"'",js.read_text()));p=ROOT/'projects/index.html';s=p.read_text()
+def lodge_source():
+ return json.loads((ROOT/'assets/project-drafts/en-creux.json').read_text())
+
+def update_work(source, include_rock=False):
+ p=ROOT/'projects/index.html';s=p.read_text()
  s=re.sub(r'<!-- private-card:start -->[\s\S]*?<!-- private-card:end -->','',s)
- card='''<!-- private-card:start --><article class="project-card terrain-stone private-project" data-private-scope="en-creux"><div class="card-image private-thumbnail" style="--preview-ratio:1.6" data-cycle="[]"><img src="../assets/en-creux/share-exterior-35.jpg" alt="Three secluded lodges in the Pyrenean landscape" width="1200" height="630" loading="eager" decoding="async"><div class="private-thumbnail-panel"><p class="private-status">'''+LOCK+'''<span data-private-label="en-creux">Locked project</span></p>'''+form('en-creux','lodge-work-code')+'''</div></div><div class="card-caption"><span>en creux</span><span>Spatial direction / Concept</span></div></article><!-- private-card:end -->'''
+ thumbnail=source.get('thumbnail',{})
+ hero=source.get('images',{}).get('hero',source.get('hero',{}))
+ poster='../assets/en-creux/'+thumbnail.get('poster','share-exterior-35.jpg')
+ animated=thumbnail.get('animated')
+ motion_attrs=f' data-en-creux-motion data-poster="{esc(poster)}" data-animated="{esc("../assets/en-creux/"+animated)}"' if animated else ''
+ image=f'<img src="{esc(poster)}"{motion_attrs} alt="{esc(hero.get("alt","Three secluded lodges in the Pyrenean landscape"))}" width="{int(thumbnail.get("width",1200))}" height="{int(thumbnail.get("height",630))}" loading="eager" decoding="async">'
+ card='''<!-- private-card:start --><article class="project-card terrain-stone private-project" data-private-scope="en-creux"><div class="card-image private-thumbnail" style="--preview-ratio:1.6" data-cycle="[]">'''+image+''' <div class="private-thumbnail-panel"><p class="private-status">'''+LOCK+'''<span data-private-label="en-creux">Locked project</span></p>'''+form('en-creux','lodge-work-code')+'''</div></div><div class="card-caption"><span>en creux</span><span>Spatial direction / Concept</span></div></article><!-- private-card:end -->'''
  pattern=r'(<div class="project-grid terrain-cluster work-featured"[^>]*>)';assert re.search(pattern,s)
  s=re.sub(pattern,lambda m:re.sub(r'data-count="\d+"','data-count="7"',m.group(1))+card,s,count=1)
  s=re.sub(r'\d+ selected / \d+ projects','7 selected / 22 projects',s,count=1)
@@ -29,17 +40,44 @@ def build():
  row='''<!-- private-work-row:start --><a class="work-row" href="en-creux.html" data-category="Spatial direction" data-selected="true" hidden><span class="work-row-number" aria-hidden="true"></span><span class="work-row-name">en creux / Locked</span><span class="work-row-category">Spatial direction</span><span class="work-row-arrow" aria-hidden="true">↗</span></a><!-- private-work-row:end -->'''
  s=s.replace('<div class="work-list">','<div class="work-list">'+row,1)
  if 'data-work-filter="Spatial direction"' not in s:s=s.replace('</nav><div class="work-list">','<a href="index.html?filter=Spatial%20direction#work-index-title" data-work-filter="Spatial direction">Spatial direction</a></nav><div class="work-list">',1)
- s=re.sub(r'<!-- private-section:start -->[\s\S]*?<!-- private-section:end -->','',s)
- s=s.replace('</nav></header>','<!-- private-section:start -->'+section_entry('rock-work-code')+'<!-- private-section:end --></nav></header>',1)
- p.write_text(asset_tags(s))
+ if include_rock:
+  s=re.sub(r'<!-- private-section:start -->[\s\S]*?<!-- private-section:end -->','',s)
+  s=s.replace('</nav></header>','<!-- private-section:start -->'+section_entry('rock-work-code')+'<!-- private-section:end --></nav></header>',1)
+ s=asset_tags(s)
+ s=re.sub(r'<script src="/assets/en-creux-thumb-motion.js[^>]*></script>','',s)
+ if animated:s=s.replace('</head>','<script src="/assets/en-creux-thumb-motion.js?v=t41-1" defer></script></head>')
+ p.write_text(s)
+
+def update_catalogue(source):
+ p=ROOT/'assets/project-catalogue.json'
+ catalogue=json.loads(p.read_text())
+ entry={'name':source.get('name','en creux'),'slug':'en-creux','category':'Spatial direction','kind':'private-project','description':source.get('description','Unbuilt hospitality study. Spatial concept, materials and image direction. Working title.'),'images':['assets/en-creux/'+source.get('images',{}).get('hero',source.get('hero',{}))['file']],'previews':['assets/en-creux/'+source.get('thumbnail',{}).get('poster','thumbnail.svg')],'locked':True}
+ matches=[i for i,x in enumerate(catalogue) if x.get('slug')=='en-creux']
+ if len(matches)>1:raise ValueError('Duplicate en-creux catalogue entries')
+ if matches:catalogue[matches[0]]=entry
+ else:catalogue.append(entry)
+ p.write_text(json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n')
+
+def build_lodge_only():
+ source=lodge_source()
+ update_work(source)
+ update_catalogue(source)
+ print('Updated only En creux in Work and its private catalogue record')
+
+def build():
+ data=json.loads(CONFIG.read_text());js=ROOT/'assets/private-access.js';js.write_text(re.sub(r"const digest='[0-9a-f]{64}'","const digest='"+data['digest']+"'",js.read_text()))
+ source=lodge_source()
+ update_work(source,include_rock=True)
+ update_catalogue(source)
  p=ROOT/'main.html';s=p.read_text();s=re.sub(r'<!-- private-section:start -->[\s\S]*?<!-- private-section:end -->','',s)
  rock=r'<a class="rock-entry"[^>]*>[\s\S]*?</a>'
  replacement='<!-- private-section:start -->'+section_entry('rock-home-code')+'<!-- private-section:end -->'
  if re.search(rock,s):s=re.sub(rock,replacement,s,count=1)
  else:s=re.sub(r'(<nav id="topnav">)([\s\S]*?)(</nav>)',lambda m:m.group(1)+m.group(2)+replacement+m.group(3),s,count=1)
  p.write_text(asset_tags(s))
- p=ROOT/'assets/project-catalogue.json';catalogue=json.loads(p.read_text());catalogue=[x for x in catalogue if x.get('slug')!='en-creux'];catalogue.append({'name':'en creux','slug':'en-creux','category':'Spatial direction','kind':'private-project','description':'Unbuilt hospitality study. Spatial concept, materials and image direction. Working title.','images':['assets/en-creux/exterior-38.webp'],'previews':['assets/en-creux/thumbnail.svg'],'locked':True});p.write_text(json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n')
- p=ROOT/'projects/en-creux.html';p.write_text(decorate_lodge(p.read_text()))
+ p=ROOT/'projects/en-creux.html';subtitle=source['descriptor']+'.\nAn unbuilt hospitality study.' if source.get('layout')=='group-house' else None;p.write_text(decorate_lodge(p.read_text(),subtitle=subtitle))
  p=ROOT/'_headers';s=p.read_text().replace('# Unlisted hospitality concept. No links from the public indices.','# Hospitality concept: visible as a locked Work entry; content stays noindex.');p.write_text(s)
  print('Updated only Work, home entry, lodge access and private catalogue record')
-if __name__=='__main__':build()
+if __name__=='__main__':
+ if '--lodge-only' in sys.argv[1:]:build_lodge_only()
+ else:build()

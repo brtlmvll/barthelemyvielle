@@ -14,6 +14,15 @@ parser.add_argument('slug', choices=['en-creux'])
 args = parser.parse_args()
 data = json.loads((ROOT / 'assets/project-drafts' / (args.slug + '.json')).read_text())
 assert data['visibility'] in ('unlisted','locked-work')
+if data.get('layout') == 'group-house':
+ from render_group_house import render
+ from build_private_entries import decorate_lodge
+ page=render(data)
+ target=ROOT/'projects'/(args.slug+'.html')
+ target.write_text(decorate_lodge(page, subtitle='Private group house & baths.\nAn unbuilt hospitality study.'))
+ (ROOT/'assets/en-creux/thumbnail.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250"><image href="group-thumb-poster.webp" width="400" height="250"/></svg>\n')
+ print('Built group-house draft:',target.relative_to(ROOT))
+ raise SystemExit(0)
 esc = lambda value: html.escape(str(value), quote=True)
 base = '../assets/en-creux/'
 sign = '<svg class="patio-sign" viewBox="0 0 64 64" aria-hidden="true"><path d="M0 0H64V64H43V56H56V8H8V56H29V64H0Z" fill="currentColor"/><path d="M21 21H43V43H21Z" fill="currentColor"/></svg>'
