@@ -80,3 +80,7 @@ Bart demande plus d’images et une planche de trois vues, puis signale le patio
 ## T38 · deux accès verrouillés
 
 Demande explicite de Bart : lodge visible dans Work, champ de code dans sa vignette ; Rockaedron en section verrouillée. Réemploi du code Rock, porte éditoriale navigateur et session. Nouvelle source assets/private-entries.json, génération ciblée --private-entries. L’ancienne exclusion de Work est remplacée dans ce périmètre. La grande ouverture alternative48 est conservée dans le volet d’étude. Branche codex/t38-private-work-entries.
+
+## T39 · détails MJ intégrés aux vues existantes
+
+Trois détails sélectionnés dans les derniers rendus personnalisés : seuil A3, contact pierre/verre B4, assise de sauna C4. Recadrages mécaniques ; aucune génération IA. Seuil et échange en regard, diptyque pierre/bois après les bains. Cadrages adaptés à 390 × 844 et 1280 × 900 ; lecteur à treize sources. Les vues principales et les accès T38 sont conservés. Branche codex/t39-lodges-mj-details.

@@ -54,7 +54,10 @@ gallery = [dict(src=base+data[key]['file'], alt=data[key]['alt'], caption=captio
     ('baths','The private hammam.'),
     ('sauna','The separate sauna.'),
     ('fresh','A pause in the open air.'),
-    ('opening','A glazed opening / alternative study.')
+    ('opening','A glazed opening / alternative study.'),
+    ('threshold52','At the courtyard threshold.'),
+    ('contact52','Wet stone / translucent glass.'),
+    ('wood52','Dry heat / timber at hand.')
 ]]
 gallery_json = json.dumps(gallery, ensure_ascii=False).replace('<', '\\u003c')
 zone_keys = {'01':'baths', '02':'courtyard', '03':'living'}
@@ -83,7 +86,7 @@ page = f'''<!doctype html>
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/en-creux.css?v=t37-1">
+<link rel="stylesheet" href="../assets/en-creux.css?v=t39-1">
 <script src="../assets/en-creux.js?v=t37-1" defer></script>
 </head>
 <body>
@@ -95,8 +98,9 @@ page = f'''<!doctype html>
 </section>
 <div class="project-line"><h1 id="project-title">en creux</h1><p>Three secluded lodges. A courtyard and private baths for each.</p><nav aria-label="Project chapters"><a href="#courtyard">Courtyard</a><a href="#baths">Baths</a><a href="#living">Living</a><a href="#identity">Study</a></nav></div>
 <section class="image-run" id="courtyard" aria-label="The entrance courtyard"><div class="courtyard-sequence"><div class="patio-dedicated">{figure('courtyard','The entrance courtyard / open sky, sheltered edges.')}</div><div class="courtyard-side"><div class="court-architecture">{figure('patio','Living around the courtyard.')}</div><div class="court-moment">{figure('fresh','A pause at the courtyard threshold.')}</div></div></div></section>
-<section class="image-run" aria-label="A moment beside the courtyard"><div class="wide exchange">{figure('living','A quiet exchange beside the courtyard.')}</div></section>
+<section class="image-run" aria-label="A moment beside the courtyard"><div class="threshold-exchange"><div class="threshold-detail">{figure('threshold52','At the courtyard threshold.')}</div><div class="exchange-context">{figure('living','A quiet exchange beside the courtyard.')}</div></div></section>
 <section class="image-run" id="baths" aria-label="Private baths and open air"><div class="image-pair heat-air"><div class="hammam">{figure('baths49','Resting in the private hammam.')}</div><div class="sauna">{figure('sauna','Separate sauna / dry heat.')}</div></div></section>
+<section class="image-run" aria-label="Bathing material details"><div class="bath-details"><div>{figure('contact52','Wet stone / translucent glass.')}</div><div>{figure('wood52','Dry heat / timber at hand.')}</div></div></section>
 <section class="image-run" id="living" aria-label="Living and material details"><div class="image-pair material-pair"><div class="living-scene">{figure('living49','The courtyard, from the living room.')}</div><div class="material">{crop('living-touch')}</div></div></section>
 <details class="study-fold" id="identity"><summary><span>Spatial concept &amp; identity</span><span class="fold-label">Open study +</span></summary>
 <div class="study-content">{sequence}<section class="spatial-alternative"><p>Alternative opening / spatial study</p>{figure('opening','Alternative opening / not a reconstruction of the retained room.')}</section>
