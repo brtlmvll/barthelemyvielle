@@ -75,3 +75,8 @@ Correction demandée par Bart : flux photographique dense, crops paysage/portrai
 ## T37 · patio visible et trois vues complémentaires
 
 Bart demande plus d’images et une planche de trois vues, puis signale le patio absent. Vue49 dédiée et trois découpes natives intégrées, architecture et scènes précédentes conservées ; dix sources dans le lecteur. Branche codex/t37-lodges-dedicated-courtyard.
+
+
+## T38 · deux accès verrouillés
+
+Demande explicite de Bart : lodge visible dans Work, champ de code dans sa vignette ; Rockaedron en section verrouillée. Réemploi du code Rock, porte éditoriale navigateur et session. Nouvelle source assets/private-entries.json, génération ciblée --private-entries. L’ancienne exclusion de Work est remplacée dans ce périmètre. La grande ouverture alternative48 est conservée dans le volet d’étude. Branche codex/t38-private-work-entries.

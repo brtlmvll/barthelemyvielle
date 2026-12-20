@@ -4,7 +4,7 @@
   "descriptor": "Lodges & baths",
   "status": "Unbuilt concept",
   "working_title": true,
-  "visibility": "unlisted",
+  "visibility": "locked-work",
   "description": "A hospitality study in the Pyrenees: three secluded lodges, inward-looking courtyards and private baths. Spatial concept, materials and visual identity.",
   "hero": {
     "file": "exterior-38.webp",
@@ -157,12 +157,13 @@
     "method": "Mechanical crop and downsample of the exterior38 master."
   },
   "page_direction": {
-    "version": "T37",
+    "version": "T38",
     "intent": "Dedicated courtyard49 shown in full, connected living38 and human moment47 beside it. New bath49 and living49 complement the earlier sources, not a collage image on the page.",
     "name_status": "working_title",
     "new_ai_images": 1,
     "native_crops": 3,
-    "review": "134 retrieved visuals scanned in contact sheets, five key references inspected full-size, latest personalized MJ grids rechecked. This does not certify every historical output or measured continuity."
+    "review": "134 retrieved visuals scanned in contact sheets, five key references inspected full-size, latest personalized MJ grids rechecked. This does not certify every historical output or measured continuity.",
+    "access": "Visible locked project in Work; inline access code. Existing Rockaedron code reused."
   },
   "sauna": {
     "file": "sauna-38.webp",

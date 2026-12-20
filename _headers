@@ -14,7 +14,7 @@
 /gc-shift/*
   Cache-Control: no-cache
 
-# Unlisted hospitality concept. No links from the public indices.
+# Hospitality concept: visible as a locked Work entry; content stays noindex.
 /projects/en-creux
   X-Robots-Tag: noindex, nofollow, noarchive, noimageindex
 /projects/en-creux.html
