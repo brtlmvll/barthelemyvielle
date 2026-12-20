@@ -98,3 +98,8 @@ Demande explicite de Bart : commencer la page du nouveau bâtiment unique pour g
 ## T42 · sous-menu des deux projets d’hospitalité
 
 Bart demande Work → choix des deux projets → retour au choix. Nouvelle page hospitality.html derrière le même accès existant ; cartes vers les lodges conservés et la maison de groupe. Liens de retour en tête des deux pages. Correction du décorateur de porte : prendre aussi les balises body avec classe. Vérificateur et portée d’accès conservés. Aucun nouveau lot d’images dans ce lot web.
+
+
+## T43 · vues16 intégrées
+
+Bart demande de pousser intelligemment les deux nouvelles vues. Patio16B et hammam16A remplacent06/13A dans le parcours, avec cadrages paysage et ancien corpus conservé. Détail de dalle issu16A, ouvrant sa propre source dans le lecteur ; ordre spatial et lecteur alignés, sauna entre les deux hammams. GIF Work actualisé avec façade et patio. Les écarts de menuiserie/filtre extérieur sont indiqués dans le volet d’étude ; aucune continuité métrique revendiquée. Sous-menu T42, codes et ancienne page lodges conservés. Branche codex/t43-group-house-photo-upgrade.

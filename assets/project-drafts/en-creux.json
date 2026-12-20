@@ -15,16 +15,16 @@
       "alt": "One low polygonal group house in a green Pyrenean wood, with a central courtyard and an enclosed bath court screened by slate-brick masonry."
     },
     "courtyard": {
-      "file": "group-patio-06.webp",
-      "width": 742,
-      "height": 1014,
-      "alt": "Small entry courtyard with a square roof opening, a rooted tree, heavy oak door and diamond timber screen."
-    },
-    "primary": {
-      "file": "group-hammam-main-13.webp",
+      "file": "group-patio-16.webp",
       "width": 1536,
       "height": 1024,
-      "alt": "Main low slate hammam, with broad stone benches, steam, a walkable drained floor and frosted glass toward the screened bath court."
+      "alt": "Compact courtyard with deep stepped square eaves, rooted hazel, heavy oak entrance door and a built-in seat in the adjacent living room."
+    },
+    "primary": {
+      "file": "group-hammam-main-16.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Low mineral hammam study with distinct slate slab seats, cast mineral bench fronts, steam, frosted rear glazing and a drained walking floor."
     },
     "secondary": {
       "file": "group-hammam-small-13.webp",
@@ -38,17 +38,17 @@
       "height": 1024,
       "alt": "Separate mineral sauna study with removable timber seats and a high window toward the planted bank."
     },
-    "screen": {
-      "file": "group-screen-detail.webp",
-      "width": 430,
-      "height": 275,
-      "alt": "Detail of the slate-brick screen between thick mineral jambs, above the solid bath privacy wall.",
-      "source": "hero",
+    "material": {
+      "file": "group-slate-detail-16.webp",
+      "width": 640,
+      "height": 490,
+      "alt": "Close detail of the slate seat cap and its joint above a quiet mineral bench front in the main hammam study.",
+      "source": "primary",
       "crop": [
-        1150,
-        335,
-        1580,
-        610
+        896,
+        534,
+        1536,
+        1024
       ]
     }
   },
@@ -60,7 +60,7 @@
     "alt": "One low polygonal group house in a green Pyrenean wood, with a central courtyard and an enclosed bath court screened by slate-brick masonry."
   },
   "thumbnail": {
-    "animated": "group-thumb.gif",
+    "animated": "group-thumb-16.gif",
     "poster": "group-thumb-poster.webp",
     "width": 400,
     "height": 250,
@@ -74,6 +74,13 @@
     "outdoor_hot_bath": 1
   },
   "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
-  "page_version": "T41",
-  "photographic_captions": false
+  "page_version": "T43",
+  "photographic_captions": false,
+  "provenance": {
+    "courtyard": "upgrade-16/16B-PATIO.png",
+    "primary": "upgrade-16/16A-HAMMAM.png",
+    "material": "mechanical detail crop from16A",
+    "previous_source": "docs/archives/en-creux-t42.json",
+    "continuity": "Courtyard joinery and outer bath screen are design variants; exact exterior/plan match remains open."
+  }
 }
