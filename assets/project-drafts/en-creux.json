@@ -50,6 +50,33 @@
         1536,
         1024
       ]
+    },
+    "joinery": {
+      "file": "group-joinery-detail-18.webp",
+      "width": 608,
+      "height": 440,
+      "alt": "Detail of the incised lozenge frieze and oak joinery in the courtyard study.",
+      "source": "courtyard",
+      "crop": [
+        497,
+        345,
+        1105,
+        785
+      ]
+    },
+    "bench": {
+      "file": "group-bench-study-18.webp",
+      "width": 592,
+      "height": 421,
+      "alt": "Material study of a solid oak seat on a cast mineral bench with an incised diamond on its end.",
+      "source_file": "objets-04/04-FAMILLE-BETON-MARBRE.png",
+      "status": "separate material study, not built installation",
+      "crop": [
+        944,
+        397,
+        1536,
+        818
+      ]
     }
   },
   "share_image": {
@@ -74,7 +101,7 @@
     "outdoor_hot_bath": 1
   },
   "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
-  "page_version": "T43",
+  "page_version": "T44",
   "photographic_captions": false,
   "provenance": {
     "courtyard": "upgrade-16/16B-PATIO.png",
@@ -82,5 +109,6 @@
     "material": "mechanical detail crop from16A",
     "previous_source": "docs/archives/en-creux-t42.json",
     "continuity": "Courtyard joinery and outer bath screen are design variants; exact exterior/plan match remains open."
-  }
+  },
+  "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."
 }
