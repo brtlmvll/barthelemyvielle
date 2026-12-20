@@ -103,3 +103,8 @@ Bart demande Work → choix des deux projets → retour au choix. Nouvelle page 
 ## T43 · vues16 intégrées
 
 Bart demande de pousser intelligemment les deux nouvelles vues. Patio16B et hammam16A remplacent06/13A dans le parcours, avec cadrages paysage et ancien corpus conservé. Détail de dalle issu16A, ouvrant sa propre source dans le lecteur ; ordre spatial et lecteur alignés, sauna entre les deux hammams. GIF Work actualisé avec façade et patio. Les écarts de menuiserie/filtre extérieur sont indiqués dans le volet d’étude ; aucune continuité métrique revendiquée. Sous-menu T42, codes et ancienne page lodges conservés. Branche codex/t43-group-house-photo-upgrade.
+
+
+## T44 · retour aux matières
+
+Bart refuse les éléments vectoriels de bas de page et demande une passe sur la méthode et le rendu artificiel. Planche, monogramme et cartouche retirés du parcours maison de groupe ; fichiers conservés. Trois détails photographiques sourcés : dalle du hammam16A, frise du patio16B, banc d’un essai objets04. Le banc reste une étude séparée, la marque reste à concevoir. Lecteur relié à la bonne source et limité par la résolution native. Aucune nouvelle génération ; architecture principale, navigation et GIF inchangés. Branche codex/t44-material-editorial.
