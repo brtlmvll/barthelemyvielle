@@ -1,0 +1,20 @@
+{
+  "version": "T38",
+  "code_source": "Existing Rockaedron access code; verifier reused unchanged. Browser-side editorial gate, not server authentication.",
+  "digest": "996ac61566a0c92c056d5e2daf73f6dc989cb743836ce78ccfd828f14da68994",
+  "entries": [
+    {
+      "scope": "en-creux",
+      "title": "en creux",
+      "url": "/projects/en-creux.html",
+      "placement": "Work thumbnail, inline code entry",
+      "status": "Unbuilt concept / working title"
+    },
+    {
+      "scope": "rockaedron",
+      "title": "Rockaedron",
+      "url": "/editions/rockaedron/",
+      "placement": "Locked section, home and Work navigation"
+    }
+  ]
+}

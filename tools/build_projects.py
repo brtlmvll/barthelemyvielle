@@ -1,6 +1,9 @@
 """Build standalone project pages from the existing portfolio and local asset manifest."""
 from pathlib import Path
 import sys, runpy
+if sys.argv[1:] == ['--private-entries']:
+ runpy.run_path(str(Path(__file__).with_name('build_private_entries.py')), run_name='__main__')
+ raise SystemExit
 # Unlisted drafts have their own source and preserve the curated public pages.
 if len(sys.argv) == 3 and sys.argv[1] == '--draft':
  sys.argv = [str(Path(__file__).with_name('build_project_draft.py')), sys.argv[2]]

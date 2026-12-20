@@ -586,5 +586,19 @@
       "assets/archive/kosmo/07.jpg",
       "assets/archive/kosmo/01.jpg"
     ]
+  },
+  {
+    "name": "en creux",
+    "slug": "en-creux",
+    "category": "Spatial direction",
+    "kind": "private-project",
+    "description": "Unbuilt hospitality study. Spatial concept, materials and image direction. Working title.",
+    "images": [
+      "assets/en-creux/exterior-38.webp"
+    ],
+    "previews": [
+      "assets/en-creux/thumbnail.svg"
+    ],
+    "locked": true
   }
 ]
