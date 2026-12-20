@@ -108,3 +108,8 @@ Bart demande de pousser intelligemment les deux nouvelles vues. Patio16B et hamm
 ## T44 · retour aux matières
 
 Bart refuse les éléments vectoriels de bas de page et demande une passe sur la méthode et le rendu artificiel. Planche, monogramme et cartouche retirés du parcours maison de groupe ; fichiers conservés. Trois détails photographiques sourcés : dalle du hammam16A, frise du patio16B, banc d’un essai objets04. Le banc reste une étude séparée, la marque reste à concevoir. Lecteur relié à la bonne source et limité par la résolution native. Aucune nouvelle génération ; architecture principale, navigation et GIF inchangés. Branche codex/t44-material-editorial.
+
+
+## T45 · maison complète en images
+
+Bart demande une autre vue extérieure, une chambre, un séjour avec grande fenêtre et la reprise de la façade d’introduction. Quatre images19A–D générées depuis une organisation commune proposée ; cadrage des pièces et des ouvertures contrôlé, sans continuité métrique certifiée. Nouvelle séquence : façade, séjour, patio/chambre, hammam/sauna, retour extérieur, détails. Le petit hammam antérieur reste accessible dans le volet d’étude ; sources conservées. Work, sous-menu et partage suivent la nouvelle façade. Branche codex/t45-complete-house-views.

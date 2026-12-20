@@ -20,7 +20,7 @@ if data.get('layout') == 'group-house':
  page=render(data)
  target=ROOT/'projects'/(args.slug+'.html')
  target.write_text(decorate_lodge(page, subtitle='Private group house & baths.\nAn unbuilt hospitality study.'))
- (ROOT/'assets/en-creux/thumbnail.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250"><image href="group-thumb-poster.webp" width="400" height="250"/></svg>\n')
+ (ROOT/'assets/en-creux/thumbnail.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250"><image href="'+html.escape(data["thumbnail"]["poster"],quote=True)+'" width="400" height="250"/></svg>\n')
  print('Built group-house draft:',target.relative_to(ROOT))
  raise SystemExit(0)
 esc = lambda value: html.escape(str(value), quote=True)

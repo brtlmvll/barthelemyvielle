@@ -1,0 +1,114 @@
+{
+  "slug": "en-creux",
+  "name": "en creux",
+  "layout": "group-house",
+  "descriptor": "Private group house & baths",
+  "status": "Unbuilt concept",
+  "working_title": true,
+  "visibility": "locked-work",
+  "description": "A private group house in the Pyrenees: three bedrooms, an inward-looking courtyard and a sequence of mineral bathing rooms. Spatial and visual identity study, unbuilt.",
+  "images": {
+    "hero": {
+      "file": "group-exterior-12.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "One low polygonal group house in a green Pyrenean wood, with a central courtyard and an enclosed bath court screened by slate-brick masonry."
+    },
+    "courtyard": {
+      "file": "group-patio-16.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Compact courtyard with deep stepped square eaves, rooted hazel, heavy oak entrance door and a built-in seat in the adjacent living room."
+    },
+    "primary": {
+      "file": "group-hammam-main-16.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Low mineral hammam study with distinct slate slab seats, cast mineral bench fronts, steam, frosted rear glazing and a drained walking floor."
+    },
+    "secondary": {
+      "file": "group-hammam-small-13.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Small pale mineral hammam study, stepped low ceiling, reclining ledge and soft roof daylight."
+    },
+    "sauna": {
+      "file": "group-sauna-03.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Separate mineral sauna study with removable timber seats and a high window toward the planted bank."
+    },
+    "material": {
+      "file": "group-slate-detail-16.webp",
+      "width": 640,
+      "height": 490,
+      "alt": "Close detail of the slate seat cap and its joint above a quiet mineral bench front in the main hammam study.",
+      "source": "primary",
+      "crop": [
+        896,
+        534,
+        1536,
+        1024
+      ]
+    },
+    "joinery": {
+      "file": "group-joinery-detail-18.webp",
+      "width": 608,
+      "height": 440,
+      "alt": "Detail of the incised lozenge frieze and oak joinery in the courtyard study.",
+      "source": "courtyard",
+      "crop": [
+        497,
+        345,
+        1105,
+        785
+      ]
+    },
+    "bench": {
+      "file": "group-bench-study-18.webp",
+      "width": 592,
+      "height": 421,
+      "alt": "Material study of a solid oak seat on a cast mineral bench with an incised diamond on its end.",
+      "source_file": "objets-04/04-FAMILLE-BETON-MARBRE.png",
+      "status": "separate material study, not built installation",
+      "crop": [
+        944,
+        397,
+        1536,
+        818
+      ]
+    }
+  },
+  "share_image": {
+    "file": "group-share.jpg",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg",
+    "alt": "One low polygonal group house in a green Pyrenean wood, with a central courtyard and an enclosed bath court screened by slate-brick masonry."
+  },
+  "thumbnail": {
+    "animated": "group-thumb-16.gif",
+    "poster": "group-thumb-poster.webp",
+    "width": 400,
+    "height": 250,
+    "duration_ms": 6600
+  },
+  "programme": {
+    "bedrooms": 3,
+    "main_hammam": 1,
+    "secondary_hammam": "additional room under study; location not fixed",
+    "sauna": 1,
+    "outdoor_hot_bath": 1
+  },
+  "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
+  "page_version": "T44",
+  "photographic_captions": false,
+  "provenance": {
+    "courtyard": "upgrade-16/16B-PATIO.png",
+    "primary": "upgrade-16/16A-HAMMAM.png",
+    "material": "mechanical detail crop from16A",
+    "previous_source": "docs/archives/en-creux-t42.json",
+    "continuity": "Courtyard joinery and outer bath screen are design variants; exact exterior/plan match remains open."
+  },
+  "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."
+}

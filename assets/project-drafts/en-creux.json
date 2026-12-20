@@ -9,10 +9,10 @@
   "description": "A private group house in the Pyrenees: three bedrooms, an inward-looking courtyard and a sequence of mineral bathing rooms. Spatial and visual identity study, unbuilt.",
   "images": {
     "hero": {
-      "file": "group-exterior-12.webp",
+      "file": "group-exterior-19.webp",
       "width": 1672,
       "height": 941,
-      "alt": "One low polygonal group house in a green Pyrenean wood, with a central courtyard and an enclosed bath court screened by slate-brick masonry."
+      "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
     },
     "courtyard": {
       "file": "group-patio-16.webp",
@@ -77,18 +77,36 @@
         1536,
         818
       ]
+    },
+    "exterior": {
+      "file": "group-west-return-19.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "Second exterior study from the west corner, showing the side bedroom window, living bay, central courtyard entrance and one continuous low roof."
+    },
+    "bedroom": {
+      "file": "group-bedroom-19.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Compact bedroom study with a low oak bed, deep stone window seat and a large picture window onto a private wooded slope."
+    },
+    "living": {
+      "file": "group-living-19.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "Shared living and dining room with a large woodland window, built-in linen daybed, solid oak table and direct connection to the square courtyard."
     }
   },
   "share_image": {
-    "file": "group-share.jpg",
+    "file": "group-share-19.jpg",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg",
-    "alt": "One low polygonal group house in a green Pyrenean wood, with a central courtyard and an enclosed bath court screened by slate-brick masonry."
+    "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
   },
   "thumbnail": {
-    "animated": "group-thumb-16.gif",
-    "poster": "group-thumb-poster.webp",
+    "animated": "group-thumb-19.gif",
+    "poster": "group-thumb-poster-19.webp",
     "width": 400,
     "height": 250,
     "duration_ms": 6600
@@ -96,19 +114,25 @@
   "programme": {
     "bedrooms": 3,
     "main_hammam": 1,
-    "secondary_hammam": "additional room under study; location not fixed",
+    "secondary_hammam": "separate development study; not placed in the current room sequence",
     "sauna": 1,
     "outdoor_hot_bath": 1
   },
   "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
-  "page_version": "T44",
+  "page_version": "T45",
   "photographic_captions": false,
   "provenance": {
     "courtyard": "upgrade-16/16B-PATIO.png",
     "primary": "upgrade-16/16A-HAMMAM.png",
     "material": "mechanical detail crop from16A",
-    "previous_source": "docs/archives/en-creux-t42.json",
-    "continuity": "Courtyard joinery and outer bath screen are design variants; exact exterior/plan match remains open."
+    "previous_source": "docs/archives/en-creux-t44.json",
+    "continuity": "Courtyard joinery and outer bath screen are design variants; exact exterior/plan match remains open.",
+    "lot19": {
+      "hero": "19A-FACADE.png",
+      "exterior": "19B-EXTERIEUR-RETOUR.png",
+      "bedroom": "19C-CHAMBRE.png",
+      "living": "19D-SEJOUR.png"
+    }
   },
   "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."
 }
