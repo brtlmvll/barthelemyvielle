@@ -1,0 +1,23 @@
+{
+  "title": "Hospitality studies",
+  "projects": [
+    {
+      "title": "Private lodges",
+      "description": "Three secluded lodges · Courtyards & private baths",
+      "url": "en-creux-lodges.html",
+      "image": "exterior-38.webp",
+      "width": 1586,
+      "height": 992,
+      "alt": "Three low lodges spaced apart in a rocky Pyrenean landscape."
+    },
+    {
+      "title": "Group house",
+      "description": "One house · Three bedrooms & a private bathing sequence",
+      "url": "en-creux.html",
+      "image": "group-exterior-12.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "One low house in a green Pyrenean wood, with courtyard and screened bathing court."
+    }
+  ]
+}
