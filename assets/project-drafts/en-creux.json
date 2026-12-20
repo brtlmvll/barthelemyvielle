@@ -157,12 +157,12 @@
     "method": "Mechanical crop and downsample of the exterior38 master."
   },
   "page_direction": {
-    "version": "T39",
-    "intent": "Keep the main views. Add the entrance threshold alongside the human exchange, then a wet stone / dry timber detail pair after the baths.",
+    "version": "T40",
+    "intent": "Architecture and sensory traces first. Remove three face-dominant scenes and old bath variants from the reader; keep source files. No photographic captions.",
     "name_status": "working_title",
     "new_ai_images": 0,
-    "native_crops": 3,
-    "review": "Three latest personalized MJ grids inspected, selected A3 B4 C4 examined individually. Architecture and earlier visual decisions preserved; selected details remain concept imagery.",
+    "native_crops": 0,
+    "review": "Editorial duplicates are checked by scene and role, not just unique filenames. Current page uses nine sources including the alternative in the study fold.",
     "access": "Visible locked project in Work; inline access code. Existing Rockaedron code reused."
   },
   "sauna": {

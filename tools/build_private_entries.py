@@ -10,7 +10,7 @@ def form(scope,uid):
 def section_entry(uid):
  return f'''<details class="private-section" data-private-scope="rockaedron"><summary>Rockaedron {LOCK}<span data-private-label="rockaedron">Locked</span></summary><div class="private-section-panel"><p>Private section</p><button class="private-panel-close" type="button" data-private-close aria-label="Close private access">×</button>{form('rockaedron',uid)}</div></details>'''
 def asset_tags(s):
- tags='<link rel="stylesheet" href="/assets/private-access.css?v=t38-1"><script src="/assets/private-access.js?v=t38-1" defer></script>'
+ tags='<link rel="stylesheet" href="/assets/private-access.css?v=t40-1"><script src="/assets/private-access.js?v=t38-1" defer></script>'
  s=re.sub(r'<link rel="stylesheet" href="/assets/private-access.css[^>]*><script src="/assets/private-access.js[^>]*></script>','',s)
  return s.replace('</head>',tags+'</head>')
 def decorate_lodge(s):
@@ -21,7 +21,7 @@ def decorate_lodge(s):
 def build():
  data=json.loads(CONFIG.read_text());js=ROOT/'assets/private-access.js';js.write_text(re.sub(r"const digest='[0-9a-f]{64}'","const digest='"+data['digest']+"'",js.read_text()));p=ROOT/'projects/index.html';s=p.read_text()
  s=re.sub(r'<!-- private-card:start -->[\s\S]*?<!-- private-card:end -->','',s)
- card='''<!-- private-card:start --><article class="project-card terrain-stone private-project" data-private-scope="en-creux"><div class="private-thumbnail"><img src="../assets/en-creux/share-exterior-35.jpg" alt="Three secluded lodges in the Pyrenean landscape" width="1200" height="630" loading="eager" decoding="async"><div class="private-thumbnail-panel"><p class="private-status">'''+LOCK+'''<span data-private-label="en-creux">Locked project</span></p>'''+form('en-creux','lodge-work-code')+'''</div></div><div class="card-caption"><span>en creux</span><span>Spatial direction / Concept</span></div></article><!-- private-card:end -->'''
+ card='''<!-- private-card:start --><article class="project-card terrain-stone private-project" data-private-scope="en-creux"><div class="card-image private-thumbnail" style="--preview-ratio:1.6" data-cycle="[]"><img src="../assets/en-creux/share-exterior-35.jpg" alt="Three secluded lodges in the Pyrenean landscape" width="1200" height="630" loading="eager" decoding="async"><div class="private-thumbnail-panel"><p class="private-status">'''+LOCK+'''<span data-private-label="en-creux">Locked project</span></p>'''+form('en-creux','lodge-work-code')+'''</div></div><div class="card-caption"><span>en creux</span><span>Spatial direction / Concept</span></div></article><!-- private-card:end -->'''
  pattern=r'(<div class="project-grid terrain-cluster work-featured"[^>]*>)';assert re.search(pattern,s)
  s=re.sub(pattern,lambda m:re.sub(r'data-count="\d+"','data-count="7"',m.group(1))+card,s,count=1)
  s=re.sub(r'\d+ selected / \d+ projects','7 selected / 22 projects',s,count=1)
