@@ -7,7 +7,7 @@
 @media(max-width:800px){.group-intro{grid-template-columns:1fr 1fr;gap:16px}.group-intro nav{grid-column:1/-1;justify-content:space-between}.group-credit{justify-self:end}.group-intro h1{font-size:64px}.group-material-type{padding:8% 10%}}
 @media(max-width:600px){.group-intro{padding:19px 14px 6px;gap:12px}.group-intro h1{font-size:53px}.group-credit,.group-status{font-size:9px}.group-intro nav{font-size:10px}.group-arrival{display:block;height:auto;max-height:none}.group-arrival .group-court{aspect-ratio:3/2}.group-arrival .group-main-heat{aspect-ratio:3/2}.group-baths{display:block;height:auto}.group-baths>div{aspect-ratio:3/2}.group-baths>div+div{margin-top:2px}.group-material{height:auto;grid-template-columns:1fr 1fr}.group-material>div:first-child{aspect-ratio:1}.group-material-type{padding:18px}.group-small-mark{width:25px;height:25px}.group-material-type>p{font-size:29px}.group-material-type>span{font-size:7px}.group-notes{grid-template-columns:1fr;gap:12px;font-size:11px}}
 
-.group-material-wordmark{display:block;width:100%;height:auto;filter:brightness(0) invert(1);opacity:.9}.group-house .private-page-gate{background-image:linear-gradient(90deg,#172019e8,#17201970),url("/assets/en-creux/group-exterior-19.webp");background-position:center 55%}
+.group-material-wordmark{display:block;width:100%;height:auto;filter:brightness(0) invert(1);opacity:.9}.group-house .private-page-gate{background-image:linear-gradient(90deg,#172019e8,#17201970),url("/assets/en-creux/group-exterior-22.webp");background-position:center 55%}
 
 
 /* T44: material evidence replaces the rejected identity board. */

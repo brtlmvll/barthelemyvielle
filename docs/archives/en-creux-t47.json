@@ -1,0 +1,195 @@
+{
+  "slug": "en-creux",
+  "name": "en creux",
+  "layout": "group-house",
+  "descriptor": "Private group house & baths",
+  "status": "Unbuilt concept",
+  "working_title": true,
+  "visibility": "locked-work",
+  "description": "A private group house in the Pyrenees: three bedrooms, an inward-looking courtyard and a sequence of mineral bathing rooms. Spatial and visual identity study, unbuilt.",
+  "images": {
+    "hero": {
+      "file": "group-exterior-19.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
+    },
+    "courtyard": {
+      "file": "group-patio-16.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Compact courtyard with deep stepped square eaves, rooted hazel, heavy oak entrance door and a built-in seat in the adjacent living room."
+    },
+    "primary": {
+      "file": "group-hammam-main-16.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Low mineral hammam study with distinct slate slab seats, cast mineral bench fronts, steam, frosted rear glazing and a drained walking floor."
+    },
+    "secondary": {
+      "file": "group-hammam-small-13.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Small pale mineral hammam study, stepped low ceiling, reclining ledge and soft roof daylight."
+    },
+    "sauna": {
+      "file": "group-sauna-03.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Separate mineral sauna study with removable timber seats and a high window toward the planted bank."
+    },
+    "material": {
+      "file": "group-slate-detail-16.webp",
+      "width": 640,
+      "height": 490,
+      "alt": "Close detail of the slate seat cap and its joint above a quiet mineral bench front in the main hammam study.",
+      "source": "primary",
+      "crop": [
+        896,
+        534,
+        1536,
+        1024
+      ]
+    },
+    "joinery": {
+      "file": "group-joinery-detail-18.webp",
+      "width": 608,
+      "height": 440,
+      "alt": "Detail of the incised lozenge frieze and oak joinery in the courtyard study.",
+      "source": "courtyard",
+      "crop": [
+        497,
+        345,
+        1105,
+        785
+      ]
+    },
+    "bench": {
+      "file": "group-bench-study-18.webp",
+      "width": 592,
+      "height": 421,
+      "alt": "Material study of a solid oak seat on a cast mineral bench with an incised diamond on its end.",
+      "source_file": "objets-04/04-FAMILLE-BETON-MARBRE.png",
+      "status": "separate material study, not built installation",
+      "crop": [
+        944,
+        397,
+        1536,
+        818
+      ]
+    },
+    "exterior": {
+      "file": "group-west-return-20.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "Second exterior study from the west corner, showing the side bedroom window, living bay, central courtyard entrance and one continuous low roof."
+    },
+    "bedroom": {
+      "file": "group-bedroom-19.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Compact bedroom study with a low oak bed, deep stone window seat and a large picture window onto a private wooded slope."
+    },
+    "living": {
+      "file": "group-living-20.webp",
+      "width": 1672,
+      "height": 941,
+      "alt": "Shared living and dining room with a large woodland window, built-in linen daybed, solid oak table and direct connection to the square courtyard."
+    },
+    "rain": {
+      "file": "group-rain-detail-21.webp",
+      "width": 1024,
+      "height": 200,
+      "alt": "Rainwater in a narrow channel between wet reclaimed slate paving slabs. Material study."
+    },
+    "glass": {
+      "file": "group-glass-detail-21.webp",
+      "width": 896,
+      "height": 1344,
+      "alt": "Condensation and fine runnels on glass, with woodland and a barely visible anonymous shoulder beyond. Atmosphere study."
+    },
+    "oak": {
+      "file": "group-oak-detail-21.webp",
+      "width": 1152,
+      "height": 648,
+      "alt": "Oak end grain and a repaired joint beside linen and slate flooring. Joinery study."
+    }
+  },
+  "share_image": {
+    "file": "group-share-19.jpg",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg",
+    "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
+  },
+  "thumbnail": {
+    "animated": "group-thumb-20.gif",
+    "poster": "group-thumb-poster-19.webp",
+    "width": 400,
+    "height": 250,
+    "duration_ms": 6600
+  },
+  "programme": {
+    "bedrooms": 3,
+    "main_hammam": 1,
+    "secondary_hammam": "separate development study; not placed in the current room sequence",
+    "sauna": 1,
+    "outdoor_hot_bath": 1
+  },
+  "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
+  "page_version": "T47",
+  "photographic_captions": false,
+  "provenance": {
+    "courtyard": "upgrade-16/16B-PATIO.png",
+    "primary": "upgrade-16/16A-HAMMAM.png",
+    "material": "mechanical detail crop from16A",
+    "previous_source": "docs/archives/en-creux-t44.json",
+    "continuity": "Courtyard joinery and outer bath screen are design variants; exact exterior/plan match remains open.",
+    "lot19": {
+      "hero": "19A-FACADE.png",
+      "exterior": "19B-EXTERIEUR-RETOUR.png",
+      "bedroom": "19C-CHAMBRE.png",
+      "living": "19D-SEJOUR.png"
+    },
+    "lot20": {
+      "selected": [
+        "20B-LOCAL.png",
+        "20D-LOCAL.png"
+      ],
+      "not_selected": [
+        "20A-LOCAL.png",
+        "20C-LOCAL.png"
+      ],
+      "method": "AI edits isolated with masks onto original sources; camera and all pixels outside mask retained in PNG"
+    },
+    "lot21": {
+      "type": "existing Midjourney material and atmosphere studies, selected and mechanically cropped",
+      "rain": {
+        "job": "daddd248-079f-4c4e-a829-f85f48b46287",
+        "index": 2,
+        "crop": {
+          "left": 80,
+          "top": 600,
+          "width": 1024,
+          "height": 200
+        }
+      },
+      "glass": {
+        "job": "c6c58eac-7c54-4417-880d-d5d7abc1cb56",
+        "index": 0
+      },
+      "oak": {
+        "job": "3f77ff11-14b1-4ff0-8ebf-19f0d8ccafc5",
+        "index": 3,
+        "crop": {
+          "left": 100,
+          "top": 220,
+          "width": 1152,
+          "height": 648
+        }
+      },
+      "new_generation": 0
+    }
+  },
+  "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."
+}

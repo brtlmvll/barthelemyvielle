@@ -9,10 +9,10 @@
   "description": "A private group house in the Pyrenees: three bedrooms, an inward-looking courtyard and a sequence of mineral bathing rooms. Spatial and visual identity study, unbuilt.",
   "images": {
     "hero": {
-      "file": "group-exterior-19.webp",
+      "file": "group-exterior-22.webp",
       "width": 1672,
       "height": 941,
-      "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
+      "alt": "Front exterior study with horizontal charcoal schist piers, a reclaimed stone entrance landing and broad approach slabs in a wooded clearing."
     },
     "courtyard": {
       "file": "group-patio-16.webp",
@@ -79,10 +79,10 @@
       ]
     },
     "exterior": {
-      "file": "group-west-return-20.webp",
+      "file": "group-west-return-22.webp",
       "width": 1672,
       "height": 941,
-      "alt": "Second exterior study from the west corner, showing the side bedroom window, living bay, central courtyard entrance and one continuous low roof."
+      "alt": "West-corner exterior study of the same low house with horizontal schist piers and a stone-slab approach to the entrance."
     },
     "bedroom": {
       "file": "group-bedroom-19.webp",
@@ -116,15 +116,15 @@
     }
   },
   "share_image": {
-    "file": "group-share-19.jpg",
+    "file": "group-share-22.jpg",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg",
     "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
   },
   "thumbnail": {
-    "animated": "group-thumb-20.gif",
-    "poster": "group-thumb-poster-19.webp",
+    "animated": "group-thumb-22.gif",
+    "poster": "group-thumb-poster-22.webp",
     "width": 400,
     "height": 250,
     "duration_ms": 6600
@@ -137,7 +137,7 @@
     "outdoor_hot_bath": 1
   },
   "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
-  "page_version": "T47",
+  "page_version": "T48",
   "photographic_captions": false,
   "provenance": {
     "courtyard": "upgrade-16/16B-PATIO.png",
@@ -189,6 +189,17 @@
         }
       },
       "new_generation": 0
+    },
+    "lot22": {
+      "target": "facade treatment and entrance ground; two existing viewpoints",
+      "sources": [
+        "22A-LOCAL.png",
+        "22B-LOCAL.png"
+      ],
+      "method": "two AI edits; facade and ground isolated by masks, original forest/roof/glass retained",
+      "calls": 2,
+      "limits": "concrete texture and gravel repetition not completely resolved; no measured drainage or setting-out proof",
+      "selection": "Generated gravel field rejected for repetitive texture; original woodland ground retained outside landing and slab path."
     }
   },
   "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."
