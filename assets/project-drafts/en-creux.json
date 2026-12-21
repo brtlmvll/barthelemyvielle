@@ -95,6 +95,24 @@
       "width": 1672,
       "height": 941,
       "alt": "Shared living and dining room with a large woodland window, built-in linen daybed, solid oak table and direct connection to the square courtyard."
+    },
+    "rain": {
+      "file": "group-rain-detail-21.webp",
+      "width": 1024,
+      "height": 200,
+      "alt": "Rainwater in a narrow channel between wet reclaimed slate paving slabs. Material study."
+    },
+    "glass": {
+      "file": "group-glass-detail-21.webp",
+      "width": 896,
+      "height": 1344,
+      "alt": "Condensation and fine runnels on glass, with woodland and a barely visible anonymous shoulder beyond. Atmosphere study."
+    },
+    "oak": {
+      "file": "group-oak-detail-21.webp",
+      "width": 1152,
+      "height": 648,
+      "alt": "Oak end grain and a repaired joint beside linen and slate flooring. Joinery study."
     }
   },
   "share_image": {
@@ -119,7 +137,7 @@
     "outdoor_hot_bath": 1
   },
   "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
-  "page_version": "T46",
+  "page_version": "T47",
   "photographic_captions": false,
   "provenance": {
     "courtyard": "upgrade-16/16B-PATIO.png",
@@ -143,6 +161,34 @@
         "20C-LOCAL.png"
       ],
       "method": "AI edits isolated with masks onto original sources; camera and all pixels outside mask retained in PNG"
+    },
+    "lot21": {
+      "type": "existing Midjourney material and atmosphere studies, selected and mechanically cropped",
+      "rain": {
+        "job": "daddd248-079f-4c4e-a829-f85f48b46287",
+        "index": 2,
+        "crop": {
+          "left": 80,
+          "top": 600,
+          "width": 1024,
+          "height": 200
+        }
+      },
+      "glass": {
+        "job": "c6c58eac-7c54-4417-880d-d5d7abc1cb56",
+        "index": 0
+      },
+      "oak": {
+        "job": "3f77ff11-14b1-4ff0-8ebf-19f0d8ccafc5",
+        "index": 3,
+        "crop": {
+          "left": 100,
+          "top": 220,
+          "width": 1152,
+          "height": 648
+        }
+      },
+      "new_generation": 0
     }
   },
   "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."
