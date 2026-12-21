@@ -113,3 +113,8 @@ Bart refuse les éléments vectoriels de bas de page et demande une passe sur la
 ## T45 · maison complète en images
 
 Bart demande une autre vue extérieure, une chambre, un séjour avec grande fenêtre et la reprise de la façade d’introduction. Quatre images19A–D générées depuis une organisation commune proposée ; cadrage des pièces et des ouvertures contrôlé, sans continuité métrique certifiée. Nouvelle séquence : façade, séjour, patio/chambre, hammam/sauna, retour extérieur, détails. Le petit hammam antérieur reste accessible dans le volet d’étude ; sources conservées. Work, sous-menu et partage suivent la nouvelle façade. Branche codex/t45-complete-house-views.
+
+
+## T47 · détails MJ existants
+
+Trois sources MJ de Bart relues et intégrées : pluie/ardoise en bande après patio/chambre, verre embué et joint bois/lin après les bains. Les sources restent des études de matières et d’atmosphère ; leurs écarts de plan ne deviennent pas la géométrie du bâtiment. Recadrages mécaniques seulement, aucun appel IA. Navigation, accès, vignette et vues principales conservés.
