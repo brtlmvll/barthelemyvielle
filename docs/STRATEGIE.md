@@ -123,3 +123,8 @@ Trois sources MJ de Bart relues et intégrées : pluie/ardoise en bande après p
 ## T48 · façades et arrivée
 
 Le refus de Bart vise le parement et le sol. Les deux extérieurs22 reprennent les faces diagonales en assises horizontales et dessinent un palier/approche en pierre. Le gravier généré trop répétitif est écarté ; sol forestier conservé hors chemin. Tous les dérivés d’entrée sont raccordés aux nouvelles vues, sans modifier la structure de pageT47.
+
+
+## T49 · vues23 demandées par Bart
+
+23B remplace l’ouverture et ses dérivés ;23A est la seconde vue extérieure. Raccords variables déclarés, sources22 conservées. Reprise distincte de deux identités : lodges indépendants et maison de groupe ; aucun nom/logo publié comme choix acquis.
