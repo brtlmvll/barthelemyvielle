@@ -79,7 +79,7 @@
       ]
     },
     "exterior": {
-      "file": "group-west-return-19.webp",
+      "file": "group-west-return-20.webp",
       "width": 1672,
       "height": 941,
       "alt": "Second exterior study from the west corner, showing the side bedroom window, living bay, central courtyard entrance and one continuous low roof."
@@ -91,7 +91,7 @@
       "alt": "Compact bedroom study with a low oak bed, deep stone window seat and a large picture window onto a private wooded slope."
     },
     "living": {
-      "file": "group-living-19.webp",
+      "file": "group-living-20.webp",
       "width": 1672,
       "height": 941,
       "alt": "Shared living and dining room with a large woodland window, built-in linen daybed, solid oak table and direct connection to the square courtyard."
@@ -105,7 +105,7 @@
     "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
   },
   "thumbnail": {
-    "animated": "group-thumb-19.gif",
+    "animated": "group-thumb-20.gif",
     "poster": "group-thumb-poster-19.webp",
     "width": 400,
     "height": 250,
@@ -119,7 +119,7 @@
     "outdoor_hot_bath": 1
   },
   "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
-  "page_version": "T45",
+  "page_version": "T46",
   "photographic_captions": false,
   "provenance": {
     "courtyard": "upgrade-16/16B-PATIO.png",
@@ -132,6 +132,17 @@
       "exterior": "19B-EXTERIEUR-RETOUR.png",
       "bedroom": "19C-CHAMBRE.png",
       "living": "19D-SEJOUR.png"
+    },
+    "lot20": {
+      "selected": [
+        "20B-LOCAL.png",
+        "20D-LOCAL.png"
+      ],
+      "not_selected": [
+        "20A-LOCAL.png",
+        "20C-LOCAL.png"
+      ],
+      "method": "AI edits isolated with masks onto original sources; camera and all pixels outside mask retained in PNG"
     }
   },
   "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."
