@@ -18,7 +18,7 @@ def render(data):
 <meta property="og:title" content="En creux — private house &amp; baths"><meta property="og:description" content="An independent hospitality concept by Barthélémy Vielle / CLVSTR. Unbuilt study.">
 <meta property="og:image" content="https://barthelemyvielle.com/assets/en-creux/{e(share['file'])}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="{e(share['alt'])}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/en-creux.css?v=t40-1"><link rel="stylesheet" href="../assets/en-creux-group.css?v=t47-1"><script src="../assets/en-creux.js?v=t40-1" defer></script></head>
+<link rel="stylesheet" href="../assets/en-creux.css?v=t40-1"><link rel="stylesheet" href="../assets/en-creux-group.css?v=t48-1"><script src="../assets/en-creux.js?v=t40-1" defer></script></head>
 <body class="group-house"><a class="skip" href="#content">Skip to content</a>
 <header class="sitebar"><a class="signature" href="../main.html">Barthélémy Vielle <span>CLVSTR</span></a><a href="hospitality.html">← Hospitality studies</a></header>
 <main id="content">

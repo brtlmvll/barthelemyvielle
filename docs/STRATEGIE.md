@@ -118,3 +118,8 @@ Bart demande une autre vue extérieure, une chambre, un séjour avec grande fen�
 ## T47 · détails MJ existants
 
 Trois sources MJ de Bart relues et intégrées : pluie/ardoise en bande après patio/chambre, verre embué et joint bois/lin après les bains. Les sources restent des études de matières et d’atmosphère ; leurs écarts de plan ne deviennent pas la géométrie du bâtiment. Recadrages mécaniques seulement, aucun appel IA. Navigation, accès, vignette et vues principales conservés.
+
+
+## T48 · façades et arrivée
+
+Le refus de Bart vise le parement et le sol. Les deux extérieurs22 reprennent les faces diagonales en assises horizontales et dessinent un palier/approche en pierre. Le gravier généré trop répétitif est écarté ; sol forestier conservé hors chemin. Tous les dérivés d’entrée sont raccordés aux nouvelles vues, sans modifier la structure de pageT47.
