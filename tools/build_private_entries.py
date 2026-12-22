@@ -1,6 +1,7 @@
 """Targeted private-entry renderer. Never rebuild unrelated project pages."""
 from pathlib import Path
 import json,re,html,sys
+from hospitality_shell import site_header, project_switcher
 ROOT=Path(__file__).resolve().parents[1]
 CONFIG=ROOT/'assets/private-entries.json'
 esc=lambda s:html.escape(str(s),quote=True)
@@ -8,17 +9,25 @@ LOCK='<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d
 def form(scope,uid):
  return f'''<form class="private-form" data-private-form="{scope}"><label for="{uid}">Access code</label><div class="private-input-row"><input id="{uid}" name="password" type="password" required autocomplete="current-password" aria-describedby="{uid}-error"><button type="submit" aria-label="Unlock {esc('en creux' if scope=='en-creux' else 'Rockaedron')}">Open</button></div><p class="private-error" id="{uid}-error" role="status" aria-live="polite"></p></form><a class="private-open" data-private-open="{scope}" href="{'/projects/hospitality.html' if scope=='en-creux' else '/editions/rockaedron/'}" hidden>Open {'project' if scope=='en-creux' else 'section'} ↗</a>'''
 def section_entry(uid):
- return f'''<details class="private-section" data-private-scope="rockaedron"><summary>Rockaedron {LOCK}<span data-private-label="rockaedron">Locked</span></summary><div class="private-section-panel"><p>Private section</p><button class="private-panel-close" type="button" data-private-close aria-label="Close private access">×</button>{form('rockaedron',uid)}</div></details>'''
+ return '<a class="private-section-link" href="/editions/rockaedron/">Rockaedron '+LOCK+'</a>'
 def asset_tags(s):
- tags='<link rel="stylesheet" href="/assets/private-access.css?v=t40-1"><script src="/assets/private-access.js?v=t42-1" defer></script>'
+ tags='<link rel="stylesheet" href="/assets/private-access.css?v=t51-1"><script src="/assets/private-access.js?v=t42-1" defer></script>'
  s=re.sub(r'<link rel="stylesheet" href="/assets/private-access.css[^>]*><script src="/assets/private-access.js[^>]*></script>','',s)
+ s=re.sub(r'(en-creux(?:-group)?|hospitality-menu)\.css\?v=[^\"]+',lambda m:m.group(1)+'.css?v=t51-1',s)
  return s.replace('</head>',tags+'</head>')
 def decorate_lodge(s, subtitle=None):
+ s=re.sub(r'<!-- private-page:start -->[\s\S]*?<!-- private-page:end -->','',s)
+ # Same shell on the two studies and their choice page.
+ s=re.sub(r'<header class="sitebar">[\s\S]*?</header>',site_header(),s,count=1)
+ s=re.sub(r'<!-- hospitality-nav:start -->[\s\S]*?<!-- hospitality-nav:end -->','',s)
+ if 'class="hospitality-menu"' not in s:
+  active='group' if 'class="group-house"' in s else 'lodges'
+  s=s.replace('<main id="content">','<main id="content">'+project_switcher(active),1)
  # Omitted subtitle deliberately retains the original lodge gate for archives.
  subtitle_html='Lodges &amp; private baths.<br>An unbuilt hospitality study.' if subtitle is None else '<br>'.join(esc(line) for line in subtitle.splitlines())
  s=re.sub(r'<!-- private-page:start -->[\s\S]*?<!-- private-page:end -->','',s)
  s=re.sub(r'<html([^>]*)>',lambda m:'<html'+re.sub(r' data-private-(?:page|state)="[^"]*"','',m.group(1))+' data-private-page="en-creux" data-private-state="locked">',s,count=1)
- gate='''<!-- private-page:start --><section class="private-page-gate" aria-label="Private project"><a class="private-back" href="/projects/index.html">Back to Work</a><div class="private-page-copy"><p class="private-status">'''+LOCK+''' Locked project</p><h1>en creux</h1><p>'''+subtitle_html+'''</p>'''+form('en-creux','lodge-direct-code')+'''<noscript>Enable JavaScript to enter the access code.</noscript></div></section><!-- private-page:end -->'''
+ gate='''<!-- private-page:start --><section class="private-page-gate" aria-label="Private project">'''+site_header()+'''<div class="private-page-copy"><p class="private-status">'''+LOCK+''' Locked project</p><h1>en creux</h1><p>'''+subtitle_html+'''</p>'''+form('en-creux','lodge-direct-code')+'''<noscript>Enable JavaScript to enter the access code.</noscript></div></section><!-- private-page:end -->'''
  return asset_tags(re.sub(r'<body([^>]*)>',lambda m:'<body'+m.group(1)+'>'+gate,s,count=1))
 def lodge_source():
  return json.loads((ROOT/'assets/project-drafts/en-creux.json').read_text())

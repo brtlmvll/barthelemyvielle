@@ -9,10 +9,10 @@
   "description": "A private group house in the Pyrenees: three bedrooms, an inward-looking courtyard and a sequence of mineral bathing rooms. Spatial and visual identity study, unbuilt.",
   "images": {
     "hero": {
-      "file": "group-exterior-23.webp",
+      "file": "group-exterior-27.webp",
       "width": 1672,
       "height": 941,
-      "alt": "Oblique exterior study of the low group house, with quiet cast-concrete surrounds, dark schist piers, reclaimed stone plinths and a slab entrance path in woodland."
+      "alt": "Low group-house exterior study with unchanged roof, openings and entrance; revised split-stone joints, slate corners and woodland reflections."
     },
     "courtyard": {
       "file": "group-patio-16.webp",
@@ -113,18 +113,24 @@
       "width": 1152,
       "height": 648,
       "alt": "Oak end grain and a repaired joint beside linen and slate flooring. Joinery study."
+    },
+    "bath": {
+      "file": "group-hot-bath-27.webp",
+      "width": 1523,
+      "height": 1032,
+      "alt": "Outdoor hot bath within a walled court, with a masonry return shielding a recessed doorway and trees above the wall."
     }
   },
   "share_image": {
-    "file": "group-share-23.jpg",
+    "file": "group-share-27.jpg",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg",
     "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
   },
   "thumbnail": {
-    "animated": "group-thumb-23.gif",
-    "poster": "group-thumb-poster-23.webp",
+    "animated": "group-thumb-27.gif",
+    "poster": "group-thumb-poster-27.webp",
     "width": 400,
     "height": 250,
     "duration_ms": 6600
@@ -137,7 +143,7 @@
     "outdoor_hot_bath": 1
   },
   "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
-  "page_version": "T49",
+  "page_version": "T51",
   "photographic_captions": false,
   "provenance": {
     "courtyard": "upgrade-16/16B-PATIO.png",
@@ -207,6 +213,14 @@
       "other_exterior": "23A-FACADE.png",
       "new_calls": 0,
       "limits": "exterior studies differ in some facade/roof junctions and planting; not measured continuity"
+    },
+    "lot27": {
+      "method": "two authorized image edits, one pass each; full original studies preserved",
+      "hero": "27A-FACADE.png",
+      "bath": "27B-BAIN.png",
+      "calls": 2,
+      "rerolls": 0,
+      "limits": "Visible architecture conserved, not pixel-identical. Full vestibule geometry and uphill sightlines remain unverified."
     }
   },
   "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."
