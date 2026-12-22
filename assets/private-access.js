@@ -1,7 +1,8 @@
 (()=>{'use strict';
  const scopes={
   'en-creux':{url:'/projects/hospitality.html',storage:'en-creux-access'},
-  rockaedron:{url:'/editions/rockaedron/',storage:'rockaedron-access'}
+  rockaedron:{url:'/editions/rockaedron/',storage:'rockaedron-access'},
+  nikoichi:{url:'/projects/nikoichi.html',storage:'nikoichi-access'}
  };
  // Same existing Rockaedron verifier; no plaintext code, no code in URL.
  const digest='996ac61566a0c92c056d5e2daf73f6dc989cb743836ce78ccfd828f14da68994';
@@ -36,3 +37,4 @@
  document.addEventListener('click',event=>document.querySelectorAll('.private-section[open]').forEach(details=>{if(!details.contains(event.target))details.open=false;}));
  document.querySelectorAll('.private-section').forEach(details=>{details.addEventListener('keydown',e=>{if(e.key==='Escape'){details.open=false;details.querySelector('summary').focus();}});});
 })();
+
