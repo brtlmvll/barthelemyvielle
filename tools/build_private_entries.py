@@ -11,7 +11,7 @@ def form(scope,uid):
 def section_entry(uid):
  return '<a class="private-section-link" href="/editions/rockaedron/">Rockaedron '+LOCK+'</a>'
 def asset_tags(s):
- tags='<link rel="stylesheet" href="/assets/private-access.css?v=t51-1"><script src="/assets/private-access.js?v=t42-1" defer></script>'
+ tags='<link rel="stylesheet" href="/assets/private-access.css?v=t52-1"><script src="/assets/private-access.js?v=t42-1" defer></script>'
  s=re.sub(r'<link rel="stylesheet" href="/assets/private-access.css[^>]*><script src="/assets/private-access.js[^>]*></script>','',s)
  s=re.sub(r'(en-creux(?:-group)?|hospitality-menu)\.css\?v=[^\"]+',lambda m:m.group(1)+'.css?v=t51-1',s)
  return s.replace('</head>',tags+'</head>')
@@ -41,7 +41,7 @@ def update_work(source, include_rock=False):
  animated=thumbnail.get('animated')
  motion_attrs=f' data-en-creux-motion data-poster="{esc(poster)}" data-animated="{esc("../assets/en-creux/"+animated)}"' if animated else ''
  image=f'<img src="{esc(poster)}"{motion_attrs} alt="{esc(hero.get("alt","Three secluded lodges in the Pyrenean landscape"))}" width="{int(thumbnail.get("width",1200))}" height="{int(thumbnail.get("height",630))}" loading="eager" decoding="async">'
- card='''<!-- private-card:start --><article class="project-card terrain-stone private-project" data-private-scope="en-creux"><div class="card-image private-thumbnail" style="--preview-ratio:1.6" data-cycle="[]">'''+image+''' <div class="private-thumbnail-panel"><p class="private-status">'''+LOCK+'''<span data-private-label="en-creux">Locked project</span></p>'''+form('en-creux','lodge-work-code')+'''</div></div><div class="card-caption"><span>en creux</span><span>Spatial direction / Concept</span></div></article><!-- private-card:end -->'''
+ card='''<!-- private-card:start --><article class="project-card terrain-stone private-project" data-private-scope="en-creux"><div class="card-image private-thumbnail" style="--preview-ratio:1.6" data-cycle="[]">'''+image+''' <div class="private-thumbnail-panel"><p class="private-status">'''+LOCK+'''<span data-private-label="en-creux">Locked project</span></p>'''+form('en-creux','lodge-work-code')+'''</div></div><div class="card-caption"><span><a href="hospitality.html">en creux ↗</a></span><span>Hospitality studies / Concept</span></div></article><!-- private-card:end -->'''
  pattern=r'(<div class="project-grid terrain-cluster work-featured"[^>]*>)';assert re.search(pattern,s)
  s=re.sub(pattern,lambda m:re.sub(r'data-count="\d+"','data-count="7"',m.group(1))+card,s,count=1)
  s=re.sub(r'\d+ selected / \d+ projects','7 selected / 22 projects',s,count=1)
