@@ -128,3 +128,8 @@ Le refus de Bart vise le parement et le sol. Les deux extérieurs22 reprennent l
 ## T49 · vues23 demandées par Bart
 
 23B remplace l’ouverture et ses dérivés ;23A est la seconde vue extérieure. Raccords variables déclarés, sources22 conservées. Reprise distincte de deux identités : lodges indépendants et maison de groupe ; aucun nom/logo publié comme choix acquis.
+
+
+## T51 · hospitalité raccordée au portfolio
+
+Bart demande de publier les retouches27A/27B, de reprendre les menus et de supprimer le vert sombre. Façade, bain, partage et vignette animée actualisés ; ancien corpus conservé. Les deux projets ont le même bandeau Work / Studies / Information / Rockaedron, un retour au choix et deux liens de projet avec état courant. Porte papier/noir, sans voile vert. Rockaedron mène à sa porte existante, sans second formulaire dans le menu. Sources et générateurs dédiés modifiés ; aucune nouvelle image IA dans cette passe web.
