@@ -12,7 +12,7 @@
 .hospitality-page .hospitality-switcher>div{gap:26px}.hospitality-page .hospitality-switcher [aria-current=page]{font-weight:400;text-decoration-thickness:1px}
 .hospitality-page h1,.hospitality-page h2{font-family:var(--display);font-stretch:125%;font-weight:400;letter-spacing:-.05em;line-height:1.03}
 .hospitality-page .group-intro{padding:30px var(--gutter) 24px;gap:24px;grid-template-columns:1.1fr 1fr;align-items:end}
-.hospitality-page .group-intro h1{font-size:clamp(48px,6.6vw,104px);max-width:9ch}
+.hospitality-page.group-house .group-intro h1{font-size:clamp(48px,6.6vw,104px);font-weight:400;max-width:9ch}
 .hospitality-page .group-intro nav{grid-column:1/-1;justify-content:flex-end;gap:26px}
 .hospitality-page .project-line{padding:24px var(--gutter);grid-template-columns:1fr 1.15fr auto}
 .hospitality-page .project-line h1{font-size:clamp(42px,5.2vw,82px)}
@@ -29,4 +29,6 @@
 .hospitality-page .private-page-copy{background:var(--paper);color:var(--ink)}
 .hospitality-page .private-page-copy h1{font-family:var(--display);font-stretch:125%;font-size:clamp(52px,6.6vw,104px);font-weight:400;letter-spacing:-.05em;line-height:1.03}
 .hospitality-page .private-page-copy .private-status,.hospitality-page .private-page-copy .private-form label{font-family:var(--display);font-stretch:125%;font-weight:400;letter-spacing:.1em;font-size:9px;text-transform:uppercase}
+.hospitality-page .private-page-gate{background:var(--paper)!important}
+@media(max-width:680px){.hospitality-page .private-page-gate{min-height:0;padding-bottom:0}.hospitality-page .private-page-gate::before{display:none}.hospitality-page .private-page-gate::after{content:'';display:block;aspect-ratio:1.5;background:var(--private-cover) center/cover no-repeat}.hospitality-page .private-page-copy{padding-bottom:18px}}
 @media(max-width:800px){.hospitality-page .sitebar{padding:20px var(--gutter) 10px;gap:9px;flex-wrap:wrap}.hospitality-page .sitebar .signature{font-size:10px}.hospitality-page .sitebar .signature span{font-size:10px}.hospitality-page .sitebar .portfolio-nav{width:100%;justify-content:space-between;gap:12px}.hospitality-page .sitebar nav a{font-size:9px;letter-spacing:.06em}.hospitality-page .hospitality-switcher{font-size:8px;gap:10px}.hospitality-page .hospitality-switcher>div{gap:18px}.hospitality-page .group-intro{padding:26px var(--gutter) 18px;gap:18px}.hospitality-page .group-intro h1{font-size:56px}.hospitality-page .group-credit{max-width:22ch;justify-self:end}.hospitality-page .group-intro nav{justify-content:space-between;gap:14px}.hospitality-page .project-line{grid-template-columns:1fr 1fr;gap:18px}.hospitality-page .project-line nav{grid-column:1/-1;justify-content:space-between}.hospitality-page .hospitality-intro{padding:32px var(--gutter)}.hospitality-page .hospitality-intro h1{font-size:48px;max-width:10ch}.hospitality-page .hospitality-choice-copy{padding:22px var(--gutter) 28px}.hospitality-page .hospitality-choice h2{font-size:28px}.hospitality-page .group-status,.hospitality-page .group-credit,.hospitality-page .project-line p{font-size:11px}.hospitality-page .group-detail-heading{padding-inline:var(--gutter)}}
