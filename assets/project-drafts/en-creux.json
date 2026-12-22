@@ -9,10 +9,10 @@
   "description": "A private group house in the Pyrenees: three bedrooms, an inward-looking courtyard and a sequence of mineral bathing rooms. Spatial and visual identity study, unbuilt.",
   "images": {
     "hero": {
-      "file": "group-exterior-27.webp",
-      "width": 1672,
+      "file": "group-exterior-29.webp",
+      "width": 1671,
       "height": 941,
-      "alt": "Low group-house exterior study with unchanged roof, openings and entrance; revised split-stone joints, slate corners and woodland reflections."
+      "alt": "Low stone, slate and concrete house in woodland, with a planted courtyard open through the roof. Unbuilt hospitality study."
     },
     "courtyard": {
       "file": "group-patio-16.webp",
@@ -122,15 +122,15 @@
     }
   },
   "share_image": {
-    "file": "group-share-27.jpg",
+    "file": "group-share-29.jpg",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg",
     "alt": "Front study of the low group house against a wooded rocky bank, with a large living window, central patio entry and screened private bath court."
   },
   "thumbnail": {
-    "animated": "group-thumb-27.gif",
-    "poster": "group-thumb-poster-27.webp",
+    "animated": "group-thumb-29.gif",
+    "poster": "group-thumb-poster-29.webp",
     "width": 400,
     "height": 250,
     "duration_ms": 6600
@@ -143,7 +143,7 @@
     "outdoor_hot_bath": 1
   },
   "scope": "New group-house configuration. Existing lodge study and assets preserved separately.",
-  "page_version": "T51",
+  "page_version": "t52-1",
   "photographic_captions": false,
   "provenance": {
     "courtyard": "upgrade-16/16B-PATIO.png",
