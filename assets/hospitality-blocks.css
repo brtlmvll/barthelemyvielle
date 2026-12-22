@@ -1,0 +1,29 @@
+/* T58: same native contours as Studies, applied only to the project-choice thumbnails. */
+.hospitality-menu.hospitality-page .hospitality-choices{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:clamp(24px,4vw,60px);padding:8px var(--gutter) 64px}
+.hospitality-menu.hospitality-page .hospitality-choice{min-width:0;max-width:380px;width:100%;justify-self:center;outline-offset:8px}
+.hospitality-menu.hospitality-page .hospitality-choice:nth-child(2){margin-top:28px}
+.hospitality-menu.hospitality-page .hospitality-choice:nth-child(3){margin-top:10px}
+.hospitality-thumbnail{display:block;width:100%;aspect-ratio:var(--thumb-ratio,1.38);background:var(--ink,#151514);-webkit-mask:var(--thumbnail-shape) center/100% 100% no-repeat;mask:var(--thumbnail-shape) center/100% 100% no-repeat;transform:translateY(0) rotate(0) scale(1);transition:transform 240ms cubic-bezier(.2,.7,.2,1)}
+.hospitality-thumbnail[data-shape=lodges]{--thumbnail-shape:url('/assets/hospitality-shapes/lodges.svg')}
+.hospitality-thumbnail[data-shape=group]{--thumbnail-shape:url('/assets/hospitality-shapes/group.svg')}
+.hospitality-thumbnail[data-shape=cour]{--thumbnail-shape:url('/assets/hospitality-shapes/cour.svg')}
+.hospitality-menu.hospitality-page .hospitality-thumbnail img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:var(--thumb-position,center);filter:none}
+.hospitality-menu.hospitality-page .hospitality-choice-copy{padding:18px 4px 0;align-items:flex-start;gap:14px}
+.hospitality-menu.hospitality-page .hospitality-choice h2{font-size:clamp(24px,2.4vw,36px);line-height:1.08}
+.hospitality-menu.hospitality-page .hospitality-choice p{font-size:11px;line-height:1.5;margin-top:10px;max-width:31ch}
+.hospitality-menu.hospitality-page .hospitality-choice .arrow{font-size:22px;line-height:1.2;padding-top:2px}
+.hospitality-menu.hospitality-page .hospitality-choice:focus-visible{outline:2px solid currentColor;outline-offset:8px}
+@media(hover:hover) and (pointer:fine){
+ .hospitality-menu.hospitality-page .hospitality-choice:hover .hospitality-thumbnail{transform:translateY(-3px) rotate(-.35deg) scale(1.014)}
+ .hospitality-menu.hospitality-page .hospitality-choice:nth-child(2):hover .hospitality-thumbnail{transform:translateY(-3px) rotate(.35deg) scale(1.014)}
+ .hospitality-menu.hospitality-page .hospitality-choice:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+}
+@media(max-width:800px){.hospitality-menu.hospitality-page .hospitality-choices{gap:26px}}
+@media(max-width:680px){
+ .hospitality-menu.hospitality-page .hospitality-choices{grid-template-columns:1fr;padding:0 var(--gutter) 46px;gap:40px}
+ .hospitality-menu.hospitality-page .hospitality-choice:nth-child(n){margin-top:0;max-width:420px;justify-self:start}
+ .hospitality-menu.hospitality-page .hospitality-choice:nth-child(2){width:92%;justify-self:end}
+ .hospitality-menu.hospitality-page .hospitality-choice-copy{padding:15px 3px 0}
+ .hospitality-menu.hospitality-page .hospitality-choice h2{font-size:27px}
+}
+@media(prefers-reduced-motion:reduce){.hospitality-thumbnail{transition:none!important;transform:none!important}.hospitality-menu.hospitality-page .hospitality-choice .arrow{transition:none;transform:none}}
