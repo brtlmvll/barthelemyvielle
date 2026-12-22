@@ -94,9 +94,82 @@
         453
       ],
       "source": "page-assets/C02-sauna.webp"
+    },
+    {
+      "name": "mj-passage",
+      "file": "mj-passage.webp",
+      "size": [
+        504,
+        786
+      ],
+      "source": "mj-absorption-01/crops/D4-V1.jpg",
+      "source_id": "V1/D4",
+      "crop": null,
+      "alt": "Anonymous blurred figure crossing a timber-framed passage, seen beyond the foreground threshold.",
+      "status": "editorial material/atmosphere study, not surveyed geometry"
+    },
+    {
+      "name": "mj-glass",
+      "file": "mj-glass.webp",
+      "size": [
+        685,
+        375
+      ],
+      "source": "mj-absorption-01/sources/H1-HAMMAM-P.jpg",
+      "source_id": "H1",
+      "crop": [
+        575,
+        235,
+        1260,
+        610
+      ],
+      "alt": "Condensation, translucent glass and the stone ledge meeting the window.",
+      "status": "editorial material/atmosphere study, not surveyed geometry"
     }
   ],
   "concept": "C02",
   "ai_generation": "upgrade02 one triptych, one call, no reroll",
-  "source_scope": "Different generated studies; geometric continuity remains a proposal."
+  "source_scope": "Eight Cour/C02 space studies, three MJ material and atmosphere fragments. Exact geometric continuity remains a proposal. Group house sources excluded.",
+  "version": "T57",
+  "sequence": [
+    [
+      "cover",
+      [
+        "exterior",
+        "court"
+      ]
+    ],
+    [
+      "living",
+      [
+        "living",
+        "sas"
+      ]
+    ],
+    [
+      "bedrooms",
+      [
+        "bedroom-double",
+        "bedroom-twin"
+      ]
+    ],
+    [
+      "details",
+      [
+        "mj-passage",
+        "mj-glass"
+      ]
+    ],
+    [
+      "baths",
+      [
+        "hammam",
+        "sauna"
+      ]
+    ]
+  ],
+  "new_ai_calls": 0,
+  "not_selected_this_pass": {
+    "mj-frieze": "Crop prepared but not displayed: carving loses definition at a full-width band; source kept."
+  }
 }
