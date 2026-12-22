@@ -14,6 +14,19 @@ def asset_tags(s):
  tags='<link rel="stylesheet" href="/assets/private-access.css?v=t52-1"><script src="/assets/private-access.js?v=t42-1" defer></script>'
  s=re.sub(r'<link rel="stylesheet" href="/assets/private-access.css[^>]*><script src="/assets/private-access.js[^>]*></script>','',s)
  s=re.sub(r'(en-creux(?:-group)?|hospitality-menu)\.css\?v=[^\"]+',lambda m:m.group(1)+'.css?v=t51-1',s)
+ if 'data-private-page="en-creux"' in s:
+  # Reuse the actual portfolio typography layers, then the scoped hospitality layout.
+  common='<link rel="stylesheet" href="/assets/project-pages.css?v=20261122-vt2"><link rel="stylesheet" href="/assets/window-system.css?v=20261122-vt2"><link rel="stylesheet" href="/assets/terrain-layout.css?v=20261211-crit">'
+  if '/assets/project-pages.css' not in s:s=s.replace('<head>','<head>'+common,1)
+  s=re.sub(r'<link rel="stylesheet" href="/assets/hospitality-portfolio.css[^>]*>','',s)
+  tags+='<link rel="stylesheet" href="/assets/hospitality-portfolio.css?v=t53-1">'
+  def body_classes(m):
+   attrs=m.group(1);found=re.search(r'class="([^"]*)"',attrs)
+   current=found.group(1).split() if found else []
+   classes=list(dict.fromkeys(current+['hospitality-page','original-colour']))
+   attrs=re.sub(r' class="[^"]*"','',attrs)
+   return '<body'+attrs+' class="'+' '.join(classes)+'">'
+  s=re.sub(r'<body([^>]*)>',body_classes,s,count=1)
  return s.replace('</head>',tags+'</head>')
 def decorate_lodge(s, subtitle=None):
  s=re.sub(r'<!-- private-page:start -->[\s\S]*?<!-- private-page:end -->','',s)
