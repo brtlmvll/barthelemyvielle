@@ -9,3 +9,6 @@
 .hospitality-foot{padding:24px var(--gutter);border-color:#E6E6E1;color:#686863}
 @media(max-width:680px){.hospitality-intro{padding:28px 18px}.hospitality-intro h1{max-width:none;font-size:45px}.hospitality-choice-copy{padding:20px 18px 25px}.hospitality-foot{padding:22px 18px}}
 @media(prefers-reduced-motion:reduce){.hospitality-choice .arrow{transition:none}}
+
+/* T54: three distinct hospitality studies. */
+.hospitality-choices{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:680px){.hospitality-choices{grid-template-columns:1fr}}
