@@ -14,6 +14,7 @@
     el.style.setProperty('--sprite-left', `${-x/w*100}%`);
     el.style.setProperty('--sprite-top', `${-y/h*100}%`);
     el.style.setProperty('--crop-ratio', `${w}/${h}`);
+    el.style.setProperty('--crop-aspect', w/h);
   }
   document.querySelectorAll('[data-crop]').forEach(el => applyCrop(el, el.dataset.crop.split(',').map(Number)));
 
@@ -119,6 +120,7 @@
   document.querySelector('[data-continue]').addEventListener('click', () => selectionDialog.close());
   [detail, selectionDialog].forEach(dialog => dialog.addEventListener('click', event => {if(event.target === dialog) {const r = dialog.getBoundingClientRect();if(event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();}}));
 })();
+
 
 
 
