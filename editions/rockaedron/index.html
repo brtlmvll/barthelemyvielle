@@ -18,8 +18,9 @@
   <link rel="stylesheet" href="intro-immersive.css?v=20261219-immersive">
   <script src="packs.js?v=20261219-packs" defer></script>
   <script src="intro-loop.js?v=20261218-loop" defer></script>
-  <link rel="stylesheet" href="tenugui.css?v=20261222-larger">
+  <link rel="stylesheet" href="tenugui.css?v=20261222-photos">
   <link rel="stylesheet" href="blocky.css?v=20261222-thumbnails">
+  <script src="tenugui-scenes.js?v=20261222-photos" defer></script>
 </head>
 <body>
   <section class="rock-gate" aria-label="Accès à Rockaedron">
@@ -63,10 +64,13 @@
     <section class="tenugui-section section-pad" id="tenugui" aria-labelledby="tenugui-title">
       <div class="tenugui-heading"><div><p class="eyebrow">Textile / Six compositions</p><h2 id="tenugui-title">Tenugui.</h2></div><p>Le motif à plat, au pli, sur soi.<br>Roche, lignes et géométries sur un format long.</p></div>
       <div class="tenugui-grid" data-tenugui-products></div>
-      <figure class="tenugui-catalogue">
-        <a href="assets/tenugui-usages-v1.jpg" target="_blank" rel="noopener" aria-label="Agrandir la planche : tenugui portés, pliés et conditionnés"><img src="assets/tenugui-usages-v1.jpg" width="1536" height="1024" alt="Six compositions de tenugui Rockaedron : Cliff drapé, Burst porté au cou, Passages dans son contenant à étiquette, Strates plié et détail du coton Rosaces." loading="lazy" decoding="async"></a>
-        <figcaption><span>Porté / Pli / Matière / Conditionnement</span><span class="tenugui-catalogue-links"><a href="assets/tenugui-gamme-v1.jpg" target="_blank" rel="noopener">La gamme entière ↗</a><a href="assets/tenugui-usages-v1.jpg" target="_blank" rel="noopener">Agrandir les usages ↗</a></span></figcaption>
-      </figure>
+      <div class="tenugui-scenes" id="tenugui-usages" aria-label="Tenugui : matière, porté, pli et conditionnement">
+        <figure class="tenugui-scene tenugui-scene--matiere"><button type="button" class="tenugui-scene-open" data-tenugui-scene="matiere" data-scene-title="Matière" aria-label="Agrandir : Matière" aria-haspopup="dialog" style="--scene-ratio:674/860;--scene-aspect:0.7837209302325582"><svg viewBox="0 0 674 860" aria-hidden="true" focusable="false"><image href="assets/tenugui-usages-v1.jpg" x="-8" y="-74" width="1536" height="1024"/></svg></button><figcaption><span>Matière</span><span aria-hidden="true">↗</span></figcaption></figure>
+        <figure class="tenugui-scene tenugui-scene--porte"><button type="button" class="tenugui-scene-open" data-tenugui-scene="porte" data-scene-title="Porté" aria-label="Agrandir : Porté" aria-haspopup="dialog" style="--scene-ratio:402/420;--scene-aspect:0.9571428571428572"><svg viewBox="0 0 402 420" aria-hidden="true" focusable="false"><image href="assets/tenugui-usages-v1.jpg" x="-693" y="-74" width="1536" height="1024"/></svg></button><figcaption><span>Porté</span><span aria-hidden="true">↗</span></figcaption></figure>
+        <figure class="tenugui-scene tenugui-scene--conditionnement"><button type="button" class="tenugui-scene-open" data-tenugui-scene="conditionnement" data-scene-title="Conditionnement" aria-label="Agrandir : Conditionnement" aria-haspopup="dialog" style="--scene-ratio:424/423;--scene-aspect:1.0023640661938533"><svg viewBox="0 0 424 423" aria-hidden="true" focusable="false"><image href="assets/tenugui-usages-v1.jpg" x="-1107" y="-74" width="1536" height="1024"/></svg></button><figcaption><span>Conditionnement</span><span aria-hidden="true">↗</span></figcaption></figure>
+        <figure class="tenugui-scene tenugui-scene--pli"><button type="button" class="tenugui-scene-open" data-tenugui-scene="pli" data-scene-title="Pli" aria-label="Agrandir : Pli" aria-haspopup="dialog" style="--scene-ratio:402/390;--scene-aspect:1.0307692307692307"><svg viewBox="0 0 402 390" aria-hidden="true" focusable="false"><image href="assets/tenugui-usages-v1.jpg" x="-693" y="-543" width="1536" height="1024"/></svg></button><figcaption><span>Pli</span><span aria-hidden="true">↗</span></figcaption></figure>
+        <figure class="tenugui-scene tenugui-scene--detail"><button type="button" class="tenugui-scene-open" data-tenugui-scene="detail" data-scene-title="Détail" aria-label="Agrandir : Détail" aria-haspopup="dialog" style="--scene-ratio:424/390;--scene-aspect:1.087179487179487"><svg viewBox="0 0 424 390" aria-hidden="true" focusable="false"><image href="assets/tenugui-usages-v1.jpg" x="-1107" y="-543" width="1536" height="1024"/></svg></button><figcaption><span>Détail</span><span aria-hidden="true">↗</span></figcaption></figure>
+      </div>
       <p class="tenugui-note">Études de collection · Projections IA · Coton fin envisagé. Dessins, formats, fabrication et prix à finaliser. Vente non ouverte.</p>
     </section>
 
@@ -110,6 +114,8 @@
     <footer class="pack-dialog-actions"><button class="primary" type="button" data-keep-pack disabled>Garder cette composition</button><button class="pack-return" type="button" data-return-pack>Retour à la collection</button><p class="pack-save-note" data-pack-save-status role="status" aria-live="polite"></p></footer>
   </dialog>
   <script type="application/json" id="pack-animals">[{"id":"hermine","name":"Hermine","crop":[32.663,48.995,302.137,191.898]},{"id":"hibou","name":"Hibou grand-duc","crop":[355.215,44.912,293.971,200.064]},{"id":"ours","name":"Ours brun","crop":[669.601,65.327,326.635,179.649]},{"id":"marmotte","name":"Marmotte","crop":[32.663,285.805,310.303,175.566]},{"id":"calotriton","name":"Calotriton des Pyrénées","crop":[351.132,289.888,302.137,175.566]},{"id":"desman","name":"Desman des Pyrénées","crop":[669.601,298.054,326.635,163.317]},{"id":"truite","name":"Truite fario","crop":[32.663,481.786,310.303,204.147]},{"id":"isard","name":"Isard","crop":[355.215,477.703,302.137,204.147]},{"id":"gypaete","name":"Gypaète barbu","crop":[669.601,481.786,326.635,204.147]},{"id":"renard","name":"Renard roux","crop":[36.746,714.514,302.137,212.313]},{"id":"tetras","name":"Grand tétras","crop":[359.298,714.514,285.805,212.313]},{"id":"lagopede","name":"Lagopède alpin","crop":[669.601,726.762,326.635,200.064]}]</script>
+
+  <dialog class="tenugui-photo-dialog" data-tenugui-photo-dialog aria-labelledby="tenugui-photo-title"><header><h2 id="tenugui-photo-title"></h2><button class="close" type="button" data-close-tenugui-photo aria-label="Fermer la photo">Fermer <span aria-hidden="true">×</span></button></header><div class="tenugui-photo-image" data-tenugui-photo-image></div></dialog>
 
   <dialog class="product-dialog" data-product-dialog aria-labelledby="detail-title">
     <button class="close" type="button" data-close-product aria-label="Fermer la fiche produit">Fermer <span aria-hidden="true">×</span></button>
@@ -361,6 +367,7 @@
   </div>
 </body>
 </html>
+
 
 
 
