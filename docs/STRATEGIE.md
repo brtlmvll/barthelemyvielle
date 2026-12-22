@@ -133,3 +133,9 @@ Le refus de Bart vise le parement et le sol. Les deux extérieurs22 reprennent l
 ## T51 · hospitalité raccordée au portfolio
 
 Bart demande de publier les retouches27A/27B, de reprendre les menus et de supprimer le vert sombre. Façade, bain, partage et vignette animée actualisés ; ancien corpus conservé. Les deux projets ont le même bandeau Work / Studies / Information / Rockaedron, un retour au choix et deux liens de projet avec état courant. Porte papier/noir, sans voile vert. Rockaedron mène à sa porte existante, sans second formulaire dans le menu. Sources et générateurs dédiés modifiés ; aucune nouvelle image IA dans cette passe web.
+
+
+
+## T56 · Nikoichi et trois accès privés
+
+Demande directe de Bart : publier Nikoichi avec la porte clvstr comme Hospitalité, et proposer Hospitalité / Rockaedron / Nikoichi. Nouvelle page de fiction personnelle issue de PR74 ; logos natifs existants et carte de travailR7 datée, pas de nouveau canon ni renduIA. Trois accès directs sur la porte principale, accueil, Work, Studies et pages d’entrée privées ; sessions distinctes et vérificateur existant conservés. Les pages Hospitalité en cours restent inchangées ; leur menu partagé reçoit les trois liens via le script d’accès. Base692ef17 et retouches Lodges préservées. Porte côté navigateur, pas confidentialité serveur.

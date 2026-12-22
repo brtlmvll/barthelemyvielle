@@ -1,0 +1,102 @@
+{
+  "title": "Cour",
+  "status": "Working title · Unbuilt study",
+  "descriptor": "Two bedrooms. One court. Private baths.",
+  "description": "A compact retreat organised around a sheltered court and the return from a day outside.",
+  "capacity": "2–4 guests proposed",
+  "assets": [
+    {
+      "name": "exterior",
+      "file": "exterior.webp",
+      "box": [
+        0,
+        0,
+        722,
+        724
+      ],
+      "size": [
+        722,
+        724
+      ],
+      "source": "upgrade-02/UPGRADE-02.png"
+    },
+    {
+      "name": "court",
+      "file": "court.webp",
+      "box": [
+        726,
+        0,
+        1446,
+        724
+      ],
+      "size": [
+        720,
+        724
+      ],
+      "source": "upgrade-02/UPGRADE-02.png"
+    },
+    {
+      "name": "hammam",
+      "file": "hammam.webp",
+      "box": [
+        1450,
+        0,
+        2172,
+        724
+      ],
+      "size": [
+        722,
+        724
+      ],
+      "source": "upgrade-02/UPGRADE-02.png"
+    },
+    {
+      "name": "sas",
+      "file": "sas.webp",
+      "size": [
+        765,
+        510
+      ],
+      "source": "page-assets/C02-sas.webp"
+    },
+    {
+      "name": "living",
+      "file": "living.webp",
+      "size": [
+        765,
+        475
+      ],
+      "source": "page-assets/C02-sejour.webp"
+    },
+    {
+      "name": "bedroom-double",
+      "file": "bedroom-double.webp",
+      "size": [
+        765,
+        565
+      ],
+      "source": "page-assets/C02-chambre-double.webp"
+    },
+    {
+      "name": "bedroom-twin",
+      "file": "bedroom-twin.webp",
+      "size": [
+        765,
+        565
+      ],
+      "source": "page-assets/C02-chambre-twin.webp"
+    },
+    {
+      "name": "sauna",
+      "file": "sauna.webp",
+      "size": [
+        765,
+        453
+      ],
+      "source": "page-assets/C02-sauna.webp"
+    }
+  ],
+  "concept": "C02",
+  "ai_generation": "upgrade02 one triptych, one call, no reroll",
+  "source_scope": "Different generated studies; geometric continuity remains a proposal."
+}

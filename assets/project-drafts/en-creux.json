@@ -91,7 +91,7 @@
       "alt": "Compact bedroom study with a low oak bed, deep stone window seat and a large picture window onto a private wooded slope."
     },
     "living": {
-      "file": "group-living-20.webp",
+      "file": "group-living-30-mirror.webp",
       "width": 1672,
       "height": 941,
       "alt": "Shared living and dining room with a large woodland window, built-in linen daybed, solid oak table and direct connection to the square courtyard."
@@ -221,6 +221,13 @@
       "calls": 2,
       "rerolls": 0,
       "limits": "Visible architecture conserved, not pixel-identical. Full vestibule geometry and uphill sightlines remain unverified."
+    },
+    "living30": {
+      "source": "30-SEJOUR-MIROIR.png",
+      "derived_from": "20D-LOCAL.png",
+      "operation": "horizontal mirror, deterministic, no AI",
+      "authorization": "Oui, fais ce miroir sans IA",
+      "limit": "Handedness compatible with proposed plan30; perspective and dimensions not calibrated."
     }
   },
   "identity_status": "Previous flat graphic proposal rejected; identity unresolved. Current page shows material and joinery studies."

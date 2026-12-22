@@ -5,7 +5,7 @@ def site_header():
 
 def project_switcher(active):
     links=[]
-    for key,label,path in [('lodges','Private lodges','en-creux-lodges.html'),('group','Group house','en-creux.html')]:
+    for key,label,path in [('lodges','Private lodges','en-creux-lodges.html'),('group','Group house','en-creux.html'),('retreat','Cour','cour-retreat.html')]:
         current=' aria-current="page"' if key==active else ''
         links.append(f'<a href="{path}"{current}>{label}</a>')
     return '<!-- hospitality-nav:start --><nav class="hospitality-switcher" aria-label="Hospitality projects"><a class="hospitality-back" href="hospitality.html">← Hospitality</a><div>'+''.join(links)+'</div></nav><!-- hospitality-nav:end -->'

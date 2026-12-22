@@ -9,9 +9,9 @@ LOCK='<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d
 def form(scope,uid):
  return f'''<form class="private-form" data-private-form="{scope}"><label for="{uid}">Access code</label><div class="private-input-row"><input id="{uid}" name="password" type="password" required autocomplete="current-password" aria-describedby="{uid}-error"><button type="submit" aria-label="Unlock {esc('en creux' if scope=='en-creux' else 'Rockaedron')}">Open</button></div><p class="private-error" id="{uid}-error" role="status" aria-live="polite"></p></form><a class="private-open" data-private-open="{scope}" href="{'/projects/hospitality.html' if scope=='en-creux' else '/editions/rockaedron/'}" hidden>Open {'project' if scope=='en-creux' else 'section'} ↗</a>'''
 def section_entry(uid):
- return '<a class="private-section-link" href="/editions/rockaedron/">Rockaedron '+LOCK+'</a>'
+ return '<span class="private-destinations" role="group" aria-label="Private projects"><a href="/projects/hospitality.html">Hospitality <span aria-hidden="true">↗</span></a><a href="/editions/rockaedron/">Rockaedron <span aria-hidden="true">↗</span></a><a href="/projects/nikoichi.html">Nikoichi <span aria-hidden="true">↗</span></a></span>'
 def asset_tags(s):
- tags='<link rel="stylesheet" href="/assets/private-access.css?v=t52-1"><script src="/assets/private-access.js?v=t42-1" defer></script>'
+ tags='<link rel="stylesheet" href="/assets/private-access.css?v=t56-1"><script src="/assets/private-access.js?v=t56-1" defer></script>'
  s=re.sub(r'<link rel="stylesheet" href="/assets/private-access.css[^>]*><script src="/assets/private-access.js[^>]*></script>','',s)
  s=re.sub(r'(en-creux(?:-group)?|hospitality-menu)\.css\?v=[^\"]+',lambda m:m.group(1)+'.css?v=t51-1',s)
  if 'data-private-page="en-creux"' in s:
@@ -103,3 +103,4 @@ def build():
 if __name__=='__main__':
  if '--lodge-only' in sys.argv[1:]:build_lodge_only()
  else:build()
+

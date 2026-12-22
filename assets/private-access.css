@@ -32,3 +32,30 @@
 
 /* T52: explicit link to the existing hospitality gate. */
 .private-project .card-caption a{color:inherit;text-decoration:none}.private-project .card-caption a:hover,.private-project .card-caption a:focus-visible{text-decoration:underline;text-underline-offset:.2em}
+
+
+/* T56: three direct destinations; each retains its own existing gate. */
+.private-destinations{display:inline-flex;align-items:center;flex-wrap:wrap;column-gap:18px;row-gap:0;color:inherit}
+.private-destinations>a{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:inherit;text-decoration:none;font:inherit;font-size:11px;white-space:nowrap;letter-spacing:.01em;text-transform:uppercase}
+.private-destinations>a:hover{text-decoration:underline;text-underline-offset:5px}
+.private-destinations>a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.sitebar:has(.private-destinations),.sitebar nav:has(.private-destinations){flex-wrap:wrap}
+.sitebar nav:has(.private-destinations){row-gap:0}
+.gate-header>.private-destinations{position:fixed;right:0;top:38%;z-index:60;display:grid;gap:0;padding:8px 18px;background:#191a18;color:#f1f0eb;border:1px solid #f1f0eb;border-right:0}
+.gate-header>.private-destinations>a{font-size:10px;justify-content:space-between;gap:24px}
+.rock-gate-header:has(.private-destinations){flex-wrap:wrap;gap:12px 24px}
+.rock-gate-header>.private-destinations{margin-left:auto}
+.site-header>.private-destinations>a{font-size:10px}
+@media(max-width:700px){
+ .private-destinations{column-gap:16px;row-gap:0}
+ .private-destinations>a{font-size:10px!important;letter-spacing:0!important}
+ .gate-header{flex-wrap:wrap}
+ .gate-header>.private-destinations{position:static;order:4;display:flex;justify-content:space-between;width:100%;padding:0;border:0;background:transparent;color:inherit;margin:4px 0 0}
+ .gate-header>.private-destinations>a{gap:4px}
+ #bar:has(.private-destinations){flex-wrap:wrap;row-gap:8px}
+ #topnav:has(.private-destinations){display:flex!important;flex-wrap:wrap;row-gap:0;width:100%;justify-content:flex-start}
+ #topnav>.private-destinations{display:flex;width:100%;justify-content:space-between}
+ .sitebar nav>.private-destinations{flex-basis:100%}
+ .rock-gate-header>.private-destinations{width:100%;margin-left:0;justify-content:space-between}
+ .site-header>.private-destinations{width:100%;justify-content:space-between}
+}
