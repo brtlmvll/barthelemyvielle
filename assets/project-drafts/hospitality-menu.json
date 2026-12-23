@@ -8,7 +8,12 @@
       "image": "exterior-38.webp",
       "width": 1586,
       "height": 992,
-      "alt": "Three low lodges spaced apart in a rocky Pyrenean landscape."
+      "alt": "Three low lodges spaced apart in a rocky Pyrenean landscape.",
+      "thumbnail": {
+        "shape": "lodges",
+        "position": "50% 50%",
+        "ratio": "1.38"
+      }
     },
     {
       "title": "Group house",
@@ -17,7 +22,12 @@
       "image": "group-exterior-29.webp",
       "width": 1671,
       "height": 941,
-      "alt": "Low group-house exterior with its central entrance, shared living window and protected bathing court."
+      "alt": "Low group-house exterior with its central entrance, shared living window and protected bathing court.",
+      "thumbnail": {
+        "shape": "group",
+        "position": "50% 50%",
+        "ratio": "1.38"
+      }
     },
     {
       "title": "Cour",
@@ -26,7 +36,12 @@
       "image": "../cour-retreat/exterior.webp",
       "width": 722,
       "height": 724,
-      "alt": "A deep timber entrance beneath a bevelled mineral roof, opening toward the private court."
+      "alt": "A deep timber entrance beneath a bevelled mineral roof, opening toward the private court.",
+      "thumbnail": {
+        "shape": "cour",
+        "position": "50% 50%",
+        "ratio": "1.38"
+      }
     }
   ]
 }

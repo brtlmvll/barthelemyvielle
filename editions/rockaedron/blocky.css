@@ -1,0 +1,22 @@
+/* Rockaedron: rectangular interface. Artwork and the zodiac wheel retain their shapes. */
+*,*::before,*::after{border-radius:0!important}
+button,input,select,textarea,dialog{border-radius:0!important}
+button,input:not([type=checkbox]):not([type=radio]),select,textarea{-webkit-appearance:none;appearance:none}
+select{padding-right:2.3em;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%)!important;background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%!important;background-size:5px 5px!important;background-repeat:no-repeat!important}
+input[type=checkbox]{-webkit-appearance:none;appearance:none;border:1px solid currentColor;background:#f1f0eb;color:#151514;display:grid;place-content:center}
+input[type=checkbox]::before{content:"";width:8px;height:8px;background:currentColor;transform:scale(0)}
+input[type=checkbox]:checked::before{transform:scale(1)}
+input[type=checkbox]:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* Every Rockaedron product thumbnail has an actual rectangular surface. */
+.mixed-grid .product:nth-child(n)>.product-image{height:165px;background:#e4e0d7;border:1px solid #ceccc4;padding:8px;overflow:hidden;box-shadow:none}
+.mixed-grid .product-image>.sprite{max-height:147px;max-width:100%;background:transparent}
+.pack-visual,.plant-visual{height:165px;background:#0b0908;border:1px solid #34332e;padding:8px;overflow:hidden;box-shadow:none}
+.pack-visual .pack-montage{height:100%;width:100%}
+.plant-visual svg{width:100%;height:100%}
+.piece-media{height:170px!important;--slot-h:150px!important;background:#151412;border:1px solid #393a31;padding:9px;overflow:hidden;box-shadow:none}
+.piece-media .object-window{max-width:100%}
+.grid .art{background:#0b0908;border:1px solid #34332e;overflow:hidden;box-shadow:none}
+.tenugui-grid .product-image{border:1px solid #ceccc4;overflow:hidden;box-shadow:none}
+@media(max-width:700px){.mixed-grid .product:nth-child(n)>.product-image,.pack-visual,.plant-visual{height:150px}.mixed-grid .product-image>.sprite{max-height:132px}.piece-media{height:145px!important;--slot-h:125px!important}}
+
