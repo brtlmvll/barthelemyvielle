@@ -36,3 +36,5 @@
 @media(prefers-reduced-motion:reduce){.nikoichi-page{scroll-behavior:auto}.nikoichi-page *{scroll-behavior:auto!important}}
 
 .ni-images figcaption{display:block;color:var(--ni-paper);text-transform:none;letter-spacing:normal}.nikoichi-page #content .ni-images figcaption h3{font-size:23px;text-transform:none;letter-spacing:-.02em;margin-bottom:12px}.ni-images figcaption p{max-width:60ch;margin:0}
+
+.nikoichi-page #content .ni-images figcaption h3{color:#f1f0eb!important}
