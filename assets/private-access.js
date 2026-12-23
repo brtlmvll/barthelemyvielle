@@ -1,7 +1,8 @@
 (()=>{'use strict';
  const scopes={
   'en-creux':{url:'/projects/hospitality.html',storage:'en-creux-access'},
-  rockaedron:{url:'/editions/rockaedron/',storage:'rockaedron-access'}
+  rockaedron:{url:'/editions/rockaedron/',storage:'rockaedron-access'},
+  nikoichi:{url:'/projects/nikoichi.html',storage:'nikoichi-access'}
  };
  // Same existing Rockaedron verifier; no plaintext code, no code in URL.
  const digest='996ac61566a0c92c056d5e2daf73f6dc989cb743836ce78ccfd828f14da68994';
@@ -35,4 +36,15 @@
  document.querySelectorAll('[data-private-close]').forEach(button=>button.addEventListener('click',()=>{const details=button.closest('details');details.open=false;details.querySelector('summary').focus();}));
  document.addEventListener('click',event=>document.querySelectorAll('.private-section[open]').forEach(details=>{if(!details.contains(event.target))details.open=false;}));
  document.querySelectorAll('.private-section').forEach(details=>{details.addEventListener('keydown',e=>{if(e.key==='Escape'){details.open=false;details.querySelector('summary').focus();}});});
+
+ // Keep the private destinations in the existing hospitality shell, including future builds.
+ document.querySelectorAll('.sitebar nav.portfolio-nav').forEach(nav=>{
+  if(nav.querySelector('.private-destinations'))return;
+  const old=Array.from(nav.children).find(a=>a.tagName==='A'&&a.getAttribute('href')==='/editions/rockaedron/');
+  if(!old)return;
+  const group=document.createElement('span');group.className='private-destinations';group.setAttribute('role','group');group.setAttribute('aria-label','Private projects');
+  for(const [label,url] of [['Hospitality','/projects/hospitality.html'],['Rockaedron','/editions/rockaedron/'],['Nikoichi','/projects/nikoichi.html']]){const link=document.createElement('a');link.href=url;link.textContent=label+' ↗';group.append(link);}
+  old.replaceWith(group);
+ });
 })();
+
