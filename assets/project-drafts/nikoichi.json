@@ -1,0 +1,1332 @@
+{
+  "version": "R10 sombre",
+  "title": "Nikoichi",
+  "description": "Atlas, territoires et récits d’un monde en construction. Projet personnel de fiction et de direction artistique.",
+  "entities": [
+    {
+      "id": "NI-MAP-001",
+      "name": "Sleipnir Test Area",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-002",
+      "name": "Mikado Kenbishi",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-003",
+      "name": "Marinaria",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. Marinara dans les notes Nikoichi. Rapprochement plausible ; graphies et identité à confirmer.",
+      "conflicts": [
+        "Marinara dans les notes Nikoichi. Rapprochement plausible ; graphies et identité à confirmer."
+      ],
+      "seasons": [
+        "S1",
+        "S2"
+      ],
+      "position": {
+        "x": 0.15858030513681712,
+        "y": 0.6496641861223139
+      }
+    },
+    {
+      "id": "NI-MAP-004",
+      "name": "silver point",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-005",
+      "name": "segment sanctuary",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.3382942583867597,
+        "y": 0.13158090663062427
+      }
+    },
+    {
+      "id": "NI-MAP-006",
+      "name": "Cleveland mounts",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.32607077367055715,
+        "y": 0.26202413834918803
+      }
+    },
+    {
+      "id": "NI-MAP-007",
+      "name": "Domo",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. Le tableur PLACES associe AÏLANDS et Domo. Le lien avec le Domo de la carte demande confirmation.",
+      "conflicts": [
+        "Le tableur PLACES associe AÏLANDS et Domo. Le lien avec le Domo de la carte demande confirmation."
+      ],
+      "seasons": [
+        "S1"
+      ],
+      "position": {
+        "x": 0.18972199801280865,
+        "y": 0.3334312938393187
+      }
+    },
+    {
+      "id": "NI-MAP-009",
+      "name": "Chestnut Pagoda",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. Chestnut / Chesnut Pagoda dans Nikoichi : Head, trois filles ; origine possible du coach de Team 2, sous forme de question.",
+      "conflicts": [],
+      "seasons": [
+        "S1",
+        "S2"
+      ],
+      "position": {
+        "x": 0.22472602413817677,
+        "y": 0.3042666092218499
+      }
+    },
+    {
+      "id": "NI-MAP-010",
+      "name": "Moritsugu",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-011",
+      "name": "almaroja",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.20518761480066786,
+        "y": 0.5453028601179316
+      }
+    },
+    {
+      "id": "NI-MAP-012",
+      "name": "Western Solvecia",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. Solvecia est citée comme lieu de boot et de S1/S2. Le document narratif ne précise pas ici Western ou Eastern.",
+      "conflicts": [],
+      "seasons": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "NI-MAP-013",
+      "name": "Pacifico",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.26001182133536266,
+        "y": 0.5709782569170814
+      }
+    },
+    {
+      "id": "NI-MAP-014",
+      "name": "San octavo",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.2164905439597873,
+        "y": 0.6051022232050601
+      }
+    },
+    {
+      "id": "NI-MAP-015",
+      "name": "Zakov",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.3035839287363248,
+        "y": 0.43415209150384476
+      }
+    },
+    {
+      "id": "NI-MAP-016",
+      "name": "Belio's Gate",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.28958481566880306,
+        "y": 0.5075243617381024
+      }
+    },
+    {
+      "id": "NI-MAP-017",
+      "name": "Placido",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-018",
+      "name": "La Palma",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.28940080081624564,
+        "y": 0.6471818269116718
+      }
+    },
+    {
+      "id": "NI-MAP-019",
+      "name": "Eastern Solvecia",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. Solvecia est citée comme lieu de boot et de S1/S2. Le document narratif ne précise pas ici Western ou Eastern.",
+      "conflicts": [],
+      "seasons": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "NI-MAP-020",
+      "name": "nash'ma",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.3280455241676181,
+        "y": 0.6408871050867035
+      }
+    },
+    {
+      "id": "NI-MAP-021",
+      "name": "Cheer Squadrons Continental Championship",
+      "kind": "Événement",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-022",
+      "name": "VariaBall World Cup",
+      "kind": "Événement",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-024",
+      "name": "Shehek harbor",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.3703986735478905,
+        "y": 0.5454669982127341
+      }
+    },
+    {
+      "id": "NI-MAP-026",
+      "name": "Solvecian sea",
+      "kind": "Eau",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-027",
+      "name": "Aartha",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-028",
+      "name": "kingoku",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. Kingoku cité dans les lieux de S3. Aucune intrigue locale déduite de sa forme sur la carte.",
+      "conflicts": [],
+      "seasons": [
+        "S3"
+      ]
+    },
+    {
+      "id": "NI-MAP-029",
+      "name": "???",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-030",
+      "name": "Northern Ocean",
+      "kind": "Eau",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-031",
+      "name": "Palatina",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.4282661573942203,
+        "y": 0.5045513769575931
+      }
+    },
+    {
+      "id": "NI-MAP-032",
+      "name": "Southern Ocean",
+      "kind": "Eau",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-033",
+      "name": "Valentino",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.530459589202127,
+        "y": 0.5676666873026418
+      }
+    },
+    {
+      "id": "NI-MAP-034",
+      "name": "United Kingdoms",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. United Kingdoms cité dans les lieux de S3. La proximité de Reïmahria dans le visuel ne tranche pas leur hiérarchie.",
+      "conflicts": [],
+      "seasons": [
+        "S3"
+      ]
+    },
+    {
+      "id": "NI-MAP-035",
+      "name": "Crown Coast",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-036",
+      "name": "Fort Ceok",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.6073170207969425,
+        "y": 0.3718555417039627
+      }
+    },
+    {
+      "id": "NI-MAP-037",
+      "name": "maravelio",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.6061198012352952,
+        "y": 0.6612626819168493
+      }
+    },
+    {
+      "id": "NI-MAP-038",
+      "name": "Omaria",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.606822303737655,
+        "y": 0.34824945227092013
+      }
+    },
+    {
+      "id": "NI-MAP-039",
+      "name": "Abaarhan republic",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. La carte mentionne Abaarhan republic ; les textes disent Abaarah. Ne pas décider sans validation s’il s’agit d’un pays, d’une ville ou d’un changement de nom.",
+      "conflicts": [
+        "La carte mentionne Abaarhan republic ; les textes disent Abaarah. Ne pas décider sans validation s’il s’agit d’un pays, d’une ville ou d’un changement de nom."
+      ],
+      "seasons": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "NI-MAP-040",
+      "name": "Rebel controlled area",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-041",
+      "name": "Mesa Circula",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.6862901953790159,
+        "y": 0.22964478066679234
+      }
+    },
+    {
+      "id": "NI-MAP-042",
+      "name": "Ground Lab",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.7265849025318432,
+        "y": 0.2878670623864802
+      }
+    },
+    {
+      "id": "NI-MAP-043",
+      "name": "Origami",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. Mention cartographique distincte des Origami Puppets cités dans le scénario : lien à confirmer.",
+      "conflicts": [
+        "Mention cartographique distincte des Origami Puppets cités dans le scénario : lien à confirmer."
+      ],
+      "seasons": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "NI-MAP-044",
+      "name": "Abaarha",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu. Abaarah / ABAARAH dans les textes de design, boot et S2. La carte porte aussi Abaarhan republic : noms et périmètres à rapprocher.",
+      "conflicts": [
+        "Abaarah / ABAARAH dans les textes de design, boot et S2. La carte porte aussi Abaarhan republic : noms et périmètres à rapprocher."
+      ],
+      "seasons": [
+        "S1",
+        "S2"
+      ],
+      "position": {
+        "x": 0.6812187706420205,
+        "y": 0.42784786124895097
+      }
+    },
+    {
+      "id": "NI-MAP-045",
+      "name": "baphos",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-046",
+      "name": "reïmahria",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-047",
+      "name": "Sobie's Pass",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-MAP-048",
+      "name": "Sobian Mounts",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": [],
+      "position": {
+        "x": 0.8381687603974424,
+        "y": 0.7529047412528076
+      }
+    },
+    {
+      "id": "NI-MAP-049",
+      "name": "Gorav Detroit",
+      "kind": "Lieu / inscription",
+      "status": "source historique",
+      "summary": "Inscription retrouvée dans la carte vectorielle. Position de la légende extraite du PDF interne ; ce point ne certifie pas les coordonnées du lieu.",
+      "conflicts": []
+    },
+    {
+      "id": "NI-TEXT-001",
+      "name": "Aïlands",
+      "kind": "Lieu",
+      "status": "note historique",
+      "summary": "S1 et boot dans Nikoichi ; AÏLANDS / Domo dans le tableur. Position non établie sur les cartes relues.",
+      "conflicts": [
+        "Non localisé dans les cartes relues."
+      ],
+      "seasons": [
+        "S1"
+      ]
+    },
+    {
+      "id": "NI-TEXT-002",
+      "name": "Stoneheart",
+      "kind": "Lieu",
+      "status": "note historique",
+      "summary": "GemCo HQ : Stoneheart, mention back story. Position non établie.",
+      "conflicts": [
+        "Non localisé dans les cartes relues."
+      ],
+      "seasons": [
+        "Avant récit"
+      ]
+    },
+    {
+      "id": "NI-TEXT-003",
+      "name": "Scar Zero",
+      "kind": "Lieu",
+      "status": "note historique",
+      "summary": "Repère de timeline, lieux de S3/S4 et Battle for Scar Zero en S4. Position non identifiée sur les deux cartes.",
+      "conflicts": [
+        "Non localisé dans les cartes relues."
+      ],
+      "seasons": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "NI-TEXT-004",
+      "name": "Seed Ship",
+      "kind": "Lieu / structure",
+      "status": "note historique",
+      "summary": "Mention de S4 ; Seed Ship Super Sleeping AI cité comme Real Boss dans les notes historiques. Pas de localisation établie.",
+      "conflicts": [
+        "Non localisé dans les cartes relues."
+      ],
+      "seasons": [
+        "S4"
+      ]
+    },
+    {
+      "id": "NI-TEXT-005",
+      "name": "Steps Room",
+      "kind": "Lieu",
+      "status": "note historique",
+      "summary": "Mention de design sans placement géographique établi.",
+      "conflicts": [
+        "Non localisé dans les cartes relues."
+      ],
+      "seasons": []
+    },
+    {
+      "id": "NI-TEXT-006",
+      "name": "GemCo",
+      "kind": "Organisation",
+      "status": "note historique",
+      "summary": "Saji Hakase est noté boss de GemCo ; siège à Stoneheart dans les notes historiques.",
+      "conflicts": [],
+      "seasons": [
+        "Avant récit"
+      ]
+    },
+    {
+      "id": "NI-TEXT-007",
+      "name": "Ashvin Project",
+      "kind": "Programme",
+      "status": "note historique",
+      "summary": "Chronologie : lancement, Gaerden Times, projet aborted, puis activations des systèmes par équipes. Statut de la chronologie à confirmer.",
+      "conflicts": [],
+      "seasons": [
+        "Avant récit",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "NI-TEXT-008",
+      "name": "Stng / Stnhng / Stonehenge",
+      "kind": "Organisation",
+      "status": "note historique",
+      "summary": "Plusieurs graphies dans le même texte. Society, direction board, Gray, Baron et Shiro sont cités. Les équivalences ne sont pas déclarées résolues.",
+      "conflicts": [],
+      "seasons": []
+    },
+    {
+      "id": "NI-TEXT-009",
+      "name": "Aël",
+      "kind": "Personnage",
+      "status": "note historique",
+      "summary": "Team 1 dans Nikoichi ; type Jumper dans le tableur. Les notes ne suffisent pas à une fiche actuelle complète.",
+      "conflicts": [],
+      "seasons": [
+        "S1"
+      ]
+    },
+    {
+      "id": "NI-TEXT-010",
+      "name": "Saji Hakase",
+      "kind": "Personnage",
+      "status": "note historique",
+      "summary": "Boss de GemCo ; fils des professeurs ; envisagé sous forme de question comme coach Team 3.",
+      "conflicts": [],
+      "seasons": [
+        "Avant récit",
+        "S3"
+      ]
+    },
+    {
+      "id": "NI-TEXT-011",
+      "name": "Saji Ryoji",
+      "kind": "Personnage",
+      "status": "note historique",
+      "summary": "Cité dans la liste de S1 ; relation exacte à résoudre.",
+      "conflicts": [],
+      "seasons": [
+        "S1"
+      ]
+    },
+    {
+      "id": "NI-TEXT-012",
+      "name": "Kuro / Shiro",
+      "kind": "IA",
+      "status": "note historique",
+      "summary": "Runaway dans la timeline ; Kuro AI cité en S1, Shiro membre Stnhng en S2.",
+      "conflicts": [],
+      "seasons": [
+        "Avant récit",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "NI-TEXT-013",
+      "name": "LivingStone",
+      "kind": "Entités",
+      "status": "note historique",
+      "summary": "Miki / Absolute shield, Wrath / Ruby, Sara / Nakhr et Krater dans les notes ; plusieurs cases et noms restent ouverts.",
+      "conflicts": [],
+      "seasons": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "NI-TEXT-014",
+      "name": "FACTIONS · Continent / Arenas / Frontera",
+      "kind": "Déclinaison",
+      "status": "note historique",
+      "summary": "Noms d’exports et de menus dans les sources retrouvées. Leur correspondance avec les continents et les factions du récit n’est pas établie.",
+      "conflicts": [],
+      "seasons": []
+    },
+    {
+      "id": "NI-TEXT-015",
+      "name": "Task Force · Mizuno / Takahashi",
+      "kind": "Personnages",
+      "status": "note historique · 2014",
+      "summary": "Dans la section NIKOICHI de MAIN SHOWS (2014) : Task Force, Mizuno 35 ans, scarred ; Takahashi ; budget serré et découverte des capacités AS au même rythme que les autres. Notes historiques, pas fiche actuelle complète.",
+      "conflicts": [
+        "Continuité avec les textes de 2020 à confirmer."
+      ]
+    },
+    {
+      "id": "NI-TEXT-016",
+      "name": "Midori-chan",
+      "kind": "Personnage",
+      "status": "note historique · 2014",
+      "summary": "Dans la section NIKOICHI de MAIN SHOWS (2014) : infirmière et interprète de Kuro, Technical Languages, Green Cross Academy. Notes historiques ; aucun costume, signe ni pouvoir actuel adopté.",
+      "conflicts": [
+        "Continuité avec les textes de 2020 à confirmer."
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "GEO-OUEST",
+      "name": "Grande terre occidentale",
+      "world_ids": [
+        "NI-MAP-007",
+        "NI-MAP-009",
+        "NI-MAP-010",
+        "NI-MAP-011",
+        "NI-MAP-012",
+        "NI-MAP-013",
+        "NI-MAP-014",
+        "NI-MAP-015",
+        "NI-MAP-016",
+        "NI-MAP-017",
+        "NI-MAP-018",
+        "NI-MAP-019",
+        "NI-MAP-020"
+      ],
+      "note": "Domo et Chestnut au nord ; inscriptions Western et Eastern Solvecia au sud. Les deux inscriptions ne dessinent pas à elles seules une frontière administrative.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "Solvecia · seuils, terrasses et étapes",
+        "geography": "La grande terre porte deux inscriptions Solvecia, Domo et Chestnut au nord, plusieurs repères au sud. Aucun partage politique ni climat uniforme déduit.",
+        "circulation": "Proposer un réseau d’étapes entre Domo et Chestnut, puis des relais vers les repères méridionaux. Le chemin exact et les franchissements restent ouverts.",
+        "inhabitants": "Historique : les notes associent Chestnut à un Head et trois filles, et Solvecia aux saisons 1 et 2. Proposition : accueil des charges à Domo et cours d’arbitrage à Chestnut, sans attribuer ces métiers à toute la région.",
+        "subplaces": [
+          {
+            "name": "Terrasses de dépôt de Domo",
+            "description": "Stocker les charges qui changent de porteur ; prolonger les seuils habités par des plateformes logistiques.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Cours d’accord de Chestnut",
+            "description": "Cours en béton épais et abris profonds. Le mot Pagoda reste un nom historique, sans imposer une pagode ou un décor européen.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Relais méridionaux",
+            "description": "Des ateliers d’entretien entre les lieux déjà nommés ; position et hiérarchie à composer avec le relief.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          }
+        ],
+        "open_questions": [
+          "Quelle relation entre Aïlands et le Domo de la carte ?",
+          "Western / Eastern : territoires, usages ou graphisme de légende ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": [
+        {
+          "name": "Aïlands",
+          "statement": "Aïlands est à l’ouest, au nord de la map selon Bart. Ne pas confondre ce secteur avec une frontière dessinée, ni déduire une identité complète Aïlands/Domo."
+        },
+        {
+          "name": "Southern Solvecia",
+          "statement": "Southern Solvecia est le secteur de l’exploration ensoleillée demandé par Bart. Les inscriptions historiques Western/Eastern restent conservées ; aucune nouvelle frontière définie."
+        }
+      ]
+    },
+    {
+      "id": "GEO-CLEVELAND",
+      "name": "Terre de Cleveland / Segment Sanctuary",
+      "world_ids": [
+        "NI-MAP-005",
+        "NI-MAP-006"
+      ],
+      "note": "Ensemble au nord-est de Domo dans cette carte. La continuité politique ou terrestre avec la grande terre n’est pas déclarée par cette seule proximité.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "Cleveland · crêtes et replats",
+        "geography": "Mounts figure dans le nom. Le petit ensemble est distinct sur le dessin ; la dorsale et les replats sont proposés, sans altitude ni orientation climatique.",
+        "circulation": "Proposer des étapes sur des replats sous la crête et des accès saisonniers. Ne pas transformer la neige d’une image en climat annuel.",
+        "inhabitants": "Proposition : équipes d’entretien des accès et voyageurs en étape, appartenances ouvertes. Le MJ de neige ne prouve ni bataille, ni armée implantée ici.",
+        "subplaces": [
+          {
+            "name": "Replats d’étape",
+            "description": "Abris massifs encaissés dans le terrain, réserves et entretien.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Seuils de crête",
+            "description": "Passages à tester sur la dorsale proposée ; aucun col historique confirmé.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          }
+        ],
+        "open_questions": [
+          "Continuité ou franchissement avec la grande terre ?",
+          "Quelles saisons ferment réellement les accès ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": []
+    },
+    {
+      "id": "GEO-KINGOKU",
+      "name": "Kingoku · terre centrale",
+      "world_ids": [
+        "NI-MAP-024",
+        "NI-MAP-026",
+        "NI-MAP-028",
+        "NI-MAP-031"
+      ],
+      "note": "Kingoku porte une inscription encadrée. Shehek et la Solvecian sea sont voisins dans le document ; la mer n’est pas un territoire de Kingoku par déduction.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "Kingoku · interface portuaire",
+        "geography": "Le cercle de Shehek harbor se trouve au bord ouest de cette forme centrale ; Palatina occupe un autre repère. Solvecian sea est une inscription de mer, pas une propriété de Kingoku.",
+        "circulation": "Proposer une chaîne côte solvecienne → manutention à Shehek → circulation intérieure vers Palatina. Traversée maritime, pont et itinéraire terrestre restent à choisir ; aucun trait ne vaut route.",
+        "inhabitants": "Historique : Kingoku est cité dans les lieux de la saison 3. Proposition : manutentionnaires, contrôle du fret et équipes mobiles. Leurs noms, nationalités et autorités ne sont pas fixés.",
+        "subplaces": [
+          {
+            "name": "Seuil de fret de Shehek",
+            "description": "Plateformes de transfert et attente des charges au contact de l’eau ; le bassin reste à dessiner à une échelle locale.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Cour de redistribution",
+            "description": "Regroupement des charges avant desserte intérieure ; Palatina reste un repère distinct, pas un entrepôt par déduction.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          }
+        ],
+        "open_questions": [
+          "Quel moyen relie les rives du passage solvecien ?",
+          "Quelle autorité exploite le port ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": []
+    },
+    {
+      "id": "GEO-ABAARHA",
+      "name": "Ensemble Abaarha / Origami",
+      "world_ids": [
+        "NI-MAP-036",
+        "NI-MAP-038",
+        "NI-MAP-039",
+        "NI-MAP-041",
+        "NI-MAP-042",
+        "NI-MAP-043",
+        "NI-MAP-044",
+        "NI-MAP-045"
+      ],
+      "note": "Conserver Abaarha / Abaarhan republic / Abaarah comme graphies et périmètres à résoudre. La forme blanche interne est un tracé source, pas une frontière nouvellement adoptée.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "Abaarha · laboratoires et côte de service",
+        "geography": "Ground Lab est un cercle intérieur ; Omaria et Fort Ceok sont deux repères proches de la côte occidentale. Les graphies Abaarha / Abaarhan / Abaarah restent distinctes.",
+        "circulation": "Proposer un axe de maintenance entre la côte Omaria–Fort Ceok et les cours techniques de Ground Lab. Ce lien fonctionnel n’établit ni route ni contrôle militaire.",
+        "inhabitants": "Historique : les notes citent Abaarah en amorce et en saison 2 ; Origami Puppets est un motif de récit en S1 puis retour en S3. Identité entre Origami sur carte et les Puppets à confirmer. Proposition : équipes de recherche, maintenance et chargement.",
+        "subplaces": [
+          {
+            "name": "Cours techniques de Ground Lab",
+            "description": "Dalles, fosses de service et volumes béton massifs ; pas de laboratoire fantasy ni palais.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Côte de maintenance",
+            "description": "Ateliers de pièces et plateformes à l’arrière d’Omaria et Fort Ceok. Nommer séparément les deux lieux.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Réserves de transit",
+            "description": "Capacité de stockage et contrôle des accès ; aucune frontière dessinée depuis la ligne blanche historique.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          }
+        ],
+        "open_questions": [
+          "Origami lieu, organisation ou appellation commune ?",
+          "Rapport entre Abaarah et Abaarha ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": [
+        {
+          "name": "Abhaarah",
+          "statement": "Bart emploie Abhaarah. Les graphies historiques Abaarha, Abaarah et Abaarhan restent visibles ; le lien ne renomme pas silencieusement le repère source."
+        }
+      ]
+    },
+    {
+      "id": "GEO-UKS",
+      "name": "Ensemble United Kingdoms / Reïmahria",
+      "world_ids": [
+        "NI-MAP-033",
+        "NI-MAP-034",
+        "NI-MAP-035",
+        "NI-MAP-037",
+        "NI-MAP-040",
+        "NI-MAP-046"
+      ],
+      "note": "Les deux noms occupent la même grande forme terrestre. Leur hiérarchie et le sens des tracés internes restent à préciser.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "United Kingdoms / Reïmahria · côte et intérieur",
+        "geography": "Les deux noms occupent une même grande terre, avec maravelio au bord ouest et Crown Coast comme inscription. La ligne interne et Rebel controlled area n’offrent pas de limites fiables.",
+        "circulation": "Proposer des relais côtiers autour de maravelio puis une distribution vers l’intérieur. Aucun corridor souverain ou mouvement rebelle actuel n’est déduit.",
+        "inhabitants": "Historique : United Kingdoms apparaît en saison 3. Proposition : coexistence de métiers civils, logistiques et d’entretien. Le nom Kingdoms ne demande ni château européen ni costume baroque.",
+        "subplaces": [
+          {
+            "name": "Relais côtiers",
+            "description": "Dépôts et ateliers massifs, modernisations successives.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Seuils intérieurs",
+            "description": "Changements d’accès, de gestion ou de signalétique à explorer, sans figer une frontière.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          }
+        ],
+        "open_questions": [
+          "Quelle hiérarchie entre les deux noms ?",
+          "À quelle époque renvoie Rebel controlled area ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": []
+    },
+    {
+      "id": "GEO-SOBIAN",
+      "name": "Terres du sud-est",
+      "world_ids": [
+        "NI-MAP-047",
+        "NI-MAP-048",
+        "NI-MAP-049"
+      ],
+      "note": "Deux terres distinctes. Sobie’s Pass est inscrit dans leur intervalle ; Gorav Detroit au sud de la terre méridionale. Le cercle et l’anneau superposés ne suffisent pas à définir une frontière ou une institution.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "Sobian · hauteurs et détroit",
+        "geography": "Sobie’s Pass est inscrit dans l’intervalle entre les deux terres. Sobian Mounts est associé à un losange sur la terre méridionale. Gorav Detroit est inscrit au sud de celle-ci ; son emprise n’est pas donnée par la source.",
+        "circulation": "Proposer une traversée près de l’inscription Sobie’s Pass, puis une desserte côtière ou par les hauteurs de l’île méridionale. Le nom Gorav Detroit ne suffit pas à dessiner un autre détroit ni à lui attribuer le passage entre les îles.",
+        "inhabitants": "Proposition : maintenance des traversées, équipes d’étape et passagers. Aucun habitant, faction ou uniforme historique n’est documenté pour cet ensemble.",
+        "subplaces": [
+          {
+            "name": "Stations de traversée",
+            "description": "Équipements de départ et d’arrivée à implanter après étude des rives.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Replats de Sobian",
+            "description": "Étapes possibles sous les crêtes, distinctes du passage entre les terres.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          }
+        ],
+        "open_questions": [
+          "Quelle emprise et quel usage pour Sobie’s Pass ?",
+          "Où s’étend exactement Gorav Detroit, nommé au sud de la terre méridionale ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": []
+    },
+    {
+      "id": "GEO-AARTHA",
+      "name": "Aartha · terre australe",
+      "world_ids": [
+        "NI-MAP-027"
+      ],
+      "note": "Le nom est porté dans un cadre ; aucun biome, pouvoir ou trajet déduit.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "Aartha · île australe",
+        "geography": "Une terre détachée porte Aartha. La position basse dans le document ne suffit pas à fixer un froid polaire.",
+        "circulation": "Proposer un point d’accès côtier et une étape intérieure, sans tracer de ligne transocéanique depuis ce seul nom.",
+        "inhabitants": "Habitants et institutions non établis. Proposition de métier : entretien d’une escale ; aucune culture homogène attribuée à l’île.",
+        "subplaces": [
+          {
+            "name": "Escale d’Aartha",
+            "description": "Terrain de projet pour architecture d’accueil et signalétique ; emplacement côtier à choisir.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          }
+        ],
+        "open_questions": [
+          "Accès, fonction et saisonnalité ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": []
+    },
+    {
+      "id": "GEO-SW",
+      "name": "Archipels du sud-ouest",
+      "world_ids": [
+        "NI-MAP-001",
+        "NI-MAP-002",
+        "NI-MAP-003",
+        "NI-MAP-004"
+      ],
+      "note": "Petites terres et repères Sleipnir / Mikado / Marinaria / Silver Point. Le point de la légende Sleipnir n’est pas encore une localisation d’île certaine.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "Archipels occidentaux · lieux à rapprocher",
+        "geography": "Les petites terres n’ont pas toutes de nom. Marinaria est associé à un cercle ; Sleipnir, Mikado Kenbishi et silver point ne sont pas forcés sur une île précise.",
+        "circulation": "Proposer des relations d’escale entre petites terres, sans les unifier en état ni inventer un trajet de Sleipnir.",
+        "inhabitants": "Historique : Marinara Head, guardians et first born sont cités dans les notes. Rapprochement avec Marinaria à confirmer. Proposition : des métiers d’escale différents selon les îles.",
+        "subplaces": [
+          {
+            "name": "Accueil de Marinaria",
+            "description": "Développer une échelle locale autour du cercle source, en gardant ouverte l’identité Marinara / Marinaria.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          },
+          {
+            "name": "Quai 2-1 · réserve non localisée",
+            "description": "Proposition Claude/Codex : transfert de charges entre plateformes sur pilotis. Aucune île attribuée ; lié à l’hypothèse forestière de Sleipnir, non à une coordonnée.",
+            "status": "sous-lieu proposé ; emplacement précis non fixé"
+          }
+        ],
+        "open_questions": [
+          "Marinara et Marinaria désignent-ils le même lieu ?",
+          "Où situer Sleipnir et ses plateformes ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": []
+    },
+    {
+      "id": "GEO-NORD",
+      "name": "Terres du nord · nom ouvert",
+      "world_ids": [
+        "NI-MAP-029"
+      ],
+      "note": "L’inscription ??? reste ouverte. Aucun nom inventé pour combler ce blanc.",
+      "status": "regroupement morphologique de travail ; pas découpage politique adopté",
+      "profile": {
+        "title": "Terres du nord · ouverture préservée",
+        "geography": "Deux contours principaux ; ??? reste l’inscription historique. Ni nom ni biome ne sont comblés automatiquement.",
+        "circulation": "Accès et passages à étudier après identification des côtes, sans route proposée pour remplir le vide.",
+        "inhabitants": "Population et organisations inconnues. Ce blanc reste une ressource de conception.",
+        "subplaces": [],
+        "open_questions": [
+          "Nom, fonction et relation avec les autres terres ?"
+        ],
+        "status": "développement proposé par Codex ; faits historiques cités séparément"
+      },
+      "orientations": []
+    }
+  ],
+  "stories": [
+    {
+      "id": "WB-DOMO-01",
+      "world_id": "NI-MAP-007",
+      "name": "Domo",
+      "title": "Les terrasses de passage",
+      "hook": "Ici, on demande ce que tu portes avant de demander d’où tu viens.",
+      "premise": "Domo devient un lieu d’étapes habité toute l’année, traversé par des voyageurs dont les charges ne peuvent pas toujours continuer. Les seuils domestiques et les quais de transfert se mêlent ; le pouvoir se joue dans la capacité à accueillir ou à faire attendre.",
+      "layers": [
+        {
+          "name": "Paysage et habitat",
+          "text": "Des maisons superposées autour de terrasses couvertes, des escaliers larges près des dépôts et des venelles où seule une personne passe avec son sac. La ville est dessinée par les différences entre les charges que l’on peut porter, rouler ou abandonner. Relief local et implantation restent proposés."
+        },
+        {
+          "name": "Vie quotidienne et culture",
+          "text": "Dans les cours partagées, aider à soulever une charge est un geste d’accueil ; accepter cette aide crée une dette sociale que les habitants peuvent reconnaître sans la chiffrer. Les manteaux et sangles sèchent près des cuisines communes. Certains refusent ce pacte et paient pour rester anonymes."
+        },
+        {
+          "name": "Objets et tenues",
+          "text": "Les vêtements civils superposent pièces personnelles, protections contre l’humidité et sangles réparées. Une couture peut raconter un trajet, sans servir de code régional universel. Le coffre de route reste un objet rare et encombrant ; tous les habitants n’en possèdent pas."
+        },
+        {
+          "name": "Étrangeté",
+          "text": "Des anneaux d’appui dormants subsistent dans quelques cours. Les porteurs les emploient comme surfaces où déposer une charge ensemble. Leur fonction ancienne est discutée. La ressemblance avec les cercles portatifs de Chestnut devient une question de récit, pas une équivalence déjà résolue."
+        },
+        {
+          "name": "Tension",
+          "text": "Une Maison de Relais garde des coffres dont les propriétaires ne reviennent plus. Ouvrir l’un d’eux pourrait rendre une cour à ses habitants ; ce serait aussi rompre la promesse qui fait vivre le lieu."
+        }
+      ],
+      "localities": [
+        {
+          "id": "WB-D-PLACE-01",
+          "name": "La Cour des charges",
+          "description": "Terrasse commune, bancs bas et large dalle où les coffres attendent entre deux voyages.",
+          "scene": "Un coffre reste immobile pendant que son porteur continue de vieillir.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        },
+        {
+          "id": "WB-D-PLACE-02",
+          "name": "Les Marches ouvertes",
+          "description": "Suites d’escaliers traversant plusieurs maisons ; les limites privées changent selon les heures.",
+          "scene": "Une habitante ferme sa cuisine au milieu d’un passage devenu familier.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        },
+        {
+          "id": "WB-D-PLACE-03",
+          "name": "Le Cercle bas",
+          "description": "Ancien anneau encastré, partagé entre jeu d’enfants, dépôt et réunions de porteurs.",
+          "scene": "Après une livraison revenue de Sleipnir, le cercle résonne une seule fois sans charge posée.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        }
+      ],
+      "groups": [
+        {
+          "id": "WB-D-GRP-01",
+          "name": "Les Maisons de Relais",
+          "principle": "Accueillir une personne et sa charge engage toute une cour.",
+          "power": "Elles contrôlent l’attente, les hébergements et une partie des nouvelles qui circulent.",
+          "limit": "Ce ne sont ni un gouvernement unique ni une population homogène ; certaines cours refusent leurs obligations.",
+          "status": "groupe proposé ; pas faction historique attestée"
+        }
+      ],
+      "open_questions": [
+        "Domo de la carte et Domo associé aux Aïlands sont-ils bien le même lieu ?",
+        "Les anneaux ont-ils une fonction physique, rituelle ou les deux ?",
+        "Quelle part des trajets vers Sleipnir nécessite une traversée ? Aucun itinéraire ni distance n’est fixé."
+      ],
+      "people": [
+        {
+          "id": "WB-D-PER-01",
+          "name": "Rive",
+          "role": "Porteuse de route",
+          "want": "Finir une livraison pour pouvoir revenir vivre à Domo.",
+          "friction": "Son coffre a été confié à plusieurs familles ; aucune ne possède seule le droit de l’ouvrir.",
+          "gesture": "Vérifie une ancienne couture de sangle avant de reprendre une marche.",
+          "status": "personnage proposé par Codex ; nom de travail ; pas identité de la figure MJ"
+        },
+        {
+          "id": "WB-D-PER-02",
+          "name": "Moro",
+          "role": "Habitant d’une Maison de Relais",
+          "want": "Récupérer une cour occupée par les charges abandonnées.",
+          "friction": "Accueillir les voyageurs lui donne une place dans la ville, mais réduit l’espace de ses proches.",
+          "gesture": "Déplace les petits objets autour du grand coffre qu’il refuse encore de toucher.",
+          "status": "personnage proposé par Codex ; nom de travail ; pas identité de la figure MJ"
+        }
+      ]
+    },
+    {
+      "id": "WB-CHESTNUT-01",
+      "world_id": "NI-MAP-009",
+      "name": "Chestnut Pagoda",
+      "title": "Les cours d’accord",
+      "hook": "Tout passage laisse deux récits : celui de qui entre et celui de qui le laisse entrer.",
+      "premise": "Chestnut est proposé comme un ensemble de cours et de lieux d’écoute. Des voyageurs viennent y faire reconnaître une promesse, un objet ou un désaccord. L’autorité ne vient pas seulement d’un bâtiment : elle dépend des personnes qui acceptent de témoigner.",
+      "layers": [
+        {
+          "name": "Paysage et habitat",
+          "text": "Cours couvertes, jardins entretenus et pièces profondes reliées par des passages qui ménagent des vues. Une cour reçoit les visiteurs ; une autre sert au travail domestique et aux objets laissés en garde. « Pagoda » ne suffit pas à imposer une architecture japonaise littérale."
+        },
+        {
+          "name": "Culture et pratique",
+          "text": "Lors d’un accord, deux personnes déposent chacune un objet dans un cercle de câble. Une troisième rapporte ce qu’elle a entendu. Le rite ne garantit pas la vérité : il rend visible qui accepte d’en répondre. Les objets ordinaires gardent ainsi une valeur que les registres ne remplacent pas."
+        },
+        {
+          "name": "Habitants et pouvoir",
+          "text": "Le Head et les trois filles restent les figures historiques citées. Cette passe ne leur attribue ni ces rites, ni ces visages MJ, ni une hiérarchie nouvelle. Les témoins et les jardiniers proposés vivent autour de cette autorité encore à préciser ; certains contestent que la maison puisse parler pour eux."
+        },
+        {
+          "name": "Objets et vêtements",
+          "text": "Les cercles se transportent enroulés ; leurs disques portent usures et reprises plutôt qu’un code neuf identique partout. Les vêtements de travail restent personnels. Une escorte venue d’ailleurs garde son équipement distinct des tenues civiles du lieu."
+        },
+        {
+          "name": "Tension",
+          "text": "Un cercle revenu de Sleipnir réagit avant qu’un témoin ne parle. Les uns y voient une promesse ancienne qui recommence ; les autres craignent qu’un appareil d’essai ne transforme une coutume en instrument de pouvoir."
+        }
+      ],
+      "localities": [
+        {
+          "id": "WB-C-PLACE-01",
+          "name": "La Cour des deux récits",
+          "description": "Sol minéral et bancs sous une grande couverture brutaliste, ouverts vers le jardin ; proposition de cour, sans architecture européenne ancienne.",
+          "scene": "Deux personnes racontent la même arrivée et ne s’accordent pas sur le nombre de voyageurs.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        },
+        {
+          "id": "WB-C-PLACE-02",
+          "name": "Le Jardin des dépôts",
+          "description": "Pièces et objets laissés en garde voisinent avec les travaux du jardin.",
+          "scene": "Un objet familial est pris pour une pièce technique recherchée par des étrangers.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        },
+        {
+          "id": "WB-C-PLACE-03",
+          "name": "La Galerie muette",
+          "description": "Terrasses de conservation auxquelles les visiteurs n’accèdent pas tous.",
+          "scene": "Le témoin doit choisir entre montrer un objet conservé et protéger celui qui l’a confié.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        }
+      ],
+      "groups": [
+        {
+          "id": "WB-C-GRP-01",
+          "name": "Les Témoins de cour",
+          "principle": "On ne conserve pas seulement un récit : on conserve qui en répond.",
+          "power": "Ils peuvent reconnaître ou contester la transmission d’un objet entre deux personnes.",
+          "limit": "Leur accord n’est pas une preuve magique et leur relation au Head n’est pas fixée.",
+          "status": "groupe proposé ; pas faction historique attestée"
+        }
+      ],
+      "open_questions": [
+        "Quel est le pouvoir du Head et de chacune des trois filles dans la version actuelle de Bart ?",
+        "Le rite est-il récent ou hérité ? Aucun lien au projet Ashvin n’est affirmé.",
+        "Les archives sont-elles un lieu ouvert, domestique ou réservé ?"
+      ],
+      "people": [
+        {
+          "id": "WB-C-PER-01",
+          "name": "Eda",
+          "role": "Témoin de cour",
+          "want": "Maintenir la valeur d’un témoignage imparfait.",
+          "friction": "Elle connaît une version des faits qui contredit un accord utile à sa maison.",
+          "gesture": "Réinstalle le disque à hauteur de main avant de demander qui accepte de rester.",
+          "status": "personnage proposé par Codex ; nom de travail ; pas identité de la figure MJ"
+        },
+        {
+          "id": "WB-C-PER-02",
+          "name": "Venn",
+          "role": "Jardinier et dépositaire",
+          "want": "Rendre les objets ordinaires à leurs familles.",
+          "friction": "Les collections attirent des voyageurs qui font vivre les cours, mais en bloquent l’usage quotidien.",
+          "gesture": "Pose une pièce technique sur un vieux tissu pour ne pas effacer ses traces d’usage.",
+          "status": "personnage proposé par Codex ; nom de travail ; pas identité de la figure MJ"
+        }
+      ]
+    },
+    {
+      "id": "WB-SLEIPNIR-01",
+      "world_id": "NI-MAP-001",
+      "name": "Sleipnir Test Area",
+      "title": "La lisière des retours",
+      "hook": "Les expériences s’arrêtent sur le papier. Leurs effets continuent à rentrer chez les gens.",
+      "premise": "Une enclave d’essais habitée s’insère dans une vallée forestière. Des plateformes restent en activité tandis que d’autres sont reprises par les arbres. On n’y vient pas seulement tester : on y revient chercher quelqu’un, finir une tâche ou comprendre un événement qui a déjà quitté le site.",
+      "layers": [
+        {
+          "name": "Écologie et habitat",
+          "text": "Conifères et brume occupent les interstices entre plateformes. Des quartiers de vie s’adossent aux zones maintenues ; la lisière n’est ni sauvage intacte ni ruine abandonnée. La vallée est une implantation proposée, non le relief garanti par la carte."
+        },
+        {
+          "name": "Phénomène",
+          "text": "Des formes sombres traversent la vallée au-dessus des plateformes. Leur nature reste disputée : organismes attirés par les essais ou véhicules vus à mauvaise distance. Les habitants les appellent provisoirement les Passants. Le récit conserve ces deux explications au lieu d’en adopter une."
+        },
+        {
+          "name": "Travail et culture",
+          "text": "La clôture d’un essai donne lieu à un repas de retour où chacun apporte ce qu’il a réellement récupéré. Les absences y restent visibles. Certains employés ne rentrent pas dans ce cérémonial et préfèrent partir avant la fin ; les familles ne partagent pas toutes la version officielle d’un retour complet."
+        },
+        {
+          "name": "Corps et équipement",
+          "text": "La silhouette du terrain reste lestée de sangles et d’objets ; les logements et les repas montrent les mêmes personnes avec moins d’équipement. Manteaux sobres et protections ponctuelles ne deviennent pas un uniforme universel. Les images très colorées orientées FW sont exclues de ce noyau."
+        },
+        {
+          "name": "Tension",
+          "text": "Un essai déclaré clos continue de faire résonner des anneaux à Domo et à Chestnut. La Commission veut rappeler les objets ; leurs détenteurs y voient leurs maisons, leurs souvenirs ou leurs moyens de vivre. Ramener le matériel ne résout pas la question de ceux qui restent dehors."
+        }
+      ],
+      "localities": [
+        {
+          "id": "WB-S-PLACE-01",
+          "name": "La Terrasse haute",
+          "description": "Bâtiment d’essai et plateau ouvert dominant la brume.",
+          "scene": "Une équipe attend le retour d’une personne tandis que les formes aériennes passent sans s’arrêter.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        },
+        {
+          "id": "WB-S-PLACE-02",
+          "name": "Les Logements de lisière",
+          "description": "Habitat actif près des zones dont le maintien n’est plus garanti.",
+          "scene": "Une famille répare une fenêtre pendant qu’on lui annonce la fermeture définitive de sa plateforme.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        },
+        {
+          "id": "WB-S-PLACE-03",
+          "name": "Le Plateau repris",
+          "description": "Ancienne surface d’essai où végétation et traces de mesure coexistent.",
+          "scene": "Un anneau sans alimentation se met à répondre à un disque apporté de Chestnut.",
+          "status": "lieu interne proposé ; emplacement précis non fixé"
+        }
+      ],
+      "groups": [
+        {
+          "id": "WB-S-GRP-01",
+          "name": "La Commission des Reprises",
+          "principle": "Un essai ne finit qu’avec le retour de ce qui en est sorti.",
+          "power": "Elle attribue les accès et demande la restitution des objets disséminés.",
+          "limit": "Lien avec GemCo, Ashvin ou Stnhng non établi ; ses désaccords internes restent possibles.",
+          "status": "groupe proposé ; pas faction historique attestée"
+        }
+      ],
+      "open_questions": [
+        "La vallée MJ convient-elle à Sleipnir ou doit-elle rester un autre lieu ?",
+        "Les Passants sont-ils vivants ou construits ? Deux propositions conservées.",
+        "GemCo, Ashvin et la Commission : relation à décider depuis les sources, aucune équivalence supposée."
+      ],
+      "people": [
+        {
+          "id": "WB-S-PER-01",
+          "name": "Tess",
+          "role": "Observatrice de terrain",
+          "want": "Faire reconnaître les effets d’un essai au-delà de son site.",
+          "friction": "Elle a besoin de l’accès de la Commission pour recueillir les éléments qui pourraient la contredire.",
+          "gesture": "Dépose son équipement avant de montrer un objet revenu sans son propriétaire.",
+          "status": "personnage proposé par Codex ; nom de travail ; pas identité de la figure MJ"
+        },
+        {
+          "id": "WB-S-PER-02",
+          "name": "Ilo",
+          "role": "Habitant d’une plateforme maintenue",
+          "want": "Garder sa maison et le droit de refuser un prochain essai.",
+          "friction": "L’emploi qui entretient la plateforme est aussi ce qui menace de la rendre inhabitable.",
+          "gesture": "Reste dans l’anneau après que tout le monde lui a demandé d’en sortir.",
+          "status": "personnage proposé par Codex ; nom de travail ; pas identité de la figure MJ"
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "PLAN-SHEHEK",
+      "name": "Shehek · transfert et desserte",
+      "premise": "Séparer manutention, attente et desserte intérieure sans refaire le littoral. Le cercle du port et celui de Palatina sont historiques ; les plateformes et le tracé sont proposés.",
+      "people": "Manutentionnaires, équipes mobiles et contrôle du fret : rôles proposés, sans noms ni faction locale adoptés. Kingoku appartient aux lieux cités pour la saison3, pas à une équipe par déduction.",
+      "limits": "Aucune échelle métrique, bathymétrie ou altitude disponible. Le trait est un scénario de desserte sur la terre connue, pas une route existante ni un tracé de génie civil.",
+      "file": "plan-shehek.svg"
+    },
+    {
+      "id": "PLAN-DOMO-CHESTNUT",
+      "name": "Domo / Chestnut · cours et passages",
+      "premise": "Déplier l’accueil des charges et les cours d’accord en trois emplacements de travail. Masses de béton sobres, espaces couverts et végétation gardent des fonctions distinctes.",
+      "people": "Les Maisons de Relais, Moro, Eda et Venn sont des propositions déjà conservées. Head et trois filles sont cités dans les notes historiques ; aucune filiation ajoutée entre ces deux ensembles.",
+      "limits": "Le relief dessiné est proposé, sans altitudes. L’implantation suit les formes connues mais ne démontre ni pente praticable ni distance. Aucun historicisme européen repris.",
+      "file": "plan-domo-chestnut.svg"
+    }
+  ],
+  "images": [
+    {
+      "file": "aartha.webp",
+      "title": "Aartha · projection interrompue",
+      "caption": "Étude visuelle IA. Appréciation partielle sur l’image ; scène non adoptée comme canon.",
+      "alt": "Une séance de cinéma interrompue dans une salle de béton ouverte sur le paysage."
+    },
+    {
+      "file": "ailands.webp",
+      "title": "Aïlands · forêt et temple administratif",
+      "caption": "Diptyque de recherche IA. Proposition à travailler, notamment le caractère trop administratif du bâtiment.",
+      "alt": "Deux vues d’un bâtiment massif, traversé de cours et de passages, dans une forêt de grands sapins."
+    }
+  ]
+}
