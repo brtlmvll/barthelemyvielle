@@ -1,0 +1,44 @@
+{
+  "title": "Sucre Glace",
+  "slug": "sucre-glace",
+  "visibility": "unlisted-draft",
+  "description": "Identité visuelle, packaging et applications Sucre Glace.",
+  "images": [
+    {
+      "id": "boutique",
+      "file": "boutique.webp",
+      "width": 1790,
+      "height": 1360,
+      "title": "Mur de boutique",
+      "status": "Simulation",
+      "alt": "Simulation de menus et signalétique Sucre Glace sur le mur du comptoir."
+    },
+    {
+      "id": "pots",
+      "file": "pots.webp",
+      "width": 1800,
+      "height": 570,
+      "title": "Pots de sorbet",
+      "status": "Simulation",
+      "alt": "Trois pots Sucre Glace, avec le mot-symbole noir et des étiquettes mangue jaunes et roses."
+    },
+    {
+      "id": "digital",
+      "file": "digital.webp",
+      "width": 1552,
+      "height": 1024,
+      "title": "Proposition de feed",
+      "status": "Six publications · étude",
+      "alt": "Six propositions de publications Sucre Glace, cadrées sans interface Instagram. Motifs, messages, fruits et photographies."
+    },
+    {
+      "id": "stylescape",
+      "file": "stylescape.webp",
+      "width": 1800,
+      "height": 486,
+      "title": "Stylescape",
+      "status": "Planche de recherche",
+      "alt": "Planche de direction graphique : typographie, fragments pastel, messages et déclinaisons Sucre Glace."
+    }
+  ]
+}
