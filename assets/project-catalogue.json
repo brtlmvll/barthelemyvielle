@@ -30,6 +30,22 @@
     "technique": "Branding, photography"
   },
   {
+    "name": "Sucre Glace",
+    "slug": "sucre-glace",
+    "category": "Identity",
+    "description": "Identité, packaging et communication. Simulations de boutique et de packaging, proposition de feed.",
+    "images": [
+      "assets/sucre-glace/packaging.webp",
+      "assets/sucre-glace/sac.webp",
+      "assets/sucre-glace/boutique.webp",
+      "assets/sucre-glace/digital.webp"
+    ],
+    "kind": "project",
+    "previews": [
+      "assets/sucre-glace/work-preview.svg"
+    ]
+  },
+  {
     "name": "Logo Bank",
     "slug": "logo-bank",
     "category": "Identity",
