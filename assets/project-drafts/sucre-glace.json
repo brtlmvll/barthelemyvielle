@@ -1,0 +1,62 @@
+{
+  "title": "Sucre Glace",
+  "slug": "sucre-glace",
+  "visibility": "public-work",
+  "description": "Identité visuelle, packaging et applications Sucre Glace.",
+  "images": [
+    {
+      "id": "packaging",
+      "file": "packaging.webp",
+      "width": 1620,
+      "height": 925,
+      "title": "Vanille de Madagascar",
+      "status": "Simulation",
+      "alt": "Simulation de pot Sucre Glace blanc à fragments pastel, grand mot-symbole noir et couvercle Vanille de Madagascar."
+    },
+    {
+      "id": "sac",
+      "file": "sac.webp",
+      "width": 1500,
+      "height": 1004,
+      "title": "Sac · recto / verso",
+      "status": "Simulation",
+      "alt": "Sac Sucre Glace : logo noir et terrazzo pastel au recto, message et même motif au verso."
+    },
+    {
+      "id": "boutique",
+      "file": "boutique.webp",
+      "width": 1790,
+      "height": 1360,
+      "title": "Mur de boutique",
+      "status": "Simulation",
+      "alt": "Simulation de menus et signalétique Sucre Glace sur le mur du comptoir."
+    },
+    {
+      "id": "digital",
+      "file": "digital.webp",
+      "width": 1552,
+      "height": 1024,
+      "title": "Proposition de feed",
+      "status": "Six publications · étude",
+      "alt": "Six propositions de publications Sucre Glace, cadrées sans interface Instagram. Motifs, messages, fruits et photographies."
+    },
+    {
+      "id": "pots",
+      "file": "pots.webp",
+      "width": 1800,
+      "height": 570,
+      "title": "Étiquette mangue · trois variantes",
+      "status": "Simulation",
+      "alt": "Trois pots Sucre Glace, avec le mot-symbole noir et des étiquettes mangue jaunes et roses."
+    },
+    {
+      "id": "stylescape",
+      "file": "stylescape.webp",
+      "width": 1800,
+      "height": 486,
+      "title": "Stylescape",
+      "status": "Planche de recherche",
+      "alt": "Planche de direction graphique : typographie, fragments pastel, messages et déclinaisons Sucre Glace."
+    }
+  ]
+}
