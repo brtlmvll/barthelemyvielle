@@ -15,18 +15,18 @@
     },
     {
       "id": "logo-ai",
-      "file": "logo-ai.webp",
-      "width": 475,
-      "height": 339,
+      "file": "logo-native.svg",
+      "width": 1497,
+      "height": 1066,
       "title": "Mot-symbole",
       "status": "Extrait du fichier Illustrator",
       "alt": "Mot-symbole Sucre Glace extrait du document Illustrator existant."
     },
     {
       "id": "signes-ai",
-      "file": "signes-ai.webp",
-      "width": 371,
-      "height": 281,
+      "file": "signes-native.svg",
+      "width": 1168,
+      "height": 884,
       "title": "Signes",
       "status": "Extrait du fichier Illustrator",
       "alt": "Signes Sucre Glace extrait du document Illustrator existant."
@@ -39,33 +39,6 @@
       "title": "Stylescape",
       "status": "Planche de recherche",
       "alt": "Planche de direction graphique : typographie, fragments pastel, messages et déclinaisons Sucre Glace."
-    },
-    {
-      "id": "boutique",
-      "file": "boutique.webp",
-      "width": 1790,
-      "height": 1360,
-      "title": "Mur de boutique",
-      "status": "Simulation",
-      "alt": "Simulation de menus et signalétique Sucre Glace sur le mur du comptoir."
-    },
-    {
-      "id": "boutique-variante",
-      "file": "boutique-variante.webp",
-      "width": 1600,
-      "height": 1132,
-      "title": "Signalétique noire",
-      "status": "Autre proposition · simulation",
-      "alt": "Autre proposition de signalétique : menus noirs, étagères des parfums et motif mural."
-    },
-    {
-      "id": "mur-composition",
-      "file": "mur-composition.webp",
-      "width": 1800,
-      "height": 841,
-      "title": "Composition murale",
-      "status": "Recherche de composition",
-      "alt": "Composition à plat des messages, menus, pictogrammes et signes proposés pour le mur."
     },
     {
       "id": "local-cooling",
@@ -138,6 +111,33 @@
       "title": "Étiquette mangue · trois variantes",
       "status": "Simulation",
       "alt": "Trois pots Sucre Glace, avec le mot-symbole noir et des étiquettes mangue jaunes et roses."
+    },
+    {
+      "id": "boutique",
+      "file": "boutique.webp",
+      "width": 1790,
+      "height": 1360,
+      "title": "Mur de boutique",
+      "status": "Simulation",
+      "alt": "Simulation de menus et signalétique Sucre Glace sur le mur du comptoir."
+    },
+    {
+      "id": "boutique-variante",
+      "file": "boutique-variante.webp",
+      "width": 1600,
+      "height": 1132,
+      "title": "Signalétique noire",
+      "status": "Autre proposition · simulation",
+      "alt": "Autre proposition de signalétique : menus noirs, étagères des parfums et motif mural."
+    },
+    {
+      "id": "mur-composition",
+      "file": "mur-composition.webp",
+      "width": 1800,
+      "height": 841,
+      "title": "Composition murale",
+      "status": "Recherche de composition",
+      "alt": "Composition à plat des messages, menus, pictogrammes et signes proposés pour le mur."
     }
   ]
 }
