@@ -5,15 +5,6 @@
   "description": "Identité visuelle, packaging et applications Sucre Glace.",
   "images": [
     {
-      "id": "packaging",
-      "file": "packaging.webp",
-      "width": 1620,
-      "height": 925,
-      "title": "Vanille de Madagascar",
-      "status": "Simulation",
-      "alt": "Simulation de pot Sucre Glace blanc à fragments pastel, grand mot-symbole noir et couvercle Vanille de Madagascar."
-    },
-    {
       "id": "sac",
       "file": "sac.webp",
       "width": 1500,
@@ -21,6 +12,33 @@
       "title": "Sac · recto / verso",
       "status": "Simulation",
       "alt": "Sac Sucre Glace : logo noir et terrazzo pastel au recto, message et même motif au verso."
+    },
+    {
+      "id": "logo-ai",
+      "file": "logo-ai.webp",
+      "width": 475,
+      "height": 339,
+      "title": "Mot-symbole",
+      "status": "Extrait du fichier Illustrator",
+      "alt": "Mot-symbole Sucre Glace extrait du document Illustrator existant."
+    },
+    {
+      "id": "signes-ai",
+      "file": "signes-ai.webp",
+      "width": 371,
+      "height": 281,
+      "title": "Signes",
+      "status": "Extrait du fichier Illustrator",
+      "alt": "Signes Sucre Glace extrait du document Illustrator existant."
+    },
+    {
+      "id": "stylescape",
+      "file": "stylescape.webp",
+      "width": 1800,
+      "height": 486,
+      "title": "Stylescape",
+      "status": "Planche de recherche",
+      "alt": "Planche de direction graphique : typographie, fragments pastel, messages et déclinaisons Sucre Glace."
     },
     {
       "id": "boutique",
@@ -32,13 +50,85 @@
       "alt": "Simulation de menus et signalétique Sucre Glace sur le mur du comptoir."
     },
     {
-      "id": "digital",
-      "file": "digital.webp",
-      "width": 1552,
-      "height": 1024,
-      "title": "Proposition de feed",
-      "status": "Six publications · étude",
-      "alt": "Six propositions de publications Sucre Glace, cadrées sans interface Instagram. Motifs, messages, fruits et photographies."
+      "id": "boutique-variante",
+      "file": "boutique-variante.webp",
+      "width": 1600,
+      "height": 1132,
+      "title": "Signalétique noire",
+      "status": "Autre proposition · simulation",
+      "alt": "Autre proposition de signalétique : menus noirs, étagères des parfums et motif mural."
+    },
+    {
+      "id": "mur-composition",
+      "file": "mur-composition.webp",
+      "width": 1800,
+      "height": 841,
+      "title": "Composition murale",
+      "status": "Recherche de composition",
+      "alt": "Composition à plat des messages, menus, pictogrammes et signes proposés pour le mur."
+    },
+    {
+      "id": "local-cooling",
+      "file": "local-cooling.webp",
+      "width": 1200,
+      "height": 1660,
+      "title": "Local cooling for global warming",
+      "status": "Étude d’affiche",
+      "alt": "Affiche Sucre Glace : Local cooling for global warming, fragments pastel et mot-symbole noir."
+    },
+    {
+      "id": "social-1",
+      "file": "social-1.webp",
+      "width": 506,
+      "height": 506,
+      "title": "Mangue",
+      "status": "Proposition de publication",
+      "alt": "Mangue · composition Sucre Glace."
+    },
+    {
+      "id": "social-2",
+      "file": "social-2.webp",
+      "width": 506,
+      "height": 506,
+      "title": "Très bonnes glaces",
+      "status": "Proposition de publication",
+      "alt": "Très bonnes glaces · composition Sucre Glace."
+    },
+    {
+      "id": "social-3",
+      "file": "social-3.webp",
+      "width": 506,
+      "height": 506,
+      "title": "Boule rose",
+      "status": "Proposition de publication",
+      "alt": "Boule rose · composition Sucre Glace."
+    },
+    {
+      "id": "social-4",
+      "file": "social-4.webp",
+      "width": 506,
+      "height": 506,
+      "title": "100% naturelles",
+      "status": "Proposition de publication",
+      "alt": "100% naturelles · composition Sucre Glace."
+    },
+    {
+      "id": "social-5",
+      "file": "social-5.webp",
+      "width": 506,
+      "height": 506,
+      "title": "Fait maison à Paris",
+      "status": "Proposition de publication",
+      "alt": "Fait maison à Paris · composition Sucre Glace."
+    },
+    {
+      "id": "social-6",
+      "file": "social-6.webp",
+      "width": 506,
+      "height": 506,
+      "title": "En militant pour le goût",
+      "status": "Proposition de publication",
+      "alt": "En militant pour le goût · composition Sucre Glace."
     },
     {
       "id": "pots",
@@ -48,15 +138,6 @@
       "title": "Étiquette mangue · trois variantes",
       "status": "Simulation",
       "alt": "Trois pots Sucre Glace, avec le mot-symbole noir et des étiquettes mangue jaunes et roses."
-    },
-    {
-      "id": "stylescape",
-      "file": "stylescape.webp",
-      "width": 1800,
-      "height": 486,
-      "title": "Stylescape",
-      "status": "Planche de recherche",
-      "alt": "Planche de direction graphique : typographie, fragments pastel, messages et déclinaisons Sucre Glace."
     }
   ]
 }
