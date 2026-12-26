@@ -139,3 +139,9 @@ Bart demande de publier les retouches27A/27B, de reprendre les menus et de suppr
 ## T56 · Nikoichi et trois accès privés
 
 Demande directe de Bart : publier Nikoichi avec la porte clvstr comme Hospitalité, et proposer Hospitalité / Rockaedron / Nikoichi. Nouvelle page de fiction personnelle issue de PR74 ; logos natifs existants et carte de travailR7 datée, pas de nouveau canon ni renduIA. Trois accès directs sur la porte principale, accueil, Work, Studies et pages d’entrée privées ; sessions distinctes et vérificateur existant conservés. Les pages Hospitalité en cours restent inchangées ; leur menu partagé reçoit les trois liens via le script d’accès. Base692ef17 et retouches Lodges préservées. Porte côté navigateur, pas confidentialité serveur.
+
+
+## T62 · TRENDT, originaux Bark retrouvés · aperçu
+
+Cycle d’amélioration autorisé du portfolio. La photo éditoriale Bark utilise l’original984×1504 sans le cadre noir de l’ancienne présentation ; un détail natif2000×1600 termine la séquence. Les autres vues, rôles, texte et vignette Work sont conservés. Source dédiée assets/project-drafts/trendt.json et génération ciblée python3 tools/build_trendt.py. Branche codex/t62-trendt-bark, aperçu seulement ; aucun accord de publication déduit. Aucun rendu IA.
+
