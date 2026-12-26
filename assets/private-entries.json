@@ -15,6 +15,13 @@
       "title": "Rockaedron",
       "url": "/editions/rockaedron/",
       "placement": "Locked section, home and Work navigation"
+    },
+    {
+      "scope": "nikoichi",
+      "title": "Nikoichi",
+      "url": "/projects/nikoichi.html",
+      "placement": "Entry, home, Work and private navigation",
+      "status": "Personal fiction / Working studies"
     }
   ]
 }

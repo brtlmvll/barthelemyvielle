@@ -30,6 +30,32 @@
     "technique": "Branding, photography"
   },
   {
+    "name": "Sucre Glace",
+    "slug": "sucre-glace",
+    "category": "Identity",
+    "description": "Identité, packaging et communication. Simulations de boutique et de packaging, proposition de feed.",
+    "images": [
+      "assets/sucre-glace/sac.webp",
+      "assets/sucre-glace/logo-native.svg",
+      "assets/sucre-glace/signes-native.svg",
+      "assets/sucre-glace/stylescape.webp",
+      "assets/sucre-glace/local-cooling.webp",
+      "assets/sucre-glace/social-1.webp",
+      "assets/sucre-glace/social-2.webp",
+      "assets/sucre-glace/social-3.webp",
+      "assets/sucre-glace/social-4.webp",
+      "assets/sucre-glace/social-5.webp",
+      "assets/sucre-glace/social-6.webp",
+      "assets/sucre-glace/boutique.webp",
+      "assets/sucre-glace/boutique-variante.webp",
+      "assets/sucre-glace/mur-composition.webp"
+    ],
+    "kind": "project",
+    "previews": [
+      "assets/sucre-glace/work-preview.svg"
+    ]
+  },
+  {
     "name": "Logo Bank",
     "slug": "logo-bank",
     "category": "Identity",
@@ -594,10 +620,10 @@
     "kind": "private-project",
     "description": "A private group house in the Pyrenees: three bedrooms, an inward-looking courtyard and a sequence of mineral bathing rooms. Spatial and visual identity study, unbuilt.",
     "images": [
-      "assets/en-creux/group-exterior-23.webp"
+      "assets/en-creux/group-exterior-29.webp"
     ],
     "previews": [
-      "assets/en-creux/group-thumb-poster-23.webp"
+      "assets/en-creux/group-thumb-poster-29.webp"
     ],
     "locked": true
   }

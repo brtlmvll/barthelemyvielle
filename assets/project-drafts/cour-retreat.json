@@ -1,0 +1,175 @@
+{
+  "title": "Cour",
+  "status": "Working title · Unbuilt study",
+  "descriptor": "Two bedrooms. One court. Private baths.",
+  "description": "A compact retreat organised around a sheltered court and the return from a day outside.",
+  "capacity": "2–4 guests proposed",
+  "assets": [
+    {
+      "name": "exterior",
+      "file": "exterior.webp",
+      "box": [
+        0,
+        0,
+        722,
+        724
+      ],
+      "size": [
+        722,
+        724
+      ],
+      "source": "upgrade-02/UPGRADE-02.png"
+    },
+    {
+      "name": "court",
+      "file": "court.webp",
+      "box": [
+        726,
+        0,
+        1446,
+        724
+      ],
+      "size": [
+        720,
+        724
+      ],
+      "source": "upgrade-02/UPGRADE-02.png"
+    },
+    {
+      "name": "hammam",
+      "file": "hammam.webp",
+      "box": [
+        1450,
+        0,
+        2172,
+        724
+      ],
+      "size": [
+        722,
+        724
+      ],
+      "source": "upgrade-02/UPGRADE-02.png"
+    },
+    {
+      "name": "sas",
+      "file": "sas.webp",
+      "size": [
+        765,
+        510
+      ],
+      "source": "page-assets/C02-sas.webp"
+    },
+    {
+      "name": "living",
+      "file": "living.webp",
+      "size": [
+        765,
+        475
+      ],
+      "source": "page-assets/C02-sejour.webp"
+    },
+    {
+      "name": "bedroom-double",
+      "file": "bedroom-double.webp",
+      "size": [
+        765,
+        565
+      ],
+      "source": "page-assets/C02-chambre-double.webp"
+    },
+    {
+      "name": "bedroom-twin",
+      "file": "bedroom-twin.webp",
+      "size": [
+        765,
+        565
+      ],
+      "source": "page-assets/C02-chambre-twin.webp"
+    },
+    {
+      "name": "sauna",
+      "file": "sauna.webp",
+      "size": [
+        765,
+        453
+      ],
+      "source": "page-assets/C02-sauna.webp"
+    },
+    {
+      "name": "mj-passage",
+      "file": "mj-passage.webp",
+      "size": [
+        504,
+        786
+      ],
+      "source": "mj-absorption-01/crops/D4-V1.jpg",
+      "source_id": "V1/D4",
+      "crop": null,
+      "alt": "Anonymous blurred figure crossing a timber-framed passage, seen beyond the foreground threshold.",
+      "status": "editorial material/atmosphere study, not surveyed geometry"
+    },
+    {
+      "name": "mj-glass",
+      "file": "mj-glass.webp",
+      "size": [
+        685,
+        375
+      ],
+      "source": "mj-absorption-01/sources/H1-HAMMAM-P.jpg",
+      "source_id": "H1",
+      "crop": [
+        575,
+        235,
+        1260,
+        610
+      ],
+      "alt": "Condensation, translucent glass and the stone ledge meeting the window.",
+      "status": "editorial material/atmosphere study, not surveyed geometry"
+    }
+  ],
+  "concept": "C02",
+  "ai_generation": "upgrade02 one triptych, one call, no reroll",
+  "source_scope": "Eight Cour/C02 space studies, three MJ material and atmosphere fragments. Exact geometric continuity remains a proposal. Group house sources excluded.",
+  "version": "T57",
+  "sequence": [
+    [
+      "cover",
+      [
+        "exterior",
+        "court"
+      ]
+    ],
+    [
+      "living",
+      [
+        "living",
+        "sas"
+      ]
+    ],
+    [
+      "bedrooms",
+      [
+        "bedroom-double",
+        "bedroom-twin"
+      ]
+    ],
+    [
+      "details",
+      [
+        "mj-passage",
+        "mj-glass"
+      ]
+    ],
+    [
+      "baths",
+      [
+        "hammam",
+        "sauna"
+      ]
+    ]
+  ],
+  "new_ai_calls": 0,
+  "not_selected_this_pass": {
+    "mj-frieze": "Crop prepared but not displayed: carving loses definition at a full-width band; source kept."
+  }
+}
