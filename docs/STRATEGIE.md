@@ -167,3 +167,9 @@ Raccord networking : lien Save contact dans Information, fichier VCF issu du kit
 ## T65 · Sucre Glace : stylescape HD et affiche entière · aperçu
 
 Relais direct MASTER/Bart : composite PSD original13149×3555 exporté sans recadrage ; vue entière2560px et détail natif HD à la demande. Agrandir cible l’ID stylescape plutôt qu’un index fixe ; zoom et retour à la vue entière. Affiche proportionnée à la hauteur réelle du menu et du viewport. Ordre/cadrages v4 conservés depuis la coordination, PR96 et galerie/ancres préservés. Aucun analytics activé. Branche codex/t65-sg-hd ; aperçu uniquement, pas de publication déduite.
+
+
+
+## T66 · Kit corrigé publié et relié à Information
+
+Demande directe de Bart : mettre le kit corrigé en ligne, liens projets réels et contact téléchargeable. Page /contact/ issue du témoin kit-da-v2 après correction RB-0134 : images à fond perdu sans bandes, ratio des sacs et anses conservés. Réemploi des actifs publics TRENDT/Sucre Glace et de la police ; seule photo De Saint Aise extraite sans transformation de son SVG source. Information reçoit un lien Présentation. Même VCF public existant, aucun nouveau formulaire, script ou tracking. Les projets et la sélection Work restent intacts. Branche codex/t66-kit-live.
