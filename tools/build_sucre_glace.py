@@ -24,7 +24,7 @@ def fruit_stamp(name):
 
 terrazzo='''<section id="terrazzo" aria-labelledby="sg-terra-title">
 <div class="sg-story"><h2 id="sg-terra-title">Le terrazzo.</h2>
-<p>Le logo et les couleurs étaient imposés. J’ai repris la palette en éclats de terrazzo. Pour les sorbets, la framboise se dessine en points noirs, le citron en réserve sur fond noir.</p></div>
+<p>Le terrazzo reprend la palette de la marque et relie ses supports. Les trames de fruits différencient les sorbets : framboise en points noirs, citron en réserve sur fond noir.</p></div>
 <div class="sg-pair">''' + fruit_print('framboise','Sorbet framboise, trame noire sur éclats pastel',1420,520) + fruit_print('citron','Sorbet citron, trame claire sur fond noir',1120,405) + '''</div>
 <div class="sg-choices" role="group" aria-label="Présentation des parfums">
 <button type="button" data-fruit="ensemble" aria-pressed="true">Ensemble</button>
