@@ -161,3 +161,9 @@ Cycle d’amélioration autorisé du portfolio. La photo éditoriale Bark utilis
 Suite au cycle UX demandé par Bart : sous-titre Terrazzo subordonné aux chapitres, planche murale mobile sur toute la largeur utile et centrée, un seul décalage d’ancre calculé depuis le menu réel. Sources et générateur ciblés conservés. Images, mosaïque3×2, ordre et galerie16images inchangés. Branche codex/t64-human-ux. Contrôle syntaxique effectué ; contrôle visuel final desktop/mobile encore à faire, navigateur indisponible dans cette session. Aucune publication autorisée/déduite pour ce nouveau lot.
 
 Raccord networking : lien Save contact dans Information, fichier VCF issu du kit Branding actuel, avec nom/métier/email/site déjà publics. Signature mail et support partageable restent des fichiers Branding, pas une nouvelle page concurrente. Aucun numéro de téléphone ajouté.
+
+
+
+## T65 · Sucre Glace : stylescape HD et affiche entière · aperçu
+
+Relais direct MASTER/Bart : composite PSD original13149×3555 exporté sans recadrage ; vue entière2560px et détail natif HD à la demande. Agrandir cible l’ID stylescape plutôt qu’un index fixe ; zoom et retour à la vue entière. Affiche proportionnée à la hauteur réelle du menu et du viewport. Ordre/cadrages v4 conservés depuis la coordination, PR96 et galerie/ancres préservés. Aucun analytics activé. Branche codex/t65-sg-hd ; aperçu uniquement, pas de publication déduite.

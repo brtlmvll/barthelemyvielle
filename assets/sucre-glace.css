@@ -70,3 +70,24 @@
 
 /* T64: one measured anchor offset, including direct links and font reflow. */
 html.sg-anchor-layout{scroll-padding-top:var(--sg-header-height,90px)}
+
+
+
+#packaging{margin-bottom:clamp(32px,5vw,70px)}
+.sg-social .sg-figure,.sg-shop-options .sg-figure{overflow:hidden}
+.sg-social figure:nth-child(4) img{transform:scale(1.012);transform-origin:right center}
+.sg-social figure:nth-child(6) img{transform:scale(1.004);transform-origin:left center}
+.sg-shop-options>div:first-child img{transform:scale(1.65);transform-origin:48% 10%}
+@media(max-width:700px){.sg-shop-options>div:first-child .sg-figure{aspect-ratio:1.9}}
+
+/* T65: preserve v4 order/crops and the PR96 measured menu offset. */
+.sg-story{margin:clamp(26px,4vw,60px) auto}
+#terrazzo h2{margin:0;font:450 clamp(26px,3vw,42px)/1 var(--display,Arial);letter-spacing:-.06em;font-stretch:125%}
+.sg-board-pan .sg-figure,.sg-board-pan .sg-open img{width:100%;max-width:100%}
+.sg-board-pan{overflow:visible;padding:0}
+.sg-page #content .sg-board-enlarge{display:inline-flex}
+.sg-poster{width:min(760px,100%,calc((100svh - var(--sg-header-height,90px) - 28px)* .7228916));margin-inline:auto;scroll-margin-top:0}
+#sg-stage{overflow:auto;max-height:70dvh;overscroll-behavior:contain}
+#sg-viewer.is-zoomed #sg-large{width:5000px;max-width:none;max-height:none}
+#sg-stage:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#sg-zoom[hidden]{display:none}

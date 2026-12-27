@@ -51,12 +51,15 @@
     },
     {
       "id": "stylescape",
-      "file": "stylescape.webp",
-      "width": 1800,
-      "height": 486,
+      "file": "stylescape-overview.webp",
+      "width": 2560,
+      "height": 692,
       "title": "Stylescape",
       "status": "Planche de recherche",
-      "alt": "Planche de direction graphique : typographie, fragments pastel, messages et déclinaisons Sucre Glace."
+      "alt": "Planche de direction graphique : typographie, fragments pastel, messages et déclinaisons Sucre Glace.",
+      "full_file": "stylescape-hd.jpg",
+      "full_width": 13149,
+      "full_height": 3555
     },
     {
       "id": "local-cooling",
