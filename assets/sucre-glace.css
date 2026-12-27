@@ -32,3 +32,37 @@
 .sg-page #content .sg-board-enlarge:focus-visible{outline:2px solid currentColor;outline-offset:5px}
 @media(min-width:701px){#communication .sg-section-title{margin-bottom:60px}}
 @media(max-width:620px){.sg-page #content .sg-board-enlarge{display:none}}
+
+/* Sucre Glace — trames et macarons */
+#terrazzo{scroll-margin-top:155px;margin:clamp(28px,4vw,70px) 0 clamp(56px,7vw,100px)}
+.sg-story{display:grid;grid-template-columns:1fr 1fr;gap:3vw;align-items:center;margin-bottom:clamp(28px,3.8vw,60px)}
+#terrazzo h3{margin:0;font:450 clamp(44px,6.1vw,94px)/1 var(--display,Arial);letter-spacing:-.06em;font-stretch:125%}
+#terrazzo p{margin:0;max-width:33em;font:400 clamp(16px,1.42vw,22px)/1.34 Arial,sans-serif;letter-spacing:-.024em}
+.sg-pair{display:grid;grid-template-columns:1fr 1fr}
+#terrazzo button{font:inherit;color:inherit;border:0;border-radius:0;cursor:pointer;appearance:none}
+#terrazzo .sg-print{display:grid;place-items:center;position:relative;overflow:hidden;padding:0;width:100%;aspect-ratio:1.33;background:#f0d4dc;cursor:zoom-in}
+#terrazzo .sg-print+button{background:#f9e4ac}
+.sg-print img{display:block;width:84%;height:auto;box-shadow:0 2px 3px #31162228,0 13px 15px -7px #31162245,0 30px 35px -16px #31162233}
+.sg-print span{position:absolute;bottom:4%;right:5%;font:12px/1.5 Arial,sans-serif}
+#terrazzo .sg-print[aria-pressed=true]{cursor:zoom-out}
+.sg-print[aria-pressed=true] img{position:absolute;width:241%;max-width:none;right:-5%;top:50%;transform:translateY(-50%);box-shadow:none}
+.sg-print[aria-pressed=true] span{background:var(--sg-paper);padding:3px 7px}
+.sg-choices{display:flex;justify-content:center;gap:clamp(18px,2.4vw,40px);margin:clamp(25px,3vw,46px) auto;font-size:14px}
+#terrazzo .sg-choices button{padding:0 2px;min-height:44px;background:transparent}
+.sg-choices button[aria-pressed=true],.sg-choices button:hover{text-decoration:underline;text-underline-offset:6px}
+.sg-stamps{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;width:92%;margin:auto}
+.sg-stamp,.sg-stamp span{position:relative;display:grid;place-items:center;aspect-ratio:1;width:100%;border-radius:50%;isolation:isolate;overflow:hidden}
+.sg-stamp img.sg-repeat{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sg-stamp span{width:63%;background:#f9e4ac}
+.sg-stamp:nth-child(2) span{background:#f0d4dc}
+.sg-stamp:last-child span{background:#c9e2f2}
+.sg-stamp span img{display:block;width:77%;height:77%;object-fit:contain;mix-blend-mode:multiply}
+.sg-stamps[data-mode=motifs] span,.sg-stamps[data-mode=macarons] .sg-repeat{display:none}
+.sg-stamps[data-mode=macarons] span{width:100%}
+@media(max-width:720px){
+.sg-story,.sg-pair{grid-template-columns:1fr}.sg-story{gap:17px}
+#terrazzo .sg-print{aspect-ratio:1.63}.sg-print span{font-size:11px}
+.sg-stamps{width:100%;grid-template-columns:1fr 1fr;gap:18px 4%}
+.sg-stamp:nth-child(2){grid-row:1;grid-column:span 2;width:70%;justify-self:center}
+.sg-stamp span{width:69%}.sg-choices{font-size:13px}
+}
