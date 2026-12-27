@@ -1,0 +1,9 @@
+/* Existing destinations, scoped to project headers receiving the shared navigation. */
+html{scroll-padding-top:calc(var(--portfolio-header-height,90px) + 12px)}
+header.portfolio-header{height:auto;flex-wrap:wrap}
+header.portfolio-header nav{flex-wrap:wrap;row-gap:0}
+header.portfolio-header .private-destinations{display:inline-flex!important;align-items:center;flex-wrap:wrap;gap:0 18px;margin-left:0;color:inherit;font-weight:inherit}
+header.portfolio-header .private-destinations>a{display:inline-flex;align-items:center;min-height:44px;color:inherit;font:inherit;white-space:nowrap;letter-spacing:inherit;text-transform:uppercase;text-decoration:none}
+header.portfolio-header .private-destinations>a:hover{text-decoration:underline;text-underline-offset:5px}
+header.portfolio-header nav a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:700px){header.portfolio-header nav>.private-destinations{flex-basis:100%;justify-content:space-between;gap:0 10px}}
