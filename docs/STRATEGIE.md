@@ -159,3 +159,5 @@ Cycle d’amélioration autorisé du portfolio. La photo éditoriale Bark utilis
 ## T64 · lisibilité et arrivée Boutique Sucre Glace · brouillon
 
 Suite au cycle UX demandé par Bart : sous-titre Terrazzo subordonné aux chapitres, planche murale mobile sur toute la largeur utile et centrée, un seul décalage d’ancre calculé depuis le menu réel. Sources et générateur ciblés conservés. Images, mosaïque3×2, ordre et galerie16images inchangés. Branche codex/t64-human-ux. Contrôle syntaxique effectué ; contrôle visuel final desktop/mobile encore à faire, navigateur indisponible dans cette session. Aucune publication autorisée/déduite pour ce nouveau lot.
+
+Raccord networking : lien Save contact dans Information, fichier VCF issu du kit Branding actuel, avec nom/métier/email/site déjà publics. Signature mail et support partageable restent des fichiers Branding, pas une nouvelle page concurrente. Aucun numéro de téléphone ajouté.
