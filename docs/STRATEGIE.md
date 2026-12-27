@@ -153,3 +153,9 @@ La hauteur réelle de l’en-tête règle le décalage d’ancre, pour éviter d
 
 Cycle d’amélioration autorisé du portfolio. La photo éditoriale Bark utilise l’original984×1504 sans le cadre noir de l’ancienne présentation ; un détail natif2000×1600 termine la séquence. Les autres vues, rôles, texte et vignette Work sont conservés. Source dédiée assets/project-drafts/trendt.json et génération ciblée python3 tools/build_trendt.py. Branche codex/t62-trendt-bark, aperçu seulement ; aucun accord de publication déduit. Aucun rendu IA.
 
+
+
+
+## T64 · lisibilité et arrivée Boutique Sucre Glace · brouillon
+
+Suite au cycle UX demandé par Bart : sous-titre Terrazzo subordonné aux chapitres, planche murale mobile sur toute la largeur utile et centrée, un seul décalage d’ancre calculé depuis le menu réel. Sources et générateur ciblés conservés. Images, mosaïque3×2, ordre et galerie16images inchangés. Branche codex/t64-human-ux. Contrôle syntaxique effectué ; contrôle visuel final desktop/mobile encore à faire, navigateur indisponible dans cette session. Aucune publication autorisée/déduite pour ce nouveau lot.
