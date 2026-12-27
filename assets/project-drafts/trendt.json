@@ -1,0 +1,103 @@
+{
+  "slug": "trendt",
+  "page_shell": "<!doctype html><html lang=\"en\"><head><script>(function(){var p=location.pathname,f=new URLSearchParams(location.search).get('filter'),i=/\\/projects\\/(?:index(?:\\.html)?)?$/.test(p),s=/\\/studies(?:\\.html)?$/.test(p);document.documentElement.dataset.depth=!p.includes('/projects/')?0:i?(f&&f!=='All'?2:1):s?1:/\\/(garden-and-city|contour-counterform|spatial-scores|directional-grammar|night-signals)(?:\\.html)?$/.test(p)?2:3;})();</script><meta charset=\"utf-8\"><link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\"><link rel=\"icon\" href=\"/favicon-32.png\" sizes=\"32x32\" type=\"image/png\"><link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>TRENDT — Barthélémy Vielle</title><meta name=\"description\" content=\"Surface designs for TRENDT — screen printing, drawing and scanning.\"><link rel=\"canonical\" href=\"https://barthelemyvielle.com/projects/trendt.html\"><meta property=\"og:title\" content=\"TRENDT — Barthélémy Vielle\"><meta property=\"og:description\" content=\"Surface designs for TRENDT — screen printing, drawing and scanning.\"><meta property=\"og:image\" content=\"https://barthelemyvielle.com/assets/fashion/p02.jpg\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:url\" content=\"https://barthelemyvielle.com/projects/trendt.html\"><meta name=\"twitter:card\" content=\"summary_large_image\"><link rel=\"stylesheet\" href=\"../assets/project-pages.css?v=20261122-vt2\"><script src=\"../assets/project-pages.js?v=20261122-close\" defer></script><script src=\"../assets/living-surfaces.js?v=20261122-vt2\" defer></script><link rel=\"stylesheet\" href=\"../assets/window-system.css?v=20261122-vt2\"><link rel=\"stylesheet\" href=\"../assets/terrain-layout.css?v=20261211-crit\"><script src=\"../assets/terrain-layout.js?v=20261122-oppic\" defer></script><script src=\"../assets/terrain-transitions.js?v=20261122-curtain\" defer></script><style>.trendt-sequence .visual:not(:first-child){grid-column:auto;padding-top:0}.trendt-sequence .visual:not(:first-child) img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}.trendt-sequence .visual.motif-detail{grid-column:1/-1}.trendt-sequence .visual.motif-detail img{aspect-ratio:auto}</style><script>try{if(sessionStorage.getItem(\"bv-wipe\")){sessionStorage.removeItem(\"bv-wipe\");if(!location.hash)document.documentElement.classList.add(\"bv-enter\")}}catch(e){}</script><link rel=\"stylesheet\" href=\"../assets/motion.css?v=20261122-curtain\"><script src=\"/assets/analytics.js\" defer></script><link rel=\"stylesheet\" href=\"/assets/portfolio-navigation.css?v=t63-1\"><script src=\"/assets/portfolio-navigation.js?v=t63-1\" defer></script></head><body><a class=\"skip\" href=\"#content\">Skip to content</a><header class=\"portfolio-header sitebar\"><a class=\"signature\" href=\"../main.html\">BARTHÉLÉMY VIELLE <span>CLVSTR</span></a><nav aria-label=\"Main\"><a href=\"index.html\">Work</a><a href=\"studies.html\">Studies</a><a href=\"../main.html#about\">Information</a><span class=\"private-destinations\" role=\"group\" aria-label=\"Private projects\"><a href=\"/projects/hospitality.html\">Hospitality ↗</a><a href=\"/editions/rockaedron/\">Rockaedron ↗</a><a href=\"/projects/nikoichi.html\">Nikoichi ↗</a></span></nav></header><main id=\"content\"><div class=\"project-top\"><a class=\"back\" href=\"index.html\">← All projects</a><span class=\"micro\">{{TRENDT_COUNT}} images</span></div><section class=\"project-intro\"><div class=\"title-block\"><p class=\"eyebrow\">Selected work / CLVSTR</p><h1>TRENDT</h1><div class=\"strand\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i><i></i></div></div><div class=\"project-description\"><p class=\"lede\">Surface designs for TRENDT — screen printing, drawing and scanning.</p><dl><div><dt>Discipline</dt><dd>Print &amp; Surface</dd></div><div><dt>Role</dt><dd>Surface design · print</dd></div><!-- TODO Bart: year → <div><dt>Year</dt><dd>20XX</dd></div> --><div><dt>Client</dt><dd>TRENDT</dd></div><div><dt>Process</dt><dd>Screen printing · drawing · scanning</dd></div></dl><button class=\"colour-toggle\" aria-pressed=\"false\">View original colour ↗︎</button><a class=\"explore\" href=\"#project-images\">Explore project ↓</a></div></section><div id=\"project-images\" class=\"image-sequence trendt-sequence\">\n{{TRENDT_IMAGES}}\n</div><nav class=\"project-pagination\" aria-label=\"Project navigation\"><a href=\"de-saint-aise.html\"><span class=\"eyebrow\">← Previous project</span><strong>De Saint Aise</strong></a><a href=\"u-exist.html\"><span class=\"eyebrow\">Next project ↗︎</span><strong>U-Exist</strong></a></nav></main><footer class=\"footer\"><a href=\"index.html\">All projects ↗︎</a><a href=\"mailto:barthelemy.vielle@gmail.com\">Get in touch ↗︎</a></footer><dialog class=\"lightbox\" aria-label=\"Image viewer\"><button class=\"close-viewer\" aria-label=\"Close image viewer\">Close ✕</button><img alt=\"\"><p></p></dialog></body></html>\n\n\n",
+  "images": [
+    {
+      "src": "assets/fashion/p02.jpg",
+      "alt": "Lychen — editorial detail of the screen-printed sleeves",
+      "width": 1055,
+      "height": 748
+    },
+    {
+      "src": "assets/fashion/trendt/lychen-white-front.jpg",
+      "alt": "Lychen — white jacket, front",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/trendt/lychen-white-back.jpg",
+      "alt": "Lychen — white jacket, back",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/trendt/lychen-black-front.jpg",
+      "alt": "Lychen — black jacket, front",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/trendt/lychen-black-back.jpg",
+      "alt": "Lychen — black jacket, back",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/p07.jpg",
+      "alt": "Snow — editorial detail of the black-and-white print",
+      "width": 843,
+      "height": 599
+    },
+    {
+      "src": "assets/fashion/trendt/snow-top-three-quarter.jpg",
+      "alt": "Snow — sleeveless top, three-quarter view",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/p09.jpg",
+      "alt": "Espinhos — top with sheer patterned sleeves, three-quarter view",
+      "width": 697,
+      "height": 956
+    },
+    {
+      "src": "assets/fashion/trendt/espinhos-top-back.jpg",
+      "alt": "Espinhos — top with sheer patterned sleeves, back",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/trendt/espinhos-dress-front.jpg",
+      "alt": "Espinhos — black dress with a thorn pattern, front",
+      "width": 579,
+      "height": 772
+    },
+    {
+      "src": "assets/fashion/trendt/espinhos-dress-back.jpg",
+      "alt": "Espinhos — black dress with a thorn pattern, back",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/trendt/bark-editorial.jpg",
+      "alt": "Bark — editorial view of the asymmetric print dress",
+      "width": 984,
+      "height": 1504
+    },
+    {
+      "src": "assets/fashion/trendt/bark-asymmetric-front.jpg",
+      "alt": "Bark — asymmetric print dress, front",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/trendt/bark-all-over-front.jpg",
+      "alt": "Bark — all-over print dress, front",
+      "width": 579,
+      "height": 772
+    },
+    {
+      "src": "assets/fashion/trendt/bark-all-over-back.jpg",
+      "alt": "Bark — all-over print dress, back",
+      "width": 1000,
+      "height": 1334
+    },
+    {
+      "src": "assets/fashion/trendt/bark-detail.jpg",
+      "alt": "Bark — printed texture on the dress",
+      "width": 2000,
+      "height": 1600,
+      "layout": "wide"
+    }
+  ]
+}

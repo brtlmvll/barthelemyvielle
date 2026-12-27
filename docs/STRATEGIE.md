@@ -147,3 +147,9 @@ Cycle d’amélioration autorisé : les trois destinations existantes Hospitalit
 
 La hauteur réelle de l’en-tête règle le décalage d’ancre, pour éviter de cacher le début des galeries sur mobile. Mesure initiale et ResizeObserver, aucun gestionnaire de défilement ni boucle d’animation. Branche codex/t63-project-navigation ; brouillon uniquement, sans publication autorisée. PR93 est une proposition d’images TRENDT distincte : préserver ce menu lors de sa future intégration et relancer la commande ciblée après génération.
 
+
+
+## T62 · TRENDT, originaux Bark retrouvés · aperçu
+
+Cycle d’amélioration autorisé du portfolio. La photo éditoriale Bark utilise l’original984×1504 sans le cadre noir de l’ancienne présentation ; un détail natif2000×1600 termine la séquence. Les autres vues, rôles, texte et vignette Work sont conservés. Source dédiée assets/project-drafts/trendt.json et génération ciblée python3 tools/build_trendt.py. Branche codex/t62-trendt-bark, aperçu seulement ; aucun accord de publication déduit. Aucun rendu IA.
+
