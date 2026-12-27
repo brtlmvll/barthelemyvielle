@@ -173,3 +173,8 @@ Relais direct MASTER/Bart : composite PSD original13149×3555 exporté sans reca
 ## T66 · Kit corrigé publié et relié à Information
 
 Demande directe de Bart : mettre le kit corrigé en ligne, liens projets réels et contact téléchargeable. Page /contact/ issue du témoin kit-da-v2 après correction RB-0134 : images à fond perdu sans bandes, ratio des sacs et anses conservés. Réemploi des actifs publics TRENDT/Sucre Glace et de la police ; seule photo De Saint Aise extraite sans transformation de son SVG source. Information reçoit un lien Présentation. Même VCF public existant, aucun nouveau formulaire, script ou tracking. Les projets et la sélection Work restent intacts. Branche codex/t66-kit-live.
+
+
+## T67 · aperçu de partage dédié au kit · brouillon
+
+Le kit public utilisait og-cover.jpg, illustration générique sans nom ni les trois projets présentés. Nouvelle composition native1200×630 reprenant la DA et les trois actifs corrigés ; aucune nouvelle image IA. Complète Open Graph et les balises de carte avec URL canonique, taille et alternative. Corps visible de /contact/ inchangé ; portée limitée aux métadonnées et au nouvel actif. Aperçu local examiné1280×900 et390×844, résultat des messageries/réseaux non testé. Branche codex/t67-kit-share, pas de publication autorisée/déduite.
