@@ -141,6 +141,14 @@ Bart demande de publier les retouches27A/27B, de reprendre les menus et de suppr
 Demande directe de Bart : publier Nikoichi avec la porte clvstr comme Hospitalité, et proposer Hospitalité / Rockaedron / Nikoichi. Nouvelle page de fiction personnelle issue de PR74 ; logos natifs existants et carte de travailR7 datée, pas de nouveau canon ni renduIA. Trois accès directs sur la porte principale, accueil, Work, Studies et pages d’entrée privées ; sessions distinctes et vérificateur existant conservés. Les pages Hospitalité en cours restent inchangées ; leur menu partagé reçoit les trois liens via le script d’accès. Base692ef17 et retouches Lodges préservées. Porte côté navigateur, pas confidentialité serveur.
 
 
+## T63 · navigation des fiches projets et Studies · aperçu
+
+Cycle d’amélioration autorisé : les trois destinations existantes Hospitality / Rockaedron / Nikoichi sont proposées dans les29fiches qui les omettaient (21projets et8Studies). Les index, Sucre Glace et portes existantes sont conservés. Une source commune tools/portfolio_navigation.py applique uniquement l’en-tête et ses ressources ; commande ciblée python3 tools/build_projects.py --navigation-only. Le générateur générique réutilise le même décorateur. Aucun contenu de page, sélection, rôle, image ou mécanisme d’accès modifié.
+
+La hauteur réelle de l’en-tête règle le décalage d’ancre, pour éviter de cacher le début des galeries sur mobile. Mesure initiale et ResizeObserver, aucun gestionnaire de défilement ni boucle d’animation. Branche codex/t63-project-navigation ; brouillon uniquement, sans publication autorisée. PR93 est une proposition d’images TRENDT distincte : préserver ce menu lors de sa future intégration et relancer la commande ciblée après génération.
+
+
+
 ## T62 · TRENDT, originaux Bark retrouvés · aperçu
 
 Cycle d’amélioration autorisé du portfolio. La photo éditoriale Bark utilise l’original984×1504 sans le cadre noir de l’ancienne présentation ; un détail natif2000×1600 termine la séquence. Les autres vues, rôles, texte et vignette Work sont conservés. Source dédiée assets/project-drafts/trendt.json et génération ciblée python3 tools/build_trendt.py. Branche codex/t62-trendt-bark, aperçu seulement ; aucun accord de publication déduit. Aucun rendu IA.

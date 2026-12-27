@@ -14,22 +14,40 @@
       "alt": "Sac Sucre Glace : logo noir et terrazzo pastel au recto, message et même motif au verso."
     },
     {
-      "id": "logo-ai",
-      "file": "logo-native.svg",
-      "width": 1497,
-      "height": 1066,
+      "id": "identity-logo",
+      "file": "identity-logo.svg",
+      "width": 1110,
+      "height": 675,
       "title": "Mot-symbole",
-      "status": "Extrait du fichier Illustrator",
-      "alt": "Mot-symbole Sucre Glace extrait du document Illustrator existant."
+      "status": "Identité",
+      "alt": "Mot-symbole Sucre Glace, tracés vectoriels d’origine."
     },
     {
-      "id": "signes-ai",
-      "file": "signes-native.svg",
-      "width": 1168,
-      "height": 884,
-      "title": "Signes",
-      "status": "Extrait du fichier Illustrator",
-      "alt": "Signes Sucre Glace extrait du document Illustrator existant."
+      "id": "identity-glyphs",
+      "file": "identity-glyphs.svg",
+      "width": 848,
+      "height": 128,
+      "title": "Sept signes",
+      "status": "Identité",
+      "alt": "Sept signes Sucre Glace, tracés vectoriels d’origine."
+    },
+    {
+      "id": "identity-sorbet",
+      "file": "identity-sorbet.svg",
+      "width": 295,
+      "height": 295,
+      "title": "Sceau crèmes glacées et sorbets",
+      "status": "Identité",
+      "alt": "Sceau crèmes glacées et sorbets Sucre Glace, tracés vectoriels d’origine."
+    },
+    {
+      "id": "identity-militant",
+      "file": "identity-militant.svg",
+      "width": 299,
+      "height": 301,
+      "title": "Sceau artisan glacier militant",
+      "status": "Identité",
+      "alt": "Sceau artisan glacier militant Sucre Glace, tracés vectoriels d’origine."
     },
     {
       "id": "stylescape",

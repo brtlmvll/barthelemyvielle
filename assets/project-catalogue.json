@@ -36,8 +36,10 @@
     "description": "Identité, packaging et communication. Simulations de boutique et de packaging, proposition de feed.",
     "images": [
       "assets/sucre-glace/sac.webp",
-      "assets/sucre-glace/logo-native.svg",
-      "assets/sucre-glace/signes-native.svg",
+      "assets/sucre-glace/identity-logo.svg",
+      "assets/sucre-glace/identity-glyphs.svg",
+      "assets/sucre-glace/identity-sorbet.svg",
+      "assets/sucre-glace/identity-militant.svg",
       "assets/sucre-glace/stylescape.webp",
       "assets/sucre-glace/local-cooling.webp",
       "assets/sucre-glace/social-1.webp",
@@ -46,6 +48,7 @@
       "assets/sucre-glace/social-4.webp",
       "assets/sucre-glace/social-5.webp",
       "assets/sucre-glace/social-6.webp",
+      "assets/sucre-glace/pots.webp",
       "assets/sucre-glace/boutique.webp",
       "assets/sucre-glace/boutique-variante.webp",
       "assets/sucre-glace/mur-composition.webp"
