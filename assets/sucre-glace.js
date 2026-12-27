@@ -15,3 +15,15 @@ document.querySelectorAll('[data-fruit]').forEach(button => {
     document.querySelector('.sg-stamps').dataset.mode = button.dataset.fruit;
   });
 });
+
+
+(() => {
+  const header = document.querySelector('.sg-page .sitebar');
+  if (!header) return;
+  const root = document.documentElement;
+  root.classList.add('sg-anchor-layout');
+  const measure = () => root.style.setProperty('--sg-header-height', `${Math.ceil(header.getBoundingClientRect().height) + 12}px`);
+  measure();
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(header);
+  else window.addEventListener('resize', measure, { passive: true });
+})();
