@@ -20,3 +20,14 @@ input[type=checkbox]:focus-visible{outline:2px solid currentColor;outline-offset
 .tenugui-grid .product-image{border:1px solid #ceccc4;overflow:hidden;box-shadow:none}
 @media(max-width:700px){.mixed-grid .product:nth-child(n)>.product-image,.pack-visual,.plant-visual{height:150px}.mixed-grid .product-image>.sprite{max-height:132px}.piece-media{height:145px!important;--slot-h:125px!important}}
 
+
+/* Affiche Faille : carte de collection, image entière et en couleur. */
+.poster-card{display:block;min-width:0}
+.poster-visual{display:grid;place-items:center;height:165px;background:#e4e0d7;border:1px solid #ceccc4;padding:8px;overflow:hidden}
+.poster-visual img{display:block;height:147px;width:auto}
+.poster-card h3{font-size:16px;line-height:1.17;font-stretch:110%;letter-spacing:-.025em}
+.poster-card>p{font:10px/1.5 'Courier New',monospace;color:#55564e;margin:8px 0 0}
+.poster-card>p span{float:right}
+.poster-card .amulet-number{min-height:27px}
+.poster-card:hover h3{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:700px){.poster-visual{height:150px}.poster-visual img{height:132px}.poster-card h3{font-size:17px}}
